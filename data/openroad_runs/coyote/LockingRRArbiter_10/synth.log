@@ -1,0 +1,1152 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/coyote/LockingRRArbiter_10/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v' to AST representation.
+Generating RTLIL representation for module `\LockingRRArbiter_10'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \LockingRRArbiter_10
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \LockingRRArbiter_10
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~9 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:279$730'.
+     1/1: $0\R56[0:0]
+Creating decoders for process `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:272$729'.
+     1/1: $0\R56[1:1]
+Creating decoders for process `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:265$728'.
+     1/1: $0\locked[0:0]
+Creating decoders for process `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:258$727'.
+     1/1: $0\lockIdx[0:0]
+Creating decoders for process `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:251$726'.
+     1/1: $0\lockIdx[1:1]
+Creating decoders for process `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:244$725'.
+     1/1: $0\lockIdx[2:2]
+Creating decoders for process `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:237$724'.
+     1/1: $0\last_grant[0:0]
+Creating decoders for process `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:230$723'.
+     1/1: $0\last_grant[1:1]
+Creating decoders for process `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:223$722'.
+     1/1: $0\last_grant[2:2]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\LockingRRArbiter_10.\R56 [0]' using process `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:279$730'.
+  created $dff cell `$procdff$1268' with positive edge clock.
+Creating register for signal `\LockingRRArbiter_10.\R56 [1]' using process `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:272$729'.
+  created $dff cell `$procdff$1269' with positive edge clock.
+Creating register for signal `\LockingRRArbiter_10.\locked' using process `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:265$728'.
+  created $dff cell `$procdff$1270' with positive edge clock.
+Creating register for signal `\LockingRRArbiter_10.\lockIdx [0]' using process `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:258$727'.
+  created $dff cell `$procdff$1271' with positive edge clock.
+Creating register for signal `\LockingRRArbiter_10.\lockIdx [1]' using process `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:251$726'.
+  created $dff cell `$procdff$1272' with positive edge clock.
+Creating register for signal `\LockingRRArbiter_10.\lockIdx [2]' using process `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:244$725'.
+  created $dff cell `$procdff$1273' with positive edge clock.
+Creating register for signal `\LockingRRArbiter_10.\last_grant [0]' using process `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:237$724'.
+  created $dff cell `$procdff$1274' with positive edge clock.
+Creating register for signal `\LockingRRArbiter_10.\last_grant [1]' using process `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:230$723'.
+  created $dff cell `$procdff$1275' with positive edge clock.
+Creating register for signal `\LockingRRArbiter_10.\last_grant [2]' using process `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:223$722'.
+  created $dff cell `$procdff$1276' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:279$730'.
+Removing empty process `LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:279$730'.
+Found and cleaned up 1 empty switch in `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:272$729'.
+Removing empty process `LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:272$729'.
+Found and cleaned up 1 empty switch in `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:265$728'.
+Removing empty process `LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:265$728'.
+Found and cleaned up 1 empty switch in `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:258$727'.
+Removing empty process `LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:258$727'.
+Found and cleaned up 1 empty switch in `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:251$726'.
+Removing empty process `LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:251$726'.
+Found and cleaned up 1 empty switch in `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:244$725'.
+Removing empty process `LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:244$725'.
+Found and cleaned up 1 empty switch in `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:237$724'.
+Removing empty process `LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:237$724'.
+Found and cleaned up 1 empty switch in `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:230$723'.
+Removing empty process `LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:230$723'.
+Found and cleaned up 1 empty switch in `\LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:223$722'.
+Removing empty process `LockingRRArbiter_10.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:223$722'.
+Cleaned up 9 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LockingRRArbiter_10.
+<suppressed ~156 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LockingRRArbiter_10.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LockingRRArbiter_10..
+Removed 28 unused cells and 505 unused wires.
+<suppressed ~76 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module LockingRRArbiter_10...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LockingRRArbiter_10.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LockingRRArbiter_10'.
+Computing hashes of 457 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Computing hashes of 424 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Computing hashes of 403 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Computing hashes of 389 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Computing hashes of 378 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Computing hashes of 369 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Computing hashes of 361 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Computing hashes of 354 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Computing hashes of 348 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Computing hashes of 343 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Computing hashes of 339 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Computing hashes of 336 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Computing hashes of 334 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Computing hashes of 333 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+<suppressed ~372 debug messages>
+Removed a total of 124 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \LockingRRArbiter_10..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:530$989.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:528$987.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:526$985.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:524$983.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:522$981.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:520$979.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:518$977.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:516$975.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:514$973.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:512$971.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:510$969.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:508$967.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:506$965.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:504$963.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:502$961.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:500$959.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:498$956.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:496$953.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:494$950.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:492$947.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:490$944.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:488$941.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:486$938.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:484$935.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:482$932.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:480$929.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:478$926.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:476$923.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:474$920.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:472$917.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:470$914.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:468$911.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:466$908.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:464$905.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:462$902.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:460$899.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:458$896.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:456$894.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:454$892.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:452$890.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:450$888.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:448$886.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:446$884.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:444$882.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:442$879.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:440$876.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:438$873.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:436$870.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:434$867.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:432$864.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:430$861.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:428$858.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:426$855.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:424$852.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:422$849.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:420$846.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:418$843.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:416$840.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:414$837.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:412$834.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:410$831.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:406$828.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:402$825.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:398$822.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:394$819.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:390$817.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:386$814.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:382$811.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:378$808.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:374$805.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:370$802.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:366$800.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:362$797.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:358$794.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:354$791.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:350$788.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:346$785.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:342$782.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:338$779.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:334$776.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:330$773.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:326$770.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:322$767.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:318$764.
+Removed 84 multiplexer ports.
+<suppressed ~280 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \LockingRRArbiter_10.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LockingRRArbiter_10'.
+Computing hashes of 249 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Removed a total of 0 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LockingRRArbiter_10..
+Removed 0 unused cells and 84 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LockingRRArbiter_10.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \LockingRRArbiter_10..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~178 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \LockingRRArbiter_10.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LockingRRArbiter_10'.
+Computing hashes of 249 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LockingRRArbiter_10..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LockingRRArbiter_10.
+
+3.7.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LockingRRArbiter_10..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LockingRRArbiter_10.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LockingRRArbiter_10'.
+Computing hashes of 249 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \LockingRRArbiter_10..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~178 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \LockingRRArbiter_10.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LockingRRArbiter_10'.
+Computing hashes of 249 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$1276 ($dff) from module LockingRRArbiter_10 (D = \N77, Q = \last_grant [2]).
+Adding SRST signal on $auto$ff.cc:337:slice$1277 ($dffe) from module LockingRRArbiter_10 (D = \io_chosen [2], Q = \last_grant [2], rval = 1'0).
+Adding EN signal on $procdff$1275 ($dff) from module LockingRRArbiter_10 (D = \N76, Q = \last_grant [1]).
+Adding SRST signal on $auto$ff.cc:337:slice$1283 ($dffe) from module LockingRRArbiter_10 (D = \io_chosen [1], Q = \last_grant [1], rval = 1'0).
+Adding EN signal on $procdff$1274 ($dff) from module LockingRRArbiter_10 (D = \N75, Q = \last_grant [0]).
+Adding SRST signal on $auto$ff.cc:337:slice$1289 ($dffe) from module LockingRRArbiter_10 (D = \io_chosen [0], Q = \last_grant [0], rval = 1'0).
+Adding EN signal on $procdff$1273 ($dff) from module LockingRRArbiter_10 (D = \N83, Q = \lockIdx [2]).
+Adding SRST signal on $auto$ff.cc:337:slice$1295 ($dffe) from module LockingRRArbiter_10 (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:541$1001_Y [2], Q = \lockIdx [2], rval = 1'1).
+Adding EN signal on $procdff$1272 ($dff) from module LockingRRArbiter_10 (D = \N82, Q = \lockIdx [1]).
+Adding SRST signal on $auto$ff.cc:337:slice$1297 ($dffe) from module LockingRRArbiter_10 (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:541$1001_Y [1], Q = \lockIdx [1], rval = 1'1).
+Adding EN signal on $procdff$1271 ($dff) from module LockingRRArbiter_10 (D = \N81, Q = \lockIdx [0]).
+Adding SRST signal on $auto$ff.cc:337:slice$1299 ($dffe) from module LockingRRArbiter_10 (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:541$1001_Y [0], Q = \lockIdx [0], rval = 1'1).
+Adding EN signal on $procdff$1270 ($dff) from module LockingRRArbiter_10 (D = \N88, Q = \locked).
+Adding SRST signal on $auto$ff.cc:337:slice$1301 ($dffe) from module LockingRRArbiter_10 (D = \T53, Q = \locked, rval = 1'0).
+Adding EN signal on $procdff$1269 ($dff) from module LockingRRArbiter_10 (D = \N93, Q = \R56 [1]).
+Adding SRST signal on $auto$ff.cc:337:slice$1307 ($dffe) from module LockingRRArbiter_10 (D = \T55 [1], Q = \R56 [1], rval = 1'0).
+Adding EN signal on $procdff$1268 ($dff) from module LockingRRArbiter_10 (D = \N92, Q = \R56 [0]).
+Adding SRST signal on $auto$ff.cc:337:slice$1313 ($dffe) from module LockingRRArbiter_10 (D = \T55 [0], Q = \R56 [0], rval = 1'0).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LockingRRArbiter_10..
+Removed 17 unused cells and 22 unused wires.
+<suppressed ~27 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LockingRRArbiter_10.
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \LockingRRArbiter_10..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~116 debug messages>
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \LockingRRArbiter_10.
+Performed a total of 0 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LockingRRArbiter_10'.
+Computing hashes of 244 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Computing hashes of 241 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Computing hashes of 238 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+<suppressed ~18 debug messages>
+Removed a total of 6 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LockingRRArbiter_10..
+Removed 0 unused cells and 6 unused wires.
+<suppressed ~1 debug messages>
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LockingRRArbiter_10.
+
+3.9.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \LockingRRArbiter_10..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~116 debug messages>
+
+3.9.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \LockingRRArbiter_10.
+Performed a total of 0 changes.
+
+3.9.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LockingRRArbiter_10'.
+Computing hashes of 238 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Removed a total of 0 cells.
+
+3.9.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LockingRRArbiter_10..
+
+3.9.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LockingRRArbiter_10.
+
+3.9.23. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LockingRRArbiter_10..
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module LockingRRArbiter_10:
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:316$762 ($add).
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:316$762.
+  creating $alu model for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:221$721 ($lt): new $alu
+  creating $alu model for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:220$720 ($lt): new $alu
+  creating $alu model for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:219$719 ($lt): new $alu
+  creating $alu model for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:218$718 ($lt): new $alu
+  creating $alu model for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:217$717 ($lt): new $alu
+  creating $alu cell for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:217$717: $auto$alumacc.cc:512:replace_alu$1324
+  creating $alu cell for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:218$718: $auto$alumacc.cc:512:replace_alu$1329
+  creating $alu cell for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:219$719: $auto$alumacc.cc:512:replace_alu$1334
+  creating $alu cell for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:220$720: $auto$alumacc.cc:512:replace_alu$1339
+  creating $alu cell for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:221$721: $auto$alumacc.cc:512:replace_alu$1344
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/LockingRRArbiter_10.v:316$762: $auto$alumacc.cc:512:replace_alu$1349
+  created 6 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LockingRRArbiter_10.
+<suppressed ~7 debug messages>
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LockingRRArbiter_10'.
+Computing hashes of 238 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \LockingRRArbiter_10..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~116 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \LockingRRArbiter_10.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LockingRRArbiter_10'.
+Computing hashes of 238 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LockingRRArbiter_10..
+Removed 1 unused cells and 9 unused wires.
+<suppressed ~3 debug messages>
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LockingRRArbiter_10.
+
+3.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \LockingRRArbiter_10..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~116 debug messages>
+
+3.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \LockingRRArbiter_10.
+Performed a total of 0 changes.
+
+3.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LockingRRArbiter_10'.
+Computing hashes of 236 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Removed a total of 0 cells.
+
+3.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LockingRRArbiter_10..
+
+3.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LockingRRArbiter_10.
+
+3.15.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LockingRRArbiter_10..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LockingRRArbiter_10..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LockingRRArbiter_10..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LockingRRArbiter_10.
+<suppressed ~12 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LockingRRArbiter_10'.
+Computing hashes of 233 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Removed a total of 0 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LockingRRArbiter_10..
+Removed 1 unused cells and 5 unused wires.
+<suppressed ~2 debug messages>
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LockingRRArbiter_10.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LockingRRArbiter_10'.
+Computing hashes of 232 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \LockingRRArbiter_10..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~101 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \LockingRRArbiter_10.
+Performed a total of 0 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LockingRRArbiter_10'.
+Computing hashes of 232 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LockingRRArbiter_10..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LockingRRArbiter_10.
+
+3.20.10. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using template $paramod$175e67c02b86e96b1288b9dc100122520d7240d8\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod$78e969f2586efcf3a5b0b0440bcca0db83d5cca2\_90_alu for cells of type $alu.
+Using template $paramod$7e708ae28ab761f11d0fb59d3ffc72f6a4baf5d9\_90_alu for cells of type $alu.
+Using template $paramod$2116a631f856d4d4902c2618dca73dafa3b8c9c0\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $sdffce.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~712 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LockingRRArbiter_10.
+<suppressed ~116 debug messages>
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LockingRRArbiter_10'.
+Computing hashes of 639 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Computing hashes of 632 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+<suppressed ~21 debug messages>
+Removed a total of 7 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LockingRRArbiter_10..
+Removed 10 unused cells and 227 unused wires.
+<suppressed ~12 debug messages>
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\LockingRRArbiter_10' to `<abc-temp-dir>/input.blif'..
+
+3.23.1.1. Executed ABC.
+Extracted 613 gates and 1090 wires to a netlist network with 475 inputs and 82 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        6
+ABC RESULTS:            ANDNOT cells:       52
+ABC RESULTS:               MUX cells:      417
+ABC RESULTS:              NAND cells:        7
+ABC RESULTS:               NOR cells:       11
+ABC RESULTS:               NOT cells:       41
+ABC RESULTS:                OR cells:       61
+ABC RESULTS:             ORNOT cells:        3
+ABC RESULTS:               XOR cells:        1
+ABC RESULTS:        internal signals:      533
+ABC RESULTS:           input signals:      475
+ABC RESULTS:          output signals:       82
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LockingRRArbiter_10.
+<suppressed ~66 debug messages>
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LockingRRArbiter_10'.
+Computing hashes of 608 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+Computing hashes of 607 cells of `\LockingRRArbiter_10'.
+Finding duplicate cells in `\LockingRRArbiter_10'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LockingRRArbiter_10..
+Removed 2 unused cells and 901 unused wires.
+<suppressed ~335 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `LockingRRArbiter_10'. Setting top module to LockingRRArbiter_10.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \LockingRRArbiter_10
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \LockingRRArbiter_10
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== LockingRRArbiter_10 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      630 wires
+     1088 wire bits
+      109 public wires
+      567 public wire bits
+       84 ports
+      536 port bits
+      605 cells
+       52   $_ANDNOT_
+        6   $_AND_
+      417   $_MUX_
+        7   $_NAND_
+       11   $_NOR_
+       39   $_NOT_
+        3   $_ORNOT_
+       60   $_OR_
+        6   $_SDFFCE_PP0P_
+        3   $_SDFFCE_PP1P_
+        1   $_XOR_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module LockingRRArbiter_10...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\LockingRRArbiter_10':
+  mapped 9 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\LockingRRArbiter_10' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 614 gates and 1095 wires to a netlist network with 479 inputs and 78 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.08 sec
+ABC: Memory =   11.38 MB. Time =     0.08 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:      100
+ABC RESULTS:           AND3_X1 cells:        2
+ABC RESULTS:           AND4_X1 cells:        1
+ABC RESULTS:         AOI211_X1 cells:      100
+ABC RESULTS:          AOI21_X1 cells:       18
+ABC RESULTS:          AOI22_X1 cells:        8
+ABC RESULTS:            INV_X1 cells:       24
+ABC RESULTS:           MUX2_X1 cells:      118
+ABC RESULTS:          NAND2_X1 cells:       61
+ABC RESULTS:          NAND3_X1 cells:       20
+ABC RESULTS:          NAND4_X1 cells:        1
+ABC RESULTS:           NOR2_X1 cells:       10
+ABC RESULTS:           NOR3_X1 cells:        8
+ABC RESULTS:           NOR4_X1 cells:        1
+ABC RESULTS:         OAI211_X1 cells:       21
+ABC RESULTS:          OAI21_X1 cells:      126
+ABC RESULTS:         OAI221_X1 cells:        1
+ABC RESULTS:          OAI22_X1 cells:       44
+ABC RESULTS:            OR2_X1 cells:        5
+ABC RESULTS:            OR3_X1 cells:        1
+ABC RESULTS:        internal signals:      538
+ABC RESULTS:           input signals:      479
+ABC RESULTS:          output signals:       78
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LockingRRArbiter_10..
+Removed 0 unused cells and 1113 unused wires.
+<suppressed ~22 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\LockingRRArbiter_10'.
+
+11. Printing statistics.
+
+=== LockingRRArbiter_10 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      703        - wires
+     1155        - wire bits
+       94        - public wires
+      546        - public wire bits
+       84        - ports
+      536        - port bits
+      679    864.5 cells
+      100    106.4   AND2_X1
+        2     2.66   AND3_X1
+        1    1.596   AND4_X1
+      100      133   AOI211_X1
+       18   19.152   AOI21_X1
+        8    10.64   AOI22_X1
+        9   40.698   DFF_X1
+       24   12.768   INV_X1
+      118  219.716   MUX2_X1
+       61   48.678   NAND2_X1
+       20    21.28   NAND3_X1
+        1     1.33   NAND4_X1
+       10     7.98   NOR2_X1
+        8    8.512   NOR3_X1
+        1     1.33   NOR4_X1
+       21    27.93   OAI211_X1
+      126  134.064   OAI21_X1
+        1    1.596   OAI221_X1
+       44    58.52   OAI22_X1
+        5     5.32   OR2_X1
+        1     1.33   OR3_X1
+
+   Chip area for module '\LockingRRArbiter_10': 864.500000
+     of which used for sequential elements: 40.698000 (4.71%)
+
+End of script. Logfile hash: 4c836a5c0a, CPU: user 0.42s system 0.02s, MEM: 40.17 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 52% 2x abc (0 sec), 7% 20x opt_clean (0 sec), ...

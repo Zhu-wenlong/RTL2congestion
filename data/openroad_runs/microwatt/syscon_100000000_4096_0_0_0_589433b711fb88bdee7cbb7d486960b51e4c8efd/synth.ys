@@ -1,0 +1,11 @@
+read_liberty -ignore_miss_func /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_verilog /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/syscon_100000000_4096_0_0_0_589433b711fb88bdee7cbb7d486960b51e4c8efd.v
+synth -top syscon_100000000_4096_0_0_0_589433b711fb88bdee7cbb7d486960b51e4c8efd -flatten
+dfflibmap -liberty /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+abc -liberty /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+setundef -zero
+splitnets
+opt_clean -purge
+hilomap -hicell LOGIC1_X1 Z -locell LOGIC0_X1 Z
+write_verilog -noattr /workspace/nangate45_gpl_results_all/microwatt/syscon_100000000_4096_0_0_0_589433b711fb88bdee7cbb7d486960b51e4c8efd/synth.v
+stat -liberty /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib

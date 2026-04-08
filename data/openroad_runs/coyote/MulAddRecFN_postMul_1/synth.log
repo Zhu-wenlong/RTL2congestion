@@ -1,0 +1,1169 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/coyote/MulAddRecFN_postMul_1/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v' to AST representation.
+Generating RTLIL representation for module `\MulAddRecFN_postMul_1'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \MulAddRecFN_postMul_1
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \MulAddRecFN_postMul_1
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module MulAddRecFN_postMul_1.
+<suppressed ~779 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module MulAddRecFN_postMul_1.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \MulAddRecFN_postMul_1..
+Removed 126 unused cells and 3599 unused wires.
+<suppressed ~375 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module MulAddRecFN_postMul_1...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module MulAddRecFN_postMul_1.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\MulAddRecFN_postMul_1'.
+Computing hashes of 2714 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Computing hashes of 2590 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Computing hashes of 2589 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Computing hashes of 2588 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Computing hashes of 2587 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Computing hashes of 2586 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Computing hashes of 2585 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Computing hashes of 2584 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Computing hashes of 2583 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Computing hashes of 2582 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Computing hashes of 2581 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+<suppressed ~399 debug messages>
+Removed a total of 133 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \MulAddRecFN_postMul_1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3483$1561.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3479$1558.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3465$1546.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3461$1544.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3457$1542.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3451$1537.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3441$1529.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3439$1526.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3437$1523.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3435$1520.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3433$1517.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3431$1514.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3429$1512.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3425$1509.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3421$1507.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3417$1504.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3413$1501.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3411$1498.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3407$1495.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3405$1492.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3401$1490.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3397$1487.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3393$1484.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3389$1482.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3385$1479.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3381$1476.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3377$1473.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3373$1470.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3369$1467.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3365$1464.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3361$1461.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3357$1458.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3353$1455.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3349$1452.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3345$1449.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3341$1446.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3337$1443.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3333$1440.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3329$1437.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3325$1434.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3321$1431.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3317$1428.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3313$1425.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3309$1422.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3305$1419.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3301$1416.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3297$1413.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3293$1410.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3289$1407.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3285$1404.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3281$1401.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3277$1398.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3273$1395.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3269$1392.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3265$1389.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3261$1386.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3257$1383.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3253$1380.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3249$1377.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3245$1374.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3241$1371.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3237$1368.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3233$1365.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3229$1362.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3225$1359.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3221$1356.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3217$1353.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3213$1350.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3209$1347.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3205$1344.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3201$1341.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3197$1338.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3193$1335.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3189$1332.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3185$1329.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3181$1326.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3177$1323.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3173$1320.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3169$1317.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3165$1314.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3161$1311.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3157$1308.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3153$1305.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3149$1302.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3145$1299.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3141$1296.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3137$1293.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3133$1290.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3129$1287.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3125$1284.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3121$1281.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3117$1278.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3113$1275.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3109$1272.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3105$1269.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3101$1266.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3097$1263.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3093$1260.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3089$1257.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3085$1254.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3081$1251.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3077$1248.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3073$1245.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3069$1242.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3065$1239.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3061$1236.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3057$1233.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3053$1230.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3049$1227.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3045$1224.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3041$1221.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3037$1218.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3033$1215.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3029$1212.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3025$1209.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3021$1206.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3017$1203.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3013$1200.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3009$1197.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3005$1194.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3001$1191.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2997$1188.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2993$1185.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2989$1182.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2985$1179.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2981$1176.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2977$1173.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2973$1170.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2969$1167.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2965$1164.
+Removed 130 multiplexer ports.
+<suppressed ~284 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \MulAddRecFN_postMul_1.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\MulAddRecFN_postMul_1'.
+Computing hashes of 2451 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Removed a total of 0 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \MulAddRecFN_postMul_1..
+Removed 0 unused cells and 130 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module MulAddRecFN_postMul_1.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \MulAddRecFN_postMul_1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~154 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \MulAddRecFN_postMul_1.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\MulAddRecFN_postMul_1'.
+Computing hashes of 2451 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \MulAddRecFN_postMul_1..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module MulAddRecFN_postMul_1.
+
+3.7.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \MulAddRecFN_postMul_1..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module MulAddRecFN_postMul_1.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\MulAddRecFN_postMul_1'.
+Computing hashes of 2451 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \MulAddRecFN_postMul_1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~154 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \MulAddRecFN_postMul_1.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\MulAddRecFN_postMul_1'.
+Computing hashes of 2451 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \MulAddRecFN_postMul_1..
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module MulAddRecFN_postMul_1.
+
+3.9.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 31 bits (of 87) from port Y of cell MulAddRecFN_postMul_1.$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2507$707 ($shr).
+Removed top 2 bits (of 13) from port B of cell MulAddRecFN_postMul_1.$le$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2508$708 ($le).
+Removed top 1 bits (of 32) from port Y of cell MulAddRecFN_postMul_1.$sshr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2769$969 ($sshr).
+Removed top 7165 bits (of 7219) from port Y of cell MulAddRecFN_postMul_1.$sshr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2780$980 ($sshr).
+Removed top 1 bits (of 55) from mux cell MulAddRecFN_postMul_1.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3466$1550 ($mux).
+Removed top 2 bits (of 57) from wire MulAddRecFN_postMul_1.T4.
+Removed top 2 bits (of 57) from wire MulAddRecFN_postMul_1.T284.
+Removed top 2 bits (of 57) from wire MulAddRecFN_postMul_1.T288.
+Removed top 2 bits (of 57) from wire MulAddRecFN_postMul_1.T290.
+Removed top 1 bits (of 55) from wire MulAddRecFN_postMul_1.T344.
+Removed top 1 bits (of 55) from wire MulAddRecFN_postMul_1.T345.
+Removed top 1 bits (of 56) from wire MulAddRecFN_postMul_1.T692.
+Removed top 2 bits (of 12) from wire MulAddRecFN_postMul_1.T416.
+Removed top 1 bits (of 12) from wire MulAddRecFN_postMul_1.T419.
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \MulAddRecFN_postMul_1..
+Removed 0 unused cells and 7206 unused wires.
+<suppressed ~7198 debug messages>
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module MulAddRecFN_postMul_1:
+  creating $macc model for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2963$1163 ($sub).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2962$1162 ($add).
+  creating $macc model for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2961$1161 ($sub).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2960$1160 ($add).
+  creating $macc model for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2959$1159 ($sub).
+  creating $macc model for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2958$1158 ($sub).
+  creating $macc model for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2957$1157 ($sub).
+  creating $macc model for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2956$1156 ($sub).
+  creating $macc model for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2953$1153 ($sub).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2952$1152 ($add).
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2952$1152.
+  creating $alu model for $macc $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2953$1153.
+  creating $alu model for $macc $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2956$1156.
+  creating $alu model for $macc $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2957$1157.
+  creating $alu model for $macc $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2958$1158.
+  creating $alu model for $macc $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2959$1159.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2960$1160.
+  creating $alu model for $macc $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2961$1161.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2962$1162.
+  creating $alu model for $macc $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2963$1163.
+  creating $alu model for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2511$711 ($lt): new $alu
+  creating $alu model for $le$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2508$708 ($le): new $alu
+  creating $alu cell for $le$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2508$708: $auto$alumacc.cc:512:replace_alu$4199
+  creating $alu cell for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2511$711: $auto$alumacc.cc:512:replace_alu$4208
+  creating $alu cell for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2963$1163: $auto$alumacc.cc:512:replace_alu$4213
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2962$1162: $auto$alumacc.cc:512:replace_alu$4216
+  creating $alu cell for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2961$1161: $auto$alumacc.cc:512:replace_alu$4219
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2960$1160: $auto$alumacc.cc:512:replace_alu$4222
+  creating $alu cell for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2959$1159: $auto$alumacc.cc:512:replace_alu$4225
+  creating $alu cell for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2958$1158: $auto$alumacc.cc:512:replace_alu$4228
+  creating $alu cell for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2957$1157: $auto$alumacc.cc:512:replace_alu$4231
+  creating $alu cell for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2956$1156: $auto$alumacc.cc:512:replace_alu$4234
+  creating $alu cell for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2953$1153: $auto$alumacc.cc:512:replace_alu$4237
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:2952$1152: $auto$alumacc.cc:512:replace_alu$4240
+  created 12 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module MulAddRecFN_postMul_1.
+<suppressed ~1 debug messages>
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\MulAddRecFN_postMul_1'.
+Computing hashes of 2454 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \MulAddRecFN_postMul_1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~154 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \MulAddRecFN_postMul_1.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\MulAddRecFN_postMul_1'.
+Computing hashes of 2454 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \MulAddRecFN_postMul_1..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module MulAddRecFN_postMul_1.
+
+3.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \MulAddRecFN_postMul_1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~154 debug messages>
+
+3.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \MulAddRecFN_postMul_1.
+Performed a total of 0 changes.
+
+3.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\MulAddRecFN_postMul_1'.
+Computing hashes of 2454 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Removed a total of 0 cells.
+
+3.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \MulAddRecFN_postMul_1..
+
+3.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module MulAddRecFN_postMul_1.
+
+3.15.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \MulAddRecFN_postMul_1..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \MulAddRecFN_postMul_1..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \MulAddRecFN_postMul_1..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module MulAddRecFN_postMul_1.
+<suppressed ~1 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\MulAddRecFN_postMul_1'.
+Computing hashes of 2455 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Removed a total of 0 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \MulAddRecFN_postMul_1..
+Removed 1 unused cells and 1 unused wires.
+<suppressed ~2 debug messages>
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module MulAddRecFN_postMul_1.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\MulAddRecFN_postMul_1'.
+Computing hashes of 2454 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \MulAddRecFN_postMul_1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~154 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \MulAddRecFN_postMul_1.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3446$1536:
+      Old ports: A=55'0000000000000000000000000000000000000000000000000000000, B={ \T310 [54:1] 1'0 }, Y=\T309
+      New ports: A=54'000000000000000000000000000000000000000000000000000000, B=\T310 [54:1], Y=\T309 [54:1]
+      New connections: \T309 [0] = 1'0
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/MulAddRecFN_postMul_1.v:3420$1508:
+      Old ports: A={ \io_mulAddResult [0] \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213_0 }, B={ 21'000000000000000000000 \T25 \io_mulAddResult [105:43] \T684 }, Y=\T185
+      New ports: A={ \io_mulAddResult [0] \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213 \T213_0 }, B={ 2'00 \T25 \io_mulAddResult [105:43] \T684 }, Y={ \T185 [86] \T185 [66:0] }
+      New connections: \T185 [85:67] = { \T185 [66] \T185 [66] \T185 [66] \T185 [66] \T185 [66] \T185 [66] \T185 [66] \T185 [66] \T185 [66] \T185 [66] \T185 [66] \T185 [66] \T185 [66] \T185 [66] \T185 [66] \T185 [66] \T185 [66] \T185 [66] \T185 [66] }
+  Optimizing cells in module \MulAddRecFN_postMul_1.
+Performed a total of 2 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\MulAddRecFN_postMul_1'.
+Computing hashes of 2454 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \MulAddRecFN_postMul_1..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module MulAddRecFN_postMul_1.
+<suppressed ~1 debug messages>
+
+3.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \MulAddRecFN_postMul_1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~154 debug messages>
+
+3.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \MulAddRecFN_postMul_1.
+Performed a total of 0 changes.
+
+3.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\MulAddRecFN_postMul_1'.
+Computing hashes of 2453 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Removed a total of 0 cells.
+
+3.20.14. Executing OPT_SHARE pass.
+
+3.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \MulAddRecFN_postMul_1..
+
+3.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module MulAddRecFN_postMul_1.
+
+3.20.18. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using template $paramod$32ce5ffb851459a5f2775768a2c0303fd89f5fd0\_90_alu for cells of type $alu.
+Using template $paramod$a04dd9d4d8b430140c4ff94b50470fb380fda2a0\_90_alu for cells of type $alu.
+Using template $paramod$1d1e68f77481583066c6d429218f48ea9d5739b3\_90_alu for cells of type $alu.
+Using template $paramod$befd47b1c77b68561d11d0cb61a0fae29b79f34c\_90_alu for cells of type $alu.
+Using template $paramod$f7d3a3d37163da23f295517818c5c5703650b263\_90_alu for cells of type $alu.
+Using template $paramod$c15aee48e26a714a5f3d013cd387ce60c26c192c\_90_alu for cells of type $alu.
+Using template $paramod$215440792383f7884e57d9c95f84e9552d0bf4ac\_90_alu for cells of type $alu.
+Using template $paramod$constmap:89802e0eb9156670867325132783841ede9d9f5f$paramod$7380828616c8e3a4f534d0020566853ef9eb46a3\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod$05911a29261c9101c6f0a00a916c05dc567d1959\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$c38dbca652d950ebaedad5d479cd844e06a44cc3\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod$constmap:54c81bf8fccf0b31479fce2b33a9d079d26d1afd$paramod$4fb036e42a37c45b0594408508e42239530a0b2f\_90_shift_ops_shr_shl_sshl_sshr for cells of type $sshr.
+Using template $paramod$constmap:bf6d858fe883ddcfc8dcfefe969b7459756ee0d7$paramod$2ff99553d685bd490e15fc6153a09a6e3dd5d9ec\_90_shift_ops_shr_shl_sshl_sshr for cells of type $sshr.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001101 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001101 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001011 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000110111 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000110111 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001110 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001110 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001000 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000110 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000110 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~279742 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module MulAddRecFN_postMul_1.
+<suppressed ~2575 debug messages>
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\MulAddRecFN_postMul_1'.
+Computing hashes of 5936 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Computing hashes of 5864 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Computing hashes of 5853 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Computing hashes of 5848 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Computing hashes of 5847 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Computing hashes of 5846 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+<suppressed ~270 debug messages>
+Removed a total of 90 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \MulAddRecFN_postMul_1..
+Removed 168 unused cells and 952 unused wires.
+<suppressed ~169 debug messages>
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\MulAddRecFN_postMul_1' to `<abc-temp-dir>/input.blif'..
+
+3.23.1.1. Executed ABC.
+Extracted 5678 gates and 5884 wires to a netlist network with 204 inputs and 69 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       66
+ABC RESULTS:            ANDNOT cells:     1646
+ABC RESULTS:               MUX cells:     1260
+ABC RESULTS:              NAND cells:      135
+ABC RESULTS:               NOR cells:      345
+ABC RESULTS:               NOT cells:      544
+ABC RESULTS:                OR cells:     1388
+ABC RESULTS:             ORNOT cells:      142
+ABC RESULTS:              XNOR cells:      125
+ABC RESULTS:               XOR cells:      151
+ABC RESULTS:        internal signals:     5611
+ABC RESULTS:           input signals:      204
+ABC RESULTS:          output signals:       69
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module MulAddRecFN_postMul_1.
+<suppressed ~212 debug messages>
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\MulAddRecFN_postMul_1'.
+Computing hashes of 5802 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+Computing hashes of 5793 cells of `\MulAddRecFN_postMul_1'.
+Finding duplicate cells in `\MulAddRecFN_postMul_1'.
+<suppressed ~27 debug messages>
+Removed a total of 9 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \MulAddRecFN_postMul_1..
+Removed 2 unused cells and 1586 unused wires.
+<suppressed ~1079 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `MulAddRecFN_postMul_1'. Setting top module to MulAddRecFN_postMul_1.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \MulAddRecFN_postMul_1
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \MulAddRecFN_postMul_1
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== MulAddRecFN_postMul_1 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     5768 wires
+     6667 wire bits
+       46 public wires
+      945 public wire bits
+       19 ports
+      274 port bits
+     5791 cells
+     1642   $_ANDNOT_
+       66   $_AND_
+     1260   $_MUX_
+      135   $_NAND_
+      341   $_NOR_
+      542   $_NOT_
+      142   $_ORNOT_
+     1387   $_OR_
+      125   $_XNOR_
+      151   $_XOR_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module MulAddRecFN_postMul_1...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\MulAddRecFN_postMul_1':
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\MulAddRecFN_postMul_1' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 5791 gates and 5995 wires to a netlist network with 204 inputs and 69 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.07 sec
+ABC: Memory =   11.38 MB. Time =     0.07 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:       91
+ABC RESULTS:           AND3_X1 cells:       45
+ABC RESULTS:           AND4_X1 cells:       15
+ABC RESULTS:         AOI211_X1 cells:       60
+ABC RESULTS:          AOI21_X1 cells:      305
+ABC RESULTS:         AOI221_X1 cells:       25
+ABC RESULTS:         AOI222_X1 cells:        2
+ABC RESULTS:          AOI22_X1 cells:       50
+ABC RESULTS:            INV_X1 cells:      256
+ABC RESULTS:           MUX2_X1 cells:      373
+ABC RESULTS:          NAND2_X1 cells:      393
+ABC RESULTS:          NAND3_X1 cells:       90
+ABC RESULTS:          NAND4_X1 cells:       48
+ABC RESULTS:           NOR2_X1 cells:      350
+ABC RESULTS:           NOR3_X1 cells:       85
+ABC RESULTS:           NOR4_X1 cells:       56
+ABC RESULTS:         OAI211_X1 cells:       93
+ABC RESULTS:          OAI21_X1 cells:      377
+ABC RESULTS:         OAI221_X1 cells:       90
+ABC RESULTS:         OAI222_X1 cells:       18
+ABC RESULTS:          OAI22_X1 cells:       59
+ABC RESULTS:          OAI33_X1 cells:       86
+ABC RESULTS:            OR2_X1 cells:       76
+ABC RESULTS:            OR3_X1 cells:       18
+ABC RESULTS:            OR4_X1 cells:       13
+ABC RESULTS:          XNOR2_X1 cells:      139
+ABC RESULTS:           XOR2_X1 cells:       71
+ABC RESULTS:        internal signals:     5722
+ABC RESULTS:           input signals:      204
+ABC RESULTS:          output signals:       69
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \MulAddRecFN_postMul_1..
+Removed 0 unused cells and 6666 unused wires.
+<suppressed ~672 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\MulAddRecFN_postMul_1'.
+
+11. Printing statistics.
+
+=== MulAddRecFN_postMul_1 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     3235        - wires
+     3490        - wire bits
+       19        - public wires
+      274        - public wire bits
+       19        - ports
+      274        - port bits
+     3285  3850.35 cells
+       91   96.824   AND2_X1
+       45    59.85   AND3_X1
+       15    23.94   AND4_X1
+       60     79.8   AOI211_X1
+      305   324.52   AOI21_X1
+       25     39.9   AOI221_X1
+        2    4.256   AOI222_X1
+       50     66.5   AOI22_X1
+      256  136.192   INV_X1
+        1    0.532   LOGIC0_X1
+      373  694.526   MUX2_X1
+      393  313.614   NAND2_X1
+       90    95.76   NAND3_X1
+       48    63.84   NAND4_X1
+      350    279.3   NOR2_X1
+       85    90.44   NOR3_X1
+       56    74.48   NOR4_X1
+       93   123.69   OAI211_X1
+      377  401.128   OAI21_X1
+       90   143.64   OAI221_X1
+       18   38.304   OAI222_X1
+       59    78.47   OAI22_X1
+       86  160.132   OAI33_X1
+       76   80.864   OR2_X1
+       18    23.94   OR3_X1
+       13   20.748   OR4_X1
+      139  221.844   XNOR2_X1
+       71  113.316   XOR2_X1
+
+   Chip area for module '\MulAddRecFN_postMul_1': 3850.350000
+     of which used for sequential elements: 0.000000 (0.00%)
+
+End of script. Logfile hash: e63a931b70, CPU: user 15.17s system 0.48s, MEM: 784.88 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 23% 11x proc_mux (4 sec), 15% 2x abc (2 sec), ...

@@ -1,0 +1,33 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/bp_quad/bsg_async_ptr_gray_lg_size_p4/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_async_ptr_gray_lg_size_p4.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_async_ptr_gray_lg_size_p4.v' to AST representation.
+Generating RTLIL representation for module `\bsg_async_ptr_gray_lg_size_p4'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \bsg_async_ptr_gray_lg_size_p4
+ERROR: Module `\bsg_launch_sync_sync_width_p4_use_negedge_for_launch_p0_use_async_reset_p0' referenced in module `\bsg_async_ptr_gray_lg_size_p4' in cell `\ptr_sync' is not part of the design.

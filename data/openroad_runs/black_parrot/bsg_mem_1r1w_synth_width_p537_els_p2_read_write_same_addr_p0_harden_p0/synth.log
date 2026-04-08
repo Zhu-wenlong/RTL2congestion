@@ -1,0 +1,1429 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v' to AST representation.
+Generating RTLIL representation for module `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~12 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1107$1787'.
+     1/22: $0\mem[1073:0] [140:42]
+     2/22: $0\mem[1073:0] [41:5]
+     3/22: $0\mem[1073:0] [4]
+     4/22: $0\mem[1073:0] [239:141]
+     5/22: $0\mem[1073:0] [3]
+     6/22: $0\mem[1073:0] [338:240]
+     7/22: $0\mem[1073:0] [2]
+     8/22: $0\mem[1073:0] [437:339]
+     9/22: $0\mem[1073:0] [1]
+    10/22: $0\mem[1073:0] [536:438]
+    11/22: $0\mem[1073:0] [0]
+    12/22: $0\mem[1073:0] [578:542]
+    13/22: $0\mem[1073:0] [541]
+    14/22: $0\mem[1073:0] [776:678]
+    15/22: $0\mem[1073:0] [540]
+    16/22: $0\mem[1073:0] [875:777]
+    17/22: $0\mem[1073:0] [539]
+    18/22: $0\mem[1073:0] [974:876]
+    19/22: $0\mem[1073:0] [538]
+    20/22: $0\mem[1073:0] [1073:975]
+    21/22: $0\mem[1073:0] [537]
+    22/22: $0\mem[1073:0] [677:579]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.\mem' using process `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1107$1787'.
+  created $dff cell `$procdff$1832' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 12 empty switches in `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1107$1787'.
+Removing empty process `bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1107$1787'.
+Cleaned up 12 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+<suppressed ~540 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+Removed 2 unused cells and 590 unused wires.
+<suppressed ~6 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Computing hashes of 1099 cells of `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Finding duplicate cells in `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Removed a total of 0 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1098$1779.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1096$1777.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1094$1775.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1092$1773.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1090$1771.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1088$1769.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1086$1767.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1084$1765.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1082$1763.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1080$1761.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1078$1759.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1076$1757.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1074$1755.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1072$1753.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1070$1751.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1068$1749.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1066$1747.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1064$1745.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1062$1743.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1060$1741.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1058$1739.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1056$1737.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1054$1735.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1052$1733.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1050$1731.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1048$1729.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1046$1727.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1044$1725.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1042$1723.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1040$1721.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1038$1719.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1036$1717.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1034$1715.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1032$1713.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1030$1711.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1028$1709.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1026$1707.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1024$1705.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1022$1703.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1020$1701.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1018$1699.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1016$1697.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1014$1695.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1012$1693.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1010$1691.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1008$1689.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1006$1687.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1004$1685.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1002$1683.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1000$1681.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:998$1679.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:996$1677.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:994$1675.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:992$1673.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:990$1671.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:988$1669.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:986$1667.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:984$1665.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:982$1663.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:980$1661.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:978$1659.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:976$1657.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:974$1655.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:972$1653.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:970$1651.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:968$1649.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:966$1647.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:964$1645.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:962$1643.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:960$1641.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:958$1639.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:956$1637.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:954$1635.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:952$1633.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:950$1631.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:948$1629.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:946$1627.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:944$1625.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:942$1623.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:940$1621.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:938$1619.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:936$1617.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:934$1615.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:932$1613.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:930$1611.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:928$1609.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:926$1607.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:924$1605.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:922$1603.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:920$1601.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:918$1599.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:916$1597.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:914$1595.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:912$1593.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:910$1591.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:908$1589.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:906$1587.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:904$1585.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:902$1583.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:900$1581.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:898$1579.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:896$1577.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:894$1575.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:892$1573.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:890$1571.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:888$1569.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:886$1567.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:884$1565.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:882$1563.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:880$1561.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:878$1559.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:876$1557.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:874$1555.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:872$1553.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:870$1551.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:868$1549.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:866$1547.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:864$1545.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:862$1543.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:860$1541.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:858$1539.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:856$1537.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:854$1535.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:852$1533.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:850$1531.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:848$1529.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:846$1527.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:844$1525.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:842$1523.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:840$1521.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:838$1519.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:836$1517.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:834$1515.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:832$1513.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:830$1511.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:828$1509.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:826$1507.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:824$1505.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:822$1503.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:820$1501.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:818$1499.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:816$1497.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:814$1495.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:812$1493.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:810$1491.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:808$1489.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:806$1487.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:804$1485.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:802$1483.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:800$1481.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:798$1479.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:796$1477.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:794$1475.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:792$1473.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:790$1471.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:788$1469.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:786$1467.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:784$1465.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:782$1463.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:780$1461.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:778$1459.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:776$1457.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:774$1455.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:772$1453.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:770$1451.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:768$1449.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:766$1447.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:764$1445.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:762$1443.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:760$1441.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:758$1439.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:756$1437.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:754$1435.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:752$1433.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:750$1431.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:748$1429.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:746$1427.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:744$1425.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:742$1423.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:740$1421.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:738$1419.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:736$1417.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:734$1415.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:732$1413.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:730$1411.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:728$1409.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:726$1407.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:724$1405.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:722$1403.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:720$1401.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:718$1399.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:716$1397.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:714$1395.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:712$1393.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:710$1391.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:708$1389.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:706$1387.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:704$1385.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:702$1383.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:700$1381.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:698$1379.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:696$1377.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:694$1375.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:692$1373.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:690$1371.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:688$1369.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:686$1367.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:684$1365.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:682$1363.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:680$1361.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:678$1359.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:676$1357.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:674$1355.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:672$1353.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:670$1351.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:668$1349.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:666$1347.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:664$1345.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:662$1343.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:660$1341.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:658$1339.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:656$1337.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:654$1335.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:652$1333.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:650$1331.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:648$1329.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:646$1327.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:644$1325.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:642$1323.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:640$1321.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:638$1319.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:636$1317.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:634$1315.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:632$1313.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:630$1311.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:628$1309.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:626$1307.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:624$1305.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:622$1303.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:620$1301.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:618$1299.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:616$1297.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:614$1295.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:612$1293.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:610$1291.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:608$1289.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:606$1287.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:604$1285.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:602$1283.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:600$1281.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:598$1279.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:596$1277.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:594$1275.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:592$1273.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:590$1271.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:588$1269.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:586$1267.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:584$1265.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:582$1263.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:580$1261.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:578$1259.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:576$1257.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:574$1255.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:572$1253.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:570$1251.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:568$1249.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:566$1247.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:564$1245.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:562$1243.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:560$1241.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:558$1239.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:556$1237.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:554$1235.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:552$1233.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:550$1231.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:548$1229.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:546$1227.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:544$1225.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:542$1223.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:540$1221.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:538$1219.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:536$1217.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:534$1215.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:532$1213.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:530$1211.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:528$1209.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:526$1207.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:524$1205.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:522$1203.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:520$1201.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:518$1199.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:516$1197.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:514$1195.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:512$1193.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:510$1191.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:508$1189.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:506$1187.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:504$1185.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:502$1183.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:500$1181.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:498$1179.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:496$1177.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:494$1175.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:492$1173.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:490$1171.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:488$1169.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:486$1167.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:484$1165.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:482$1163.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:480$1161.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:478$1159.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:476$1157.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:474$1155.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:472$1153.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:470$1151.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:468$1149.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:466$1147.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:464$1145.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:462$1143.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:460$1141.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:458$1139.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:456$1137.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:454$1135.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:452$1133.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:450$1131.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:448$1129.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:446$1127.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:444$1125.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:442$1123.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:440$1121.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:438$1119.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:436$1117.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:434$1115.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:432$1113.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:430$1111.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:428$1109.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:426$1107.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:424$1105.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:422$1103.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:420$1101.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:418$1099.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:416$1097.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:414$1095.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:412$1093.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:410$1091.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:408$1089.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:406$1087.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:404$1085.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:402$1083.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:400$1081.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:398$1079.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:396$1077.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:394$1075.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:392$1073.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:390$1071.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:388$1069.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:386$1067.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:384$1065.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:382$1063.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:380$1061.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:378$1059.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:376$1057.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:374$1055.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:372$1053.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:370$1051.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:368$1049.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:366$1047.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:364$1045.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:362$1043.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:360$1041.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:358$1039.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:356$1037.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:354$1035.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:352$1033.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:350$1031.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:348$1029.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:346$1027.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:344$1025.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:342$1023.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:340$1021.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:338$1019.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:336$1017.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:334$1015.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:332$1013.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:330$1011.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:328$1009.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:326$1007.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:324$1005.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:322$1003.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:320$1001.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:318$999.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:316$997.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:314$995.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:312$993.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:310$991.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:308$989.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:306$987.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:304$985.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:302$983.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:300$981.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:298$979.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:296$977.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:294$975.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:292$973.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:290$971.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:288$969.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:286$967.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:284$965.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:282$963.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:280$961.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:278$959.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:276$957.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:274$955.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:272$953.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:270$951.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:268$949.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:266$947.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:264$945.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:262$943.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:260$941.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:258$939.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:256$937.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:254$935.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:252$933.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:250$931.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:248$929.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:246$927.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:244$925.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:242$923.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:240$921.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:238$919.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:236$917.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:234$915.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:232$913.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:230$911.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:228$909.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:226$907.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:224$905.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:222$903.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:220$901.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:218$899.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:216$897.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:214$895.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:212$893.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:210$891.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:208$889.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:206$887.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:204$885.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:202$883.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:200$881.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:198$879.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:196$877.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:194$875.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:192$873.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:190$871.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:188$869.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:186$867.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:184$865.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:182$863.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:180$861.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:178$859.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:176$857.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:174$855.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:172$853.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:170$851.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:168$849.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:166$847.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:164$845.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:162$843.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:160$841.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:158$839.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:156$837.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:154$835.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:152$833.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:150$831.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:148$829.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:146$827.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:144$825.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:142$823.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:140$821.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:138$819.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:136$817.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:134$815.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:132$813.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:130$811.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:128$809.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:126$807.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:124$805.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:122$803.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:120$801.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:118$799.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:116$797.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:114$795.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:112$793.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:110$791.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:108$789.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:106$787.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:104$785.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:102$783.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:100$781.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:98$779.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:96$777.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:94$775.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:92$773.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:90$771.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:88$769.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:86$767.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:84$765.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:82$763.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:80$761.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:78$759.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:76$757.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:74$755.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:72$753.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:70$751.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:68$749.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:66$747.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:64$745.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:62$743.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:60$741.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:58$739.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:56$737.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:54$735.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:52$733.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:50$731.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:48$729.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:46$727.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:44$725.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:42$723.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:40$721.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:38$719.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:36$717.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:34$715.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:32$713.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:30$711.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:28$709.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:25$707.
+Removed 537 multiplexer ports.
+<suppressed ~1657 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Computing hashes of 562 cells of `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Finding duplicate cells in `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Removed a total of 0 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+Removed 0 unused cells and 537 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~1120 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Computing hashes of 562 cells of `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Finding duplicate cells in `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+
+3.7.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Computing hashes of 562 cells of `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Finding duplicate cells in `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~1120 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Computing hashes of 562 cells of `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Finding duplicate cells in `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$1832 ($dff) from module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0 (D = { \w_data_i [536:438] \w_data_i [0] }, Q = { \mem [536:438] \mem [0] }).
+Adding EN signal on $procdff$1832 ($dff) from module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0 (D = { \w_data_i [437:339] \w_data_i [1] }, Q = { \mem [437:339] \mem [1] }).
+Adding EN signal on $procdff$1832 ($dff) from module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0 (D = { \w_data_i [338:240] \w_data_i [2] }, Q = { \mem [338:240] \mem [2] }).
+Adding EN signal on $procdff$1832 ($dff) from module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0 (D = { \w_data_i [239:141] \w_data_i [3] }, Q = { \mem [239:141] \mem [3] }).
+Adding EN signal on $procdff$1832 ($dff) from module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0 (D = { \w_data_i [140:42] \w_data_i [4] }, Q = { \mem [140:42] \mem [4] }).
+Adding EN signal on $procdff$1832 ($dff) from module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0 (D = \w_data_i [41:5], Q = \mem [41:5]).
+Adding EN signal on $procdff$1832 ($dff) from module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0 (D = { \w_data_i [536:438] \w_data_i [0] }, Q = { \mem [1073:975] \mem [537] }).
+Adding EN signal on $procdff$1832 ($dff) from module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0 (D = { \w_data_i [437:339] \w_data_i [1] }, Q = { \mem [974:876] \mem [538] }).
+Adding EN signal on $procdff$1832 ($dff) from module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0 (D = { \w_data_i [338:240] \w_data_i [2] }, Q = { \mem [875:777] \mem [539] }).
+Adding EN signal on $procdff$1832 ($dff) from module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0 (D = { \w_data_i [239:141] \w_data_i [3] }, Q = { \mem [776:678] \mem [540] }).
+Adding EN signal on $procdff$1832 ($dff) from module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0 (D = { \w_data_i [140:42] \w_data_i [4] }, Q = { \mem [677:579] \mem [541] }).
+Adding EN signal on $procdff$1832 ($dff) from module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0 (D = \w_data_i [41:5], Q = \mem [578:542]).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+Removed 22 unused cells and 1 unused wires.
+<suppressed ~23 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~1076 debug messages>
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+Performed a total of 0 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Computing hashes of 551 cells of `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Finding duplicate cells in `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Removed a total of 0 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+
+3.9.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0:
+  created 0 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Computing hashes of 551 cells of `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Finding duplicate cells in `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~1076 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Computing hashes of 551 cells of `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Finding duplicate cells in `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+
+3.15.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Computing hashes of 551 cells of `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Finding duplicate cells in `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Removed a total of 0 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Computing hashes of 551 cells of `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Finding duplicate cells in `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~1076 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/black_parrot/bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.v:1100$1784:
+      Old ports: A=12'000000000000, B={ \w_addr_i \w_addr_i \w_addr_i \w_addr_i \w_addr_i \w_addr_i \N5 \N5 \N5 \N5 \N5 \N5 }, Y={ \N18 \N17 \N16 \N15 \N14 \N13 \N12 \N11 \N10 \N9 \N8 \N7 }
+      New ports: A=2'00, B={ \w_addr_i \N5 }, Y={ \N13 \N7 }
+      New connections: { \N18 \N17 \N16 \N15 \N14 \N12 \N11 \N10 \N9 \N8 } = { \N13 \N13 \N13 \N13 \N13 \N7 \N7 \N7 \N7 \N7 }
+  Optimizing cells in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+Performed a total of 1 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Computing hashes of 551 cells of `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Finding duplicate cells in `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+
+3.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~1076 debug messages>
+
+3.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+Performed a total of 0 changes.
+
+3.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Computing hashes of 551 cells of `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Finding duplicate cells in `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Removed a total of 0 cells.
+
+3.20.14. Executing OPT_SHARE pass.
+
+3.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+
+3.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+
+3.20.18. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $not.
+No more expansions possible.
+<suppressed ~628 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Computing hashes of 1614 cells of `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Finding duplicate cells in `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Removed a total of 0 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0' to `<abc-temp-dir>/input.blif'..
+
+3.23.1.1. Executed ABC.
+Extracted 540 gates and 1618 wires to a netlist network with 1077 inputs and 539 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        1
+ABC RESULTS:            ANDNOT cells:        1
+ABC RESULTS:               MUX cells:      537
+ABC RESULTS:        internal signals:        2
+ABC RESULTS:           input signals:     1077
+ABC RESULTS:          output signals:      539
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Computing hashes of 1613 cells of `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Finding duplicate cells in `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+Removed a total of 0 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+Removed 0 unused cells and 1617 unused wires.
+<suppressed ~2 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'. Setting top module to bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       23 wires
+     2168 wire bits
+       23 public wires
+     2168 public wire bits
+        8 ports
+     1080 port bits
+     1613 cells
+        1   $_ANDNOT_
+        1   $_AND_
+     1074   $_DFFE_PP_
+      537   $_MUX_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0':
+  mapped 1074 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 1613 gates and 3227 wires to a netlist network with 1614 inputs and 1611 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.08 sec
+ABC: Memory =   11.38 MB. Time =     0.08 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:        1
+ABC RESULTS:            INV_X1 cells:        1
+ABC RESULTS:           MUX2_X1 cells:     1611
+ABC RESULTS:           NOR2_X1 cells:        1
+ABC RESULTS:        internal signals:        2
+ABC RESULTS:           input signals:     1614
+ABC RESULTS:          output signals:     1611
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0..
+Removed 0 unused cells and 3239 unused wires.
+<suppressed ~15 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0'.
+
+11. Printing statistics.
+
+=== bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     3233        - wires
+     4305        - wire bits
+     1082        - public wires
+     2154        - public wire bits
+        8        - ports
+     1080        - port bits
+     2688 7.86E+03 cells
+        1    1.064   AND2_X1
+     1074 4.86E+03   DFF_X1
+        1    0.532   INV_X1
+     1611    3E+03   MUX2_X1
+        1    0.798   NOR2_X1
+
+   Chip area for module '\bsg_mem_1r1w_synth_width_p537_els_p2_read_write_same_addr_p0_harden_p0': 7858.704000
+     of which used for sequential elements: 4856.628000 (61.80%)
+
+End of script. Logfile hash: 2ae5d9b3a6, CPU: user 0.67s system 0.04s, MEM: 46.29 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 39% 2x abc (0 sec), 14% 2x write_verilog (0 sec), ...

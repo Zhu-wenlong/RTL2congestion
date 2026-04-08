@@ -1,0 +1,1139 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/bp_multi_top/bsg_shift_reg_width_p115_stages_p2/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v' to AST representation.
+Generating RTLIL representation for module `\bsg_shift_reg_width_p115_stages_p2'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \bsg_shift_reg_width_p115_stages_p2
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \bsg_shift_reg_width_p115_stages_p2
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+Cleaned up 1 empty switch.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 118 redundant assignments.
+Promoted 118 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\data_o' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$712' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\valid_o' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$713' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__115_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$714' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__114_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$715' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__113_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$716' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__112_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$717' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__111_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$718' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__110_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$719' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__109_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$720' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__108_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$721' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__107_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$722' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__106_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$723' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__105_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$724' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__104_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$725' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__103_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$726' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__102_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$727' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__101_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$728' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__100_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$729' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__99_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$730' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__98_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$731' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__97_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$732' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__96_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$733' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__95_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$734' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__94_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$735' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__93_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$736' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__92_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$737' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__91_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$738' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__90_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$739' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__89_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$740' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__88_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$741' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__87_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$742' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__86_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$743' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__85_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$744' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__84_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$745' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__83_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$746' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__82_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$747' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__81_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$748' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__80_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$749' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__79_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$750' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__78_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$751' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__77_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$752' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__76_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$753' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__75_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$754' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__74_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$755' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__73_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$756' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__72_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$757' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__71_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$758' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__70_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$759' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__69_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$760' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__68_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$761' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__67_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$762' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__66_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$763' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__65_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$764' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__64_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$765' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__63_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$766' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__62_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$767' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__61_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$768' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__60_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$769' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__59_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$770' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__58_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$771' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__57_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$772' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__56_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$773' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__55_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$774' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__54_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$775' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__53_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$776' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__52_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$777' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__51_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$778' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__50_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$779' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__49_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$780' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__48_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$781' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__47_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$782' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__46_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$783' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__45_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$784' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__44_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$785' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__43_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$786' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__42_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$787' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__41_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$788' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__40_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$789' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__39_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$790' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__38_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$791' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__37_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$792' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__36_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$793' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__35_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$794' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__34_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$795' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__33_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$796' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__32_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$797' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__31_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$798' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__30_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$799' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__29_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$800' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__28_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$801' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__27_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$802' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__26_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$803' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__25_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$804' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__24_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$805' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__23_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$806' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__22_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$807' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__21_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$808' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__20_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$809' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__19_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$810' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__18_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$811' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__17_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$812' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__16_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$813' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__15_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$814' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__14_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$815' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__13_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$816' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__12_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$817' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__11_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$818' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__10_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$819' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__9_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$820' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__8_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$821' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__7_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$822' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__6_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$823' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__5_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$824' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__4_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$825' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__3_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$826' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__2_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$827' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__1_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$828' with positive edge clock.
+Creating register for signal `\bsg_shift_reg_width_p115_stages_p2.\shift_r_0__0_' using process `\bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+  created $dff cell `$procdff$829' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `bsg_shift_reg_width_p115_stages_p2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:60$711'.
+Cleaned up 0 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_shift_reg_width_p115_stages_p2.
+<suppressed ~2 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_shift_reg_width_p115_stages_p2.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_shift_reg_width_p115_stages_p2..
+Removed 1 unused cells and 123 unused wires.
+<suppressed ~4 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module bsg_shift_reg_width_p115_stages_p2...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_shift_reg_width_p115_stages_p2.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_shift_reg_width_p115_stages_p2'.
+Computing hashes of 120 cells of `\bsg_shift_reg_width_p115_stages_p2'.
+Finding duplicate cells in `\bsg_shift_reg_width_p115_stages_p2'.
+Removed a total of 0 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_shift_reg_width_p115_stages_p2..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_multi_top/bsg_shift_reg_width_p115_stages_p2.v:55$708.
+Removed 1 multiplexer ports.
+<suppressed ~3 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_shift_reg_width_p115_stages_p2.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_shift_reg_width_p115_stages_p2'.
+Computing hashes of 119 cells of `\bsg_shift_reg_width_p115_stages_p2'.
+Finding duplicate cells in `\bsg_shift_reg_width_p115_stages_p2'.
+Removed a total of 0 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_shift_reg_width_p115_stages_p2..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_shift_reg_width_p115_stages_p2.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_shift_reg_width_p115_stages_p2..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_shift_reg_width_p115_stages_p2.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_shift_reg_width_p115_stages_p2'.
+Computing hashes of 119 cells of `\bsg_shift_reg_width_p115_stages_p2'.
+Finding duplicate cells in `\bsg_shift_reg_width_p115_stages_p2'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_shift_reg_width_p115_stages_p2..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_shift_reg_width_p115_stages_p2.
+
+3.7.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_shift_reg_width_p115_stages_p2..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_shift_reg_width_p115_stages_p2.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_shift_reg_width_p115_stages_p2'.
+Computing hashes of 119 cells of `\bsg_shift_reg_width_p115_stages_p2'.
+Finding duplicate cells in `\bsg_shift_reg_width_p115_stages_p2'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_shift_reg_width_p115_stages_p2..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_shift_reg_width_p115_stages_p2.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_shift_reg_width_p115_stages_p2'.
+Computing hashes of 119 cells of `\bsg_shift_reg_width_p115_stages_p2'.
+Finding duplicate cells in `\bsg_shift_reg_width_p115_stages_p2'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$829 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [0], Q = \shift_r_0__0_, rval = 1'0).
+Adding SRST signal on $procdff$827 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [2], Q = \shift_r_0__2_, rval = 1'0).
+Adding SRST signal on $procdff$828 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [1], Q = \shift_r_0__1_, rval = 1'0).
+Adding SRST signal on $procdff$712 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = { \shift_r_0__114_ \shift_r_0__113_ \shift_r_0__112_ \shift_r_0__111_ \shift_r_0__110_ \shift_r_0__109_ \shift_r_0__108_ \shift_r_0__107_ \shift_r_0__106_ \shift_r_0__105_ \shift_r_0__104_ \shift_r_0__103_ \shift_r_0__102_ \shift_r_0__101_ \shift_r_0__100_ \shift_r_0__99_ \shift_r_0__98_ \shift_r_0__97_ \shift_r_0__96_ \shift_r_0__95_ \shift_r_0__94_ \shift_r_0__93_ \shift_r_0__92_ \shift_r_0__91_ \shift_r_0__90_ \shift_r_0__89_ \shift_r_0__88_ \shift_r_0__87_ \shift_r_0__86_ \shift_r_0__85_ \shift_r_0__84_ \shift_r_0__83_ \shift_r_0__82_ \shift_r_0__81_ \shift_r_0__80_ \shift_r_0__79_ \shift_r_0__78_ \shift_r_0__77_ \shift_r_0__76_ \shift_r_0__75_ \shift_r_0__74_ \shift_r_0__73_ \shift_r_0__72_ \shift_r_0__71_ \shift_r_0__70_ \shift_r_0__69_ \shift_r_0__68_ \shift_r_0__67_ \shift_r_0__66_ \shift_r_0__65_ \shift_r_0__64_ \shift_r_0__63_ \shift_r_0__62_ \shift_r_0__61_ \shift_r_0__60_ \shift_r_0__59_ \shift_r_0__58_ \shift_r_0__57_ \shift_r_0__56_ \shift_r_0__55_ \shift_r_0__54_ \shift_r_0__53_ \shift_r_0__52_ \shift_r_0__51_ \shift_r_0__50_ \shift_r_0__49_ \shift_r_0__48_ \shift_r_0__47_ \shift_r_0__46_ \shift_r_0__45_ \shift_r_0__44_ \shift_r_0__43_ \shift_r_0__42_ \shift_r_0__41_ \shift_r_0__40_ \shift_r_0__39_ \shift_r_0__38_ \shift_r_0__37_ \shift_r_0__36_ \shift_r_0__35_ \shift_r_0__34_ \shift_r_0__33_ \shift_r_0__32_ \shift_r_0__31_ \shift_r_0__30_ \shift_r_0__29_ \shift_r_0__28_ \shift_r_0__27_ \shift_r_0__26_ \shift_r_0__25_ \shift_r_0__24_ \shift_r_0__23_ \shift_r_0__22_ \shift_r_0__21_ \shift_r_0__20_ \shift_r_0__19_ \shift_r_0__18_ \shift_r_0__17_ \shift_r_0__16_ \shift_r_0__15_ \shift_r_0__14_ \shift_r_0__13_ \shift_r_0__12_ \shift_r_0__11_ \shift_r_0__10_ \shift_r_0__9_ \shift_r_0__8_ \shift_r_0__7_ \shift_r_0__6_ \shift_r_0__5_ \shift_r_0__4_ \shift_r_0__3_ \shift_r_0__2_ \shift_r_0__1_ \shift_r_0__0_ }, Q = \data_o, rval = 115'0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000).
+Adding SRST signal on $procdff$713 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \shift_r_0__115_, Q = \valid_o, rval = 1'0).
+Adding SRST signal on $procdff$714 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \valid_i, Q = \shift_r_0__115_, rval = 1'0).
+Adding SRST signal on $procdff$715 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [114], Q = \shift_r_0__114_, rval = 1'0).
+Adding SRST signal on $procdff$716 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [113], Q = \shift_r_0__113_, rval = 1'0).
+Adding SRST signal on $procdff$717 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [112], Q = \shift_r_0__112_, rval = 1'0).
+Adding SRST signal on $procdff$718 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [111], Q = \shift_r_0__111_, rval = 1'0).
+Adding SRST signal on $procdff$719 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [110], Q = \shift_r_0__110_, rval = 1'0).
+Adding SRST signal on $procdff$720 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [109], Q = \shift_r_0__109_, rval = 1'0).
+Adding SRST signal on $procdff$721 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [108], Q = \shift_r_0__108_, rval = 1'0).
+Adding SRST signal on $procdff$722 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [107], Q = \shift_r_0__107_, rval = 1'0).
+Adding SRST signal on $procdff$723 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [106], Q = \shift_r_0__106_, rval = 1'0).
+Adding SRST signal on $procdff$724 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [105], Q = \shift_r_0__105_, rval = 1'0).
+Adding SRST signal on $procdff$725 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [104], Q = \shift_r_0__104_, rval = 1'0).
+Adding SRST signal on $procdff$726 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [103], Q = \shift_r_0__103_, rval = 1'0).
+Adding SRST signal on $procdff$727 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [102], Q = \shift_r_0__102_, rval = 1'0).
+Adding SRST signal on $procdff$728 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [101], Q = \shift_r_0__101_, rval = 1'0).
+Adding SRST signal on $procdff$729 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [100], Q = \shift_r_0__100_, rval = 1'0).
+Adding SRST signal on $procdff$730 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [99], Q = \shift_r_0__99_, rval = 1'0).
+Adding SRST signal on $procdff$731 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [98], Q = \shift_r_0__98_, rval = 1'0).
+Adding SRST signal on $procdff$732 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [97], Q = \shift_r_0__97_, rval = 1'0).
+Adding SRST signal on $procdff$733 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [96], Q = \shift_r_0__96_, rval = 1'0).
+Adding SRST signal on $procdff$734 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [95], Q = \shift_r_0__95_, rval = 1'0).
+Adding SRST signal on $procdff$735 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [94], Q = \shift_r_0__94_, rval = 1'0).
+Adding SRST signal on $procdff$736 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [93], Q = \shift_r_0__93_, rval = 1'0).
+Adding SRST signal on $procdff$737 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [92], Q = \shift_r_0__92_, rval = 1'0).
+Adding SRST signal on $procdff$738 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [91], Q = \shift_r_0__91_, rval = 1'0).
+Adding SRST signal on $procdff$739 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [90], Q = \shift_r_0__90_, rval = 1'0).
+Adding SRST signal on $procdff$740 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [89], Q = \shift_r_0__89_, rval = 1'0).
+Adding SRST signal on $procdff$741 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [88], Q = \shift_r_0__88_, rval = 1'0).
+Adding SRST signal on $procdff$742 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [87], Q = \shift_r_0__87_, rval = 1'0).
+Adding SRST signal on $procdff$743 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [86], Q = \shift_r_0__86_, rval = 1'0).
+Adding SRST signal on $procdff$744 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [85], Q = \shift_r_0__85_, rval = 1'0).
+Adding SRST signal on $procdff$745 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [84], Q = \shift_r_0__84_, rval = 1'0).
+Adding SRST signal on $procdff$746 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [83], Q = \shift_r_0__83_, rval = 1'0).
+Adding SRST signal on $procdff$747 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [82], Q = \shift_r_0__82_, rval = 1'0).
+Adding SRST signal on $procdff$748 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [81], Q = \shift_r_0__81_, rval = 1'0).
+Adding SRST signal on $procdff$749 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [80], Q = \shift_r_0__80_, rval = 1'0).
+Adding SRST signal on $procdff$750 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [79], Q = \shift_r_0__79_, rval = 1'0).
+Adding SRST signal on $procdff$751 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [78], Q = \shift_r_0__78_, rval = 1'0).
+Adding SRST signal on $procdff$752 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [77], Q = \shift_r_0__77_, rval = 1'0).
+Adding SRST signal on $procdff$753 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [76], Q = \shift_r_0__76_, rval = 1'0).
+Adding SRST signal on $procdff$754 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [75], Q = \shift_r_0__75_, rval = 1'0).
+Adding SRST signal on $procdff$755 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [74], Q = \shift_r_0__74_, rval = 1'0).
+Adding SRST signal on $procdff$756 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [73], Q = \shift_r_0__73_, rval = 1'0).
+Adding SRST signal on $procdff$757 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [72], Q = \shift_r_0__72_, rval = 1'0).
+Adding SRST signal on $procdff$758 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [71], Q = \shift_r_0__71_, rval = 1'0).
+Adding SRST signal on $procdff$759 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [70], Q = \shift_r_0__70_, rval = 1'0).
+Adding SRST signal on $procdff$760 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [69], Q = \shift_r_0__69_, rval = 1'0).
+Adding SRST signal on $procdff$761 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [68], Q = \shift_r_0__68_, rval = 1'0).
+Adding SRST signal on $procdff$762 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [67], Q = \shift_r_0__67_, rval = 1'0).
+Adding SRST signal on $procdff$763 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [66], Q = \shift_r_0__66_, rval = 1'0).
+Adding SRST signal on $procdff$764 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [65], Q = \shift_r_0__65_, rval = 1'0).
+Adding SRST signal on $procdff$765 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [64], Q = \shift_r_0__64_, rval = 1'0).
+Adding SRST signal on $procdff$766 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [63], Q = \shift_r_0__63_, rval = 1'0).
+Adding SRST signal on $procdff$767 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [62], Q = \shift_r_0__62_, rval = 1'0).
+Adding SRST signal on $procdff$768 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [61], Q = \shift_r_0__61_, rval = 1'0).
+Adding SRST signal on $procdff$769 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [60], Q = \shift_r_0__60_, rval = 1'0).
+Adding SRST signal on $procdff$770 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [59], Q = \shift_r_0__59_, rval = 1'0).
+Adding SRST signal on $procdff$771 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [58], Q = \shift_r_0__58_, rval = 1'0).
+Adding SRST signal on $procdff$772 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [57], Q = \shift_r_0__57_, rval = 1'0).
+Adding SRST signal on $procdff$773 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [56], Q = \shift_r_0__56_, rval = 1'0).
+Adding SRST signal on $procdff$774 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [55], Q = \shift_r_0__55_, rval = 1'0).
+Adding SRST signal on $procdff$775 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [54], Q = \shift_r_0__54_, rval = 1'0).
+Adding SRST signal on $procdff$776 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [53], Q = \shift_r_0__53_, rval = 1'0).
+Adding SRST signal on $procdff$777 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [52], Q = \shift_r_0__52_, rval = 1'0).
+Adding SRST signal on $procdff$778 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [51], Q = \shift_r_0__51_, rval = 1'0).
+Adding SRST signal on $procdff$779 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [50], Q = \shift_r_0__50_, rval = 1'0).
+Adding SRST signal on $procdff$780 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [49], Q = \shift_r_0__49_, rval = 1'0).
+Adding SRST signal on $procdff$781 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [48], Q = \shift_r_0__48_, rval = 1'0).
+Adding SRST signal on $procdff$782 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [47], Q = \shift_r_0__47_, rval = 1'0).
+Adding SRST signal on $procdff$783 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [46], Q = \shift_r_0__46_, rval = 1'0).
+Adding SRST signal on $procdff$784 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [45], Q = \shift_r_0__45_, rval = 1'0).
+Adding SRST signal on $procdff$785 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [44], Q = \shift_r_0__44_, rval = 1'0).
+Adding SRST signal on $procdff$786 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [43], Q = \shift_r_0__43_, rval = 1'0).
+Adding SRST signal on $procdff$787 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [42], Q = \shift_r_0__42_, rval = 1'0).
+Adding SRST signal on $procdff$788 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [41], Q = \shift_r_0__41_, rval = 1'0).
+Adding SRST signal on $procdff$789 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [40], Q = \shift_r_0__40_, rval = 1'0).
+Adding SRST signal on $procdff$790 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [39], Q = \shift_r_0__39_, rval = 1'0).
+Adding SRST signal on $procdff$791 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [38], Q = \shift_r_0__38_, rval = 1'0).
+Adding SRST signal on $procdff$792 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [37], Q = \shift_r_0__37_, rval = 1'0).
+Adding SRST signal on $procdff$793 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [36], Q = \shift_r_0__36_, rval = 1'0).
+Adding SRST signal on $procdff$794 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [35], Q = \shift_r_0__35_, rval = 1'0).
+Adding SRST signal on $procdff$795 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [34], Q = \shift_r_0__34_, rval = 1'0).
+Adding SRST signal on $procdff$796 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [33], Q = \shift_r_0__33_, rval = 1'0).
+Adding SRST signal on $procdff$797 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [32], Q = \shift_r_0__32_, rval = 1'0).
+Adding SRST signal on $procdff$798 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [31], Q = \shift_r_0__31_, rval = 1'0).
+Adding SRST signal on $procdff$799 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [30], Q = \shift_r_0__30_, rval = 1'0).
+Adding SRST signal on $procdff$800 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [29], Q = \shift_r_0__29_, rval = 1'0).
+Adding SRST signal on $procdff$801 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [28], Q = \shift_r_0__28_, rval = 1'0).
+Adding SRST signal on $procdff$802 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [27], Q = \shift_r_0__27_, rval = 1'0).
+Adding SRST signal on $procdff$803 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [26], Q = \shift_r_0__26_, rval = 1'0).
+Adding SRST signal on $procdff$804 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [25], Q = \shift_r_0__25_, rval = 1'0).
+Adding SRST signal on $procdff$805 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [24], Q = \shift_r_0__24_, rval = 1'0).
+Adding SRST signal on $procdff$806 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [23], Q = \shift_r_0__23_, rval = 1'0).
+Adding SRST signal on $procdff$807 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [22], Q = \shift_r_0__22_, rval = 1'0).
+Adding SRST signal on $procdff$808 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [21], Q = \shift_r_0__21_, rval = 1'0).
+Adding SRST signal on $procdff$809 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [20], Q = \shift_r_0__20_, rval = 1'0).
+Adding SRST signal on $procdff$810 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [19], Q = \shift_r_0__19_, rval = 1'0).
+Adding SRST signal on $procdff$811 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [18], Q = \shift_r_0__18_, rval = 1'0).
+Adding SRST signal on $procdff$812 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [17], Q = \shift_r_0__17_, rval = 1'0).
+Adding SRST signal on $procdff$813 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [16], Q = \shift_r_0__16_, rval = 1'0).
+Adding SRST signal on $procdff$814 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [15], Q = \shift_r_0__15_, rval = 1'0).
+Adding SRST signal on $procdff$815 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [14], Q = \shift_r_0__14_, rval = 1'0).
+Adding SRST signal on $procdff$816 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [13], Q = \shift_r_0__13_, rval = 1'0).
+Adding SRST signal on $procdff$817 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [12], Q = \shift_r_0__12_, rval = 1'0).
+Adding SRST signal on $procdff$818 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [11], Q = \shift_r_0__11_, rval = 1'0).
+Adding SRST signal on $procdff$819 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [10], Q = \shift_r_0__10_, rval = 1'0).
+Adding SRST signal on $procdff$820 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [9], Q = \shift_r_0__9_, rval = 1'0).
+Adding SRST signal on $procdff$821 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [8], Q = \shift_r_0__8_, rval = 1'0).
+Adding SRST signal on $procdff$822 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [7], Q = \shift_r_0__7_, rval = 1'0).
+Adding SRST signal on $procdff$823 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [6], Q = \shift_r_0__6_, rval = 1'0).
+Adding SRST signal on $procdff$824 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [5], Q = \shift_r_0__5_, rval = 1'0).
+Adding SRST signal on $procdff$825 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [4], Q = \shift_r_0__4_, rval = 1'0).
+Adding SRST signal on $procdff$826 ($dff) from module bsg_shift_reg_width_p115_stages_p2 (D = \data_i [3], Q = \shift_r_0__3_, rval = 1'0).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_shift_reg_width_p115_stages_p2..
+Removed 1 unused cells and 232 unused wires.
+<suppressed ~233 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_shift_reg_width_p115_stages_p2.
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_shift_reg_width_p115_stages_p2..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_shift_reg_width_p115_stages_p2.
+Performed a total of 0 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_shift_reg_width_p115_stages_p2'.
+Computing hashes of 118 cells of `\bsg_shift_reg_width_p115_stages_p2'.
+Finding duplicate cells in `\bsg_shift_reg_width_p115_stages_p2'.
+Removed a total of 0 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_shift_reg_width_p115_stages_p2..
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_shift_reg_width_p115_stages_p2.
+
+3.9.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_shift_reg_width_p115_stages_p2..
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module bsg_shift_reg_width_p115_stages_p2:
+  created 0 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_shift_reg_width_p115_stages_p2.
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_shift_reg_width_p115_stages_p2'.
+Computing hashes of 118 cells of `\bsg_shift_reg_width_p115_stages_p2'.
+Finding duplicate cells in `\bsg_shift_reg_width_p115_stages_p2'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_shift_reg_width_p115_stages_p2..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_shift_reg_width_p115_stages_p2.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_shift_reg_width_p115_stages_p2'.
+Computing hashes of 118 cells of `\bsg_shift_reg_width_p115_stages_p2'.
+Finding duplicate cells in `\bsg_shift_reg_width_p115_stages_p2'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_shift_reg_width_p115_stages_p2..
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_shift_reg_width_p115_stages_p2.
+
+3.15.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_shift_reg_width_p115_stages_p2..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_shift_reg_width_p115_stages_p2..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_shift_reg_width_p115_stages_p2..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_shift_reg_width_p115_stages_p2.
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_shift_reg_width_p115_stages_p2'.
+Computing hashes of 118 cells of `\bsg_shift_reg_width_p115_stages_p2'.
+Finding duplicate cells in `\bsg_shift_reg_width_p115_stages_p2'.
+Removed a total of 0 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_shift_reg_width_p115_stages_p2..
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_shift_reg_width_p115_stages_p2.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_shift_reg_width_p115_stages_p2'.
+Computing hashes of 118 cells of `\bsg_shift_reg_width_p115_stages_p2'.
+Finding duplicate cells in `\bsg_shift_reg_width_p115_stages_p2'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_shift_reg_width_p115_stages_p2..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_shift_reg_width_p115_stages_p2.
+Performed a total of 0 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_shift_reg_width_p115_stages_p2'.
+Computing hashes of 118 cells of `\bsg_shift_reg_width_p115_stages_p2'.
+Finding duplicate cells in `\bsg_shift_reg_width_p115_stages_p2'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_shift_reg_width_p115_stages_p2..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_shift_reg_width_p115_stages_p2.
+
+3.20.10. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $sdff.
+No more expansions possible.
+<suppressed ~195 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_shift_reg_width_p115_stages_p2.
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_shift_reg_width_p115_stages_p2'.
+Computing hashes of 232 cells of `\bsg_shift_reg_width_p115_stages_p2'.
+Finding duplicate cells in `\bsg_shift_reg_width_p115_stages_p2'.
+Removed a total of 0 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_shift_reg_width_p115_stages_p2..
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\bsg_shift_reg_width_p115_stages_p2' to `<abc-temp-dir>/input.blif'..
+Don't call ABC as there is nothing to map.
+
+3.23.1.1. Executed ABC.
+Extracted 0 gates and 0 wires to a netlist network with 0 inputs and 0 outputs.
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_shift_reg_width_p115_stages_p2.
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_shift_reg_width_p115_stages_p2'.
+Computing hashes of 232 cells of `\bsg_shift_reg_width_p115_stages_p2'.
+Finding duplicate cells in `\bsg_shift_reg_width_p115_stages_p2'.
+Removed a total of 0 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_shift_reg_width_p115_stages_p2..
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `bsg_shift_reg_width_p115_stages_p2'. Setting top module to bsg_shift_reg_width_p115_stages_p2.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \bsg_shift_reg_width_p115_stages_p2
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \bsg_shift_reg_width_p115_stages_p2
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== bsg_shift_reg_width_p115_stages_p2 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      123 wires
+      351 wire bits
+      123 public wires
+      351 public wire bits
+        6 ports
+      234 port bits
+      232 cells
+      232   $_SDFF_PP0_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module bsg_shift_reg_width_p115_stages_p2...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\bsg_shift_reg_width_p115_stages_p2':
+  mapped 232 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\bsg_shift_reg_width_p115_stages_p2' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 232 gates and 466 wires to a netlist network with 233 inputs and 232 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.07 sec
+ABC: Memory =   11.38 MB. Time =     0.07 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:            INV_X1 cells:      232
+ABC RESULTS:           NOR2_X1 cells:      232
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:      233
+ABC RESULTS:          output signals:      232
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_shift_reg_width_p115_stages_p2..
+Removed 0 unused cells and 466 unused wires.
+<suppressed ~2 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\bsg_shift_reg_width_p115_stages_p2'.
+
+11. Printing statistics.
+
+=== bsg_shift_reg_width_p115_stages_p2 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      818        - wires
+     1046        - wire bits
+      122        - public wires
+      350        - public wire bits
+        6        - ports
+      234        - port bits
+      696 1.36E+03 cells
+      232 1.05E+03   DFF_X1
+      232  123.424   INV_X1
+      232  185.136   NOR2_X1
+
+   Chip area for module '\bsg_shift_reg_width_p115_stages_p2': 1357.664000
+     of which used for sequential elements: 1049.104000 (77.27%)
+
+End of script. Logfile hash: aab04567f3, CPU: user 0.27s system 0.01s, MEM: 39.05 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 38% 2x abc (0 sec), 11% 2x stat (0 sec), ...

@@ -1,0 +1,1172 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/vanilla5/bsg_dff_reset_width_p65_harden_p0/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v' to AST representation.
+Generating RTLIL representation for module `\bsg_dff_reset_width_p65_harden_p0'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \bsg_dff_reset_width_p65_harden_p0
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \bsg_dff_reset_width_p65_harden_p0
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:467$771'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:460$770'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:453$769'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:446$768'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:439$767'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:432$766'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:425$765'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:418$764'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:411$763'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:404$762'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:397$761'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:390$760'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:383$759'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:376$758'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:369$757'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:362$756'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:355$755'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:348$754'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:341$753'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:334$752'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:327$751'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:320$750'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:313$749'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:306$748'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:299$747'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:292$746'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:285$745'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:278$744'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:271$743'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:264$742'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:257$741'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:250$740'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:243$739'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:236$738'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:229$737'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:222$736'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:215$735'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:208$734'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:201$733'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:194$732'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:187$731'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:180$730'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:173$729'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:166$728'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:159$727'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:152$726'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:145$725'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:138$724'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:131$723'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:124$722'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:117$721'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:110$720'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:103$719'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:96$718'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:89$717'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:82$716'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:75$715'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:68$714'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:61$713'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:54$712'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:47$711'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:40$710'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:33$709'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:26$708'.
+Found and cleaned up 1 empty switch in `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:19$707'.
+Cleaned up 65 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 65 redundant assignments.
+Promoted 65 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:467$771'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:460$770'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:453$769'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:446$768'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:439$767'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:432$766'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:425$765'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:418$764'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:411$763'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:404$762'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:397$761'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:390$760'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:383$759'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:376$758'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:369$757'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:362$756'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:355$755'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:348$754'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:341$753'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:334$752'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:327$751'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:320$750'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:313$749'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:306$748'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:299$747'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:292$746'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:285$745'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:278$744'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:271$743'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:264$742'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:257$741'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:250$740'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:243$739'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:236$738'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:229$737'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:222$736'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:215$735'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:208$734'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:201$733'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:194$732'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:187$731'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:180$730'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:173$729'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:166$728'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:159$727'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:152$726'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:145$725'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:138$724'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:131$723'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:124$722'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:117$721'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:110$720'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:103$719'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:96$718'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:89$717'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:82$716'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:75$715'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:68$714'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:61$713'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:54$712'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:47$711'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:40$710'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:33$709'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:26$708'.
+Creating decoders for process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:19$707'.
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [0]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:467$771'.
+  created $dff cell `$procdff$776' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [1]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:460$770'.
+  created $dff cell `$procdff$777' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [2]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:453$769'.
+  created $dff cell `$procdff$778' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [3]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:446$768'.
+  created $dff cell `$procdff$779' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [4]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:439$767'.
+  created $dff cell `$procdff$780' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [5]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:432$766'.
+  created $dff cell `$procdff$781' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [6]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:425$765'.
+  created $dff cell `$procdff$782' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [7]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:418$764'.
+  created $dff cell `$procdff$783' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [8]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:411$763'.
+  created $dff cell `$procdff$784' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [9]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:404$762'.
+  created $dff cell `$procdff$785' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [10]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:397$761'.
+  created $dff cell `$procdff$786' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [11]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:390$760'.
+  created $dff cell `$procdff$787' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [12]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:383$759'.
+  created $dff cell `$procdff$788' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [13]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:376$758'.
+  created $dff cell `$procdff$789' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [14]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:369$757'.
+  created $dff cell `$procdff$790' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [15]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:362$756'.
+  created $dff cell `$procdff$791' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [16]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:355$755'.
+  created $dff cell `$procdff$792' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [17]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:348$754'.
+  created $dff cell `$procdff$793' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [18]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:341$753'.
+  created $dff cell `$procdff$794' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [19]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:334$752'.
+  created $dff cell `$procdff$795' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [20]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:327$751'.
+  created $dff cell `$procdff$796' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [21]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:320$750'.
+  created $dff cell `$procdff$797' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [22]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:313$749'.
+  created $dff cell `$procdff$798' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [23]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:306$748'.
+  created $dff cell `$procdff$799' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [24]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:299$747'.
+  created $dff cell `$procdff$800' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [25]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:292$746'.
+  created $dff cell `$procdff$801' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [26]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:285$745'.
+  created $dff cell `$procdff$802' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [27]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:278$744'.
+  created $dff cell `$procdff$803' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [28]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:271$743'.
+  created $dff cell `$procdff$804' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [29]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:264$742'.
+  created $dff cell `$procdff$805' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [30]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:257$741'.
+  created $dff cell `$procdff$806' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [31]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:250$740'.
+  created $dff cell `$procdff$807' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [32]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:243$739'.
+  created $dff cell `$procdff$808' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [33]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:236$738'.
+  created $dff cell `$procdff$809' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [34]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:229$737'.
+  created $dff cell `$procdff$810' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [35]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:222$736'.
+  created $dff cell `$procdff$811' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [36]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:215$735'.
+  created $dff cell `$procdff$812' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [37]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:208$734'.
+  created $dff cell `$procdff$813' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [38]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:201$733'.
+  created $dff cell `$procdff$814' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [39]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:194$732'.
+  created $dff cell `$procdff$815' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [40]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:187$731'.
+  created $dff cell `$procdff$816' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [41]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:180$730'.
+  created $dff cell `$procdff$817' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [42]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:173$729'.
+  created $dff cell `$procdff$818' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [43]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:166$728'.
+  created $dff cell `$procdff$819' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [44]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:159$727'.
+  created $dff cell `$procdff$820' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [45]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:152$726'.
+  created $dff cell `$procdff$821' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [46]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:145$725'.
+  created $dff cell `$procdff$822' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [47]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:138$724'.
+  created $dff cell `$procdff$823' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [48]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:131$723'.
+  created $dff cell `$procdff$824' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [49]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:124$722'.
+  created $dff cell `$procdff$825' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [50]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:117$721'.
+  created $dff cell `$procdff$826' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [51]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:110$720'.
+  created $dff cell `$procdff$827' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [52]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:103$719'.
+  created $dff cell `$procdff$828' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [53]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:96$718'.
+  created $dff cell `$procdff$829' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [54]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:89$717'.
+  created $dff cell `$procdff$830' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [55]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:82$716'.
+  created $dff cell `$procdff$831' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [56]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:75$715'.
+  created $dff cell `$procdff$832' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [57]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:68$714'.
+  created $dff cell `$procdff$833' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [58]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:61$713'.
+  created $dff cell `$procdff$834' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [59]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:54$712'.
+  created $dff cell `$procdff$835' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [60]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:47$711'.
+  created $dff cell `$procdff$836' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [61]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:40$710'.
+  created $dff cell `$procdff$837' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [62]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:33$709'.
+  created $dff cell `$procdff$838' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [63]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:26$708'.
+  created $dff cell `$procdff$839' with positive edge clock.
+Creating register for signal `\bsg_dff_reset_width_p65_harden_p0.\data_o [64]' using process `\bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:19$707'.
+  created $dff cell `$procdff$840' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:467$771'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:460$770'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:453$769'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:446$768'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:439$767'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:432$766'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:425$765'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:418$764'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:411$763'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:404$762'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:397$761'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:390$760'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:383$759'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:376$758'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:369$757'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:362$756'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:355$755'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:348$754'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:341$753'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:334$752'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:327$751'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:320$750'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:313$749'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:306$748'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:299$747'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:292$746'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:285$745'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:278$744'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:271$743'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:264$742'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:257$741'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:250$740'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:243$739'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:236$738'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:229$737'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:222$736'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:215$735'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:208$734'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:201$733'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:194$732'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:187$731'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:180$730'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:173$729'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:166$728'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:159$727'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:152$726'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:145$725'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:138$724'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:131$723'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:124$722'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:117$721'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:110$720'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:103$719'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:96$718'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:89$717'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:82$716'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:75$715'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:68$714'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:61$713'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:54$712'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:47$711'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:40$710'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:33$709'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:26$708'.
+Removing empty process `bsg_dff_reset_width_p65_harden_p0.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:19$707'.
+Cleaned up 0 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_reset_width_p65_harden_p0.
+<suppressed ~2 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_reset_width_p65_harden_p0.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_reset_width_p65_harden_p0..
+Removed 1 unused cells and 70 unused wires.
+<suppressed ~4 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module bsg_dff_reset_width_p65_harden_p0...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_reset_width_p65_harden_p0.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_reset_width_p65_harden_p0'.
+Computing hashes of 67 cells of `\bsg_dff_reset_width_p65_harden_p0'.
+Finding duplicate cells in `\bsg_dff_reset_width_p65_harden_p0'.
+Removed a total of 0 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_dff_reset_width_p65_harden_p0..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/tsmc65lp/vanilla5/bsg_dff_reset_width_p65_harden_p0.v:474$773.
+Removed 1 multiplexer ports.
+<suppressed ~3 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_dff_reset_width_p65_harden_p0.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_reset_width_p65_harden_p0'.
+Computing hashes of 66 cells of `\bsg_dff_reset_width_p65_harden_p0'.
+Finding duplicate cells in `\bsg_dff_reset_width_p65_harden_p0'.
+Removed a total of 0 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_reset_width_p65_harden_p0..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_reset_width_p65_harden_p0.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_dff_reset_width_p65_harden_p0..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_dff_reset_width_p65_harden_p0.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_reset_width_p65_harden_p0'.
+Computing hashes of 66 cells of `\bsg_dff_reset_width_p65_harden_p0'.
+Finding duplicate cells in `\bsg_dff_reset_width_p65_harden_p0'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_reset_width_p65_harden_p0..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_reset_width_p65_harden_p0.
+
+3.7.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_reset_width_p65_harden_p0..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_reset_width_p65_harden_p0.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_reset_width_p65_harden_p0'.
+Computing hashes of 66 cells of `\bsg_dff_reset_width_p65_harden_p0'.
+Finding duplicate cells in `\bsg_dff_reset_width_p65_harden_p0'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_dff_reset_width_p65_harden_p0..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_dff_reset_width_p65_harden_p0.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_reset_width_p65_harden_p0'.
+Computing hashes of 66 cells of `\bsg_dff_reset_width_p65_harden_p0'.
+Finding duplicate cells in `\bsg_dff_reset_width_p65_harden_p0'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$840 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [64], Q = \data_o [64], rval = 1'0).
+Adding SRST signal on $procdff$838 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [62], Q = \data_o [62], rval = 1'0).
+Adding SRST signal on $procdff$839 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [63], Q = \data_o [63], rval = 1'0).
+Adding SRST signal on $procdff$776 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [0], Q = \data_o [0], rval = 1'0).
+Adding SRST signal on $procdff$777 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [1], Q = \data_o [1], rval = 1'0).
+Adding SRST signal on $procdff$778 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [2], Q = \data_o [2], rval = 1'0).
+Adding SRST signal on $procdff$779 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [3], Q = \data_o [3], rval = 1'0).
+Adding SRST signal on $procdff$780 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [4], Q = \data_o [4], rval = 1'0).
+Adding SRST signal on $procdff$781 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [5], Q = \data_o [5], rval = 1'0).
+Adding SRST signal on $procdff$782 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [6], Q = \data_o [6], rval = 1'0).
+Adding SRST signal on $procdff$783 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [7], Q = \data_o [7], rval = 1'0).
+Adding SRST signal on $procdff$784 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [8], Q = \data_o [8], rval = 1'0).
+Adding SRST signal on $procdff$785 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [9], Q = \data_o [9], rval = 1'0).
+Adding SRST signal on $procdff$786 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [10], Q = \data_o [10], rval = 1'0).
+Adding SRST signal on $procdff$787 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [11], Q = \data_o [11], rval = 1'0).
+Adding SRST signal on $procdff$788 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [12], Q = \data_o [12], rval = 1'0).
+Adding SRST signal on $procdff$789 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [13], Q = \data_o [13], rval = 1'0).
+Adding SRST signal on $procdff$790 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [14], Q = \data_o [14], rval = 1'0).
+Adding SRST signal on $procdff$791 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [15], Q = \data_o [15], rval = 1'0).
+Adding SRST signal on $procdff$792 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [16], Q = \data_o [16], rval = 1'0).
+Adding SRST signal on $procdff$793 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [17], Q = \data_o [17], rval = 1'0).
+Adding SRST signal on $procdff$794 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [18], Q = \data_o [18], rval = 1'0).
+Adding SRST signal on $procdff$795 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [19], Q = \data_o [19], rval = 1'0).
+Adding SRST signal on $procdff$796 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [20], Q = \data_o [20], rval = 1'0).
+Adding SRST signal on $procdff$797 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [21], Q = \data_o [21], rval = 1'0).
+Adding SRST signal on $procdff$798 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [22], Q = \data_o [22], rval = 1'0).
+Adding SRST signal on $procdff$799 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [23], Q = \data_o [23], rval = 1'0).
+Adding SRST signal on $procdff$800 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [24], Q = \data_o [24], rval = 1'0).
+Adding SRST signal on $procdff$801 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [25], Q = \data_o [25], rval = 1'0).
+Adding SRST signal on $procdff$802 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [26], Q = \data_o [26], rval = 1'0).
+Adding SRST signal on $procdff$803 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [27], Q = \data_o [27], rval = 1'0).
+Adding SRST signal on $procdff$804 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [28], Q = \data_o [28], rval = 1'0).
+Adding SRST signal on $procdff$805 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [29], Q = \data_o [29], rval = 1'0).
+Adding SRST signal on $procdff$806 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [30], Q = \data_o [30], rval = 1'0).
+Adding SRST signal on $procdff$807 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [31], Q = \data_o [31], rval = 1'0).
+Adding SRST signal on $procdff$808 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [32], Q = \data_o [32], rval = 1'0).
+Adding SRST signal on $procdff$809 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [33], Q = \data_o [33], rval = 1'0).
+Adding SRST signal on $procdff$810 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [34], Q = \data_o [34], rval = 1'0).
+Adding SRST signal on $procdff$811 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [35], Q = \data_o [35], rval = 1'0).
+Adding SRST signal on $procdff$812 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [36], Q = \data_o [36], rval = 1'0).
+Adding SRST signal on $procdff$813 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [37], Q = \data_o [37], rval = 1'0).
+Adding SRST signal on $procdff$814 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [38], Q = \data_o [38], rval = 1'0).
+Adding SRST signal on $procdff$815 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [39], Q = \data_o [39], rval = 1'0).
+Adding SRST signal on $procdff$816 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [40], Q = \data_o [40], rval = 1'0).
+Adding SRST signal on $procdff$817 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [41], Q = \data_o [41], rval = 1'0).
+Adding SRST signal on $procdff$818 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [42], Q = \data_o [42], rval = 1'0).
+Adding SRST signal on $procdff$819 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [43], Q = \data_o [43], rval = 1'0).
+Adding SRST signal on $procdff$820 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [44], Q = \data_o [44], rval = 1'0).
+Adding SRST signal on $procdff$821 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [45], Q = \data_o [45], rval = 1'0).
+Adding SRST signal on $procdff$822 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [46], Q = \data_o [46], rval = 1'0).
+Adding SRST signal on $procdff$823 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [47], Q = \data_o [47], rval = 1'0).
+Adding SRST signal on $procdff$824 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [48], Q = \data_o [48], rval = 1'0).
+Adding SRST signal on $procdff$825 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [49], Q = \data_o [49], rval = 1'0).
+Adding SRST signal on $procdff$826 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [50], Q = \data_o [50], rval = 1'0).
+Adding SRST signal on $procdff$827 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [51], Q = \data_o [51], rval = 1'0).
+Adding SRST signal on $procdff$828 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [52], Q = \data_o [52], rval = 1'0).
+Adding SRST signal on $procdff$829 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [53], Q = \data_o [53], rval = 1'0).
+Adding SRST signal on $procdff$830 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [54], Q = \data_o [54], rval = 1'0).
+Adding SRST signal on $procdff$831 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [55], Q = \data_o [55], rval = 1'0).
+Adding SRST signal on $procdff$832 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [56], Q = \data_o [56], rval = 1'0).
+Adding SRST signal on $procdff$833 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [57], Q = \data_o [57], rval = 1'0).
+Adding SRST signal on $procdff$834 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [58], Q = \data_o [58], rval = 1'0).
+Adding SRST signal on $procdff$835 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [59], Q = \data_o [59], rval = 1'0).
+Adding SRST signal on $procdff$836 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [60], Q = \data_o [60], rval = 1'0).
+Adding SRST signal on $procdff$837 ($dff) from module bsg_dff_reset_width_p65_harden_p0 (D = \data_i [61], Q = \data_o [61], rval = 1'0).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_reset_width_p65_harden_p0..
+Removed 1 unused cells and 65 unused wires.
+<suppressed ~66 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_reset_width_p65_harden_p0.
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_dff_reset_width_p65_harden_p0..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_dff_reset_width_p65_harden_p0.
+Performed a total of 0 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_reset_width_p65_harden_p0'.
+Computing hashes of 65 cells of `\bsg_dff_reset_width_p65_harden_p0'.
+Finding duplicate cells in `\bsg_dff_reset_width_p65_harden_p0'.
+Removed a total of 0 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_reset_width_p65_harden_p0..
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_reset_width_p65_harden_p0.
+
+3.9.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_reset_width_p65_harden_p0..
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module bsg_dff_reset_width_p65_harden_p0:
+  created 0 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_reset_width_p65_harden_p0.
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_reset_width_p65_harden_p0'.
+Computing hashes of 65 cells of `\bsg_dff_reset_width_p65_harden_p0'.
+Finding duplicate cells in `\bsg_dff_reset_width_p65_harden_p0'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_dff_reset_width_p65_harden_p0..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_dff_reset_width_p65_harden_p0.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_reset_width_p65_harden_p0'.
+Computing hashes of 65 cells of `\bsg_dff_reset_width_p65_harden_p0'.
+Finding duplicate cells in `\bsg_dff_reset_width_p65_harden_p0'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_reset_width_p65_harden_p0..
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_reset_width_p65_harden_p0.
+
+3.15.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_reset_width_p65_harden_p0..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_reset_width_p65_harden_p0..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_reset_width_p65_harden_p0..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_reset_width_p65_harden_p0.
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_reset_width_p65_harden_p0'.
+Computing hashes of 65 cells of `\bsg_dff_reset_width_p65_harden_p0'.
+Finding duplicate cells in `\bsg_dff_reset_width_p65_harden_p0'.
+Removed a total of 0 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_reset_width_p65_harden_p0..
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_reset_width_p65_harden_p0.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_reset_width_p65_harden_p0'.
+Computing hashes of 65 cells of `\bsg_dff_reset_width_p65_harden_p0'.
+Finding duplicate cells in `\bsg_dff_reset_width_p65_harden_p0'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_dff_reset_width_p65_harden_p0..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_dff_reset_width_p65_harden_p0.
+Performed a total of 0 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_reset_width_p65_harden_p0'.
+Computing hashes of 65 cells of `\bsg_dff_reset_width_p65_harden_p0'.
+Finding duplicate cells in `\bsg_dff_reset_width_p65_harden_p0'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_reset_width_p65_harden_p0..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_reset_width_p65_harden_p0.
+
+3.20.10. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $sdff.
+No more expansions possible.
+<suppressed ~142 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_reset_width_p65_harden_p0.
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_reset_width_p65_harden_p0'.
+Computing hashes of 65 cells of `\bsg_dff_reset_width_p65_harden_p0'.
+Finding duplicate cells in `\bsg_dff_reset_width_p65_harden_p0'.
+Removed a total of 0 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_reset_width_p65_harden_p0..
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\bsg_dff_reset_width_p65_harden_p0' to `<abc-temp-dir>/input.blif'..
+Don't call ABC as there is nothing to map.
+
+3.23.1.1. Executed ABC.
+Extracted 0 gates and 0 wires to a netlist network with 0 inputs and 0 outputs.
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_reset_width_p65_harden_p0.
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_reset_width_p65_harden_p0'.
+Computing hashes of 65 cells of `\bsg_dff_reset_width_p65_harden_p0'.
+Finding duplicate cells in `\bsg_dff_reset_width_p65_harden_p0'.
+Removed a total of 0 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_reset_width_p65_harden_p0..
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `bsg_dff_reset_width_p65_harden_p0'. Setting top module to bsg_dff_reset_width_p65_harden_p0.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \bsg_dff_reset_width_p65_harden_p0
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \bsg_dff_reset_width_p65_harden_p0
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== bsg_dff_reset_width_p65_harden_p0 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      133 wire bits
+        5 public wires
+      133 public wire bits
+        4 ports
+      132 port bits
+       65 cells
+       65   $_SDFF_PP0_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module bsg_dff_reset_width_p65_harden_p0...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\bsg_dff_reset_width_p65_harden_p0':
+  mapped 65 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\bsg_dff_reset_width_p65_harden_p0' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 65 gates and 132 wires to a netlist network with 66 inputs and 65 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.08 sec
+ABC: Memory =   11.38 MB. Time =     0.08 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:            INV_X1 cells:       65
+ABC RESULTS:           NOR2_X1 cells:       65
+ABC RESULTS:        internal signals:        1
+ABC RESULTS:           input signals:       66
+ABC RESULTS:          output signals:       65
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_reset_width_p65_harden_p0..
+Removed 0 unused cells and 132 unused wires.
+<suppressed ~2 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\bsg_dff_reset_width_p65_harden_p0'.
+
+11. Printing statistics.
+
+=== bsg_dff_reset_width_p65_harden_p0 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      199        - wires
+      327        - wire bits
+        4        - public wires
+      132        - public wire bits
+        4        - ports
+      132        - port bits
+      195   380.38 cells
+       65   293.93   DFF_X1
+       65    34.58   INV_X1
+       65    51.87   NOR2_X1
+
+   Chip area for module '\bsg_dff_reset_width_p65_harden_p0': 380.380000
+     of which used for sequential elements: 293.930000 (77.27%)
+
+End of script. Logfile hash: 65d01b59d1, CPU: user 0.20s system 0.02s, MEM: 37.41 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 43% 2x abc (0 sec), 13% 2x stat (0 sec), ...

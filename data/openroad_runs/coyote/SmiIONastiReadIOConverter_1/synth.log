@@ -1,0 +1,1773 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/coyote/SmiIONastiReadIOConverter_1/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v' to AST representation.
+Generating RTLIL representation for module `\SmiIONastiReadIOConverter_1'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \SmiIONastiReadIOConverter_1
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \SmiIONastiReadIOConverter_1
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~93 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:742$805'.
+     1/1: $0\T49[0:0]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:735$804'.
+     1/1: $0\T49[1:1]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:728$803'.
+     1/1: $0\T49[2:2]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:721$802'.
+     1/1: $0\io_r_bits_data[0:0]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:714$801'.
+     1/1: $0\io_r_bits_data[1:1]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:707$800'.
+     1/1: $0\io_r_bits_data[2:2]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:700$799'.
+     1/1: $0\io_r_bits_data[3:3]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:693$798'.
+     1/1: $0\io_r_bits_data[4:4]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:686$797'.
+     1/1: $0\io_r_bits_data[5:5]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:679$796'.
+     1/1: $0\io_r_bits_data[6:6]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:672$795'.
+     1/1: $0\io_r_bits_data[7:7]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:665$794'.
+     1/1: $0\io_r_bits_data[8:8]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:658$793'.
+     1/1: $0\io_r_bits_data[9:9]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:651$792'.
+     1/1: $0\io_r_bits_data[10:10]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:644$791'.
+     1/1: $0\io_r_bits_data[11:11]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:637$790'.
+     1/1: $0\io_r_bits_data[12:12]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:630$789'.
+     1/1: $0\io_r_bits_data[13:13]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:623$788'.
+     1/1: $0\io_r_bits_data[14:14]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:616$787'.
+     1/1: $0\io_r_bits_data[15:15]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:609$786'.
+     1/1: $0\io_r_bits_data[16:16]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:602$785'.
+     1/1: $0\io_r_bits_data[17:17]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:595$784'.
+     1/1: $0\io_r_bits_data[18:18]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:588$783'.
+     1/1: $0\io_r_bits_data[19:19]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:581$782'.
+     1/1: $0\io_r_bits_data[20:20]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:574$781'.
+     1/1: $0\io_r_bits_data[21:21]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:567$780'.
+     1/1: $0\io_r_bits_data[22:22]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:560$779'.
+     1/1: $0\io_r_bits_data[23:23]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:553$778'.
+     1/1: $0\io_r_bits_data[24:24]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:546$777'.
+     1/1: $0\io_r_bits_data[25:25]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:539$776'.
+     1/1: $0\io_r_bits_data[26:26]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:532$775'.
+     1/1: $0\io_r_bits_data[27:27]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:525$774'.
+     1/1: $0\io_r_bits_data[28:28]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:518$773'.
+     1/1: $0\io_r_bits_data[29:29]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:511$772'.
+     1/1: $0\io_r_bits_data[30:30]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:504$771'.
+     1/1: $0\io_r_bits_data[31:31]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:497$770'.
+     1/1: $0\io_r_bits_data[32:32]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:490$769'.
+     1/1: $0\io_r_bits_data[33:33]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:483$768'.
+     1/1: $0\io_r_bits_data[34:34]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:476$767'.
+     1/1: $0\io_r_bits_data[35:35]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:469$766'.
+     1/1: $0\io_r_bits_data[36:36]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:462$765'.
+     1/1: $0\io_r_bits_data[37:37]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:455$764'.
+     1/1: $0\io_r_bits_data[38:38]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:448$763'.
+     1/1: $0\io_r_bits_data[39:39]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:441$762'.
+     1/1: $0\io_r_bits_data[40:40]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:434$761'.
+     1/1: $0\io_r_bits_data[41:41]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:427$760'.
+     1/1: $0\io_r_bits_data[42:42]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:420$759'.
+     1/1: $0\io_r_bits_data[43:43]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:413$758'.
+     1/1: $0\io_r_bits_data[44:44]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:406$757'.
+     1/1: $0\io_r_bits_data[45:45]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:399$756'.
+     1/1: $0\io_r_bits_data[46:46]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:392$755'.
+     1/1: $0\io_r_bits_data[47:47]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:385$754'.
+     1/1: $0\io_r_bits_data[48:48]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:378$753'.
+     1/1: $0\io_r_bits_data[49:49]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:371$752'.
+     1/1: $0\io_r_bits_data[50:50]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:364$751'.
+     1/1: $0\io_r_bits_data[51:51]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:357$750'.
+     1/1: $0\io_r_bits_data[52:52]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:350$749'.
+     1/1: $0\io_r_bits_data[53:53]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:343$748'.
+     1/1: $0\io_r_bits_data[54:54]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:336$747'.
+     1/1: $0\io_r_bits_data[55:55]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:329$746'.
+     1/1: $0\io_r_bits_data[56:56]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:322$745'.
+     1/1: $0\io_r_bits_data[57:57]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:315$744'.
+     1/1: $0\io_r_bits_data[58:58]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:308$743'.
+     1/1: $0\io_r_bits_data[59:59]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:301$742'.
+     1/1: $0\io_r_bits_data[60:60]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:294$741'.
+     1/1: $0\io_r_bits_data[61:61]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:287$740'.
+     1/1: $0\io_r_bits_data[62:62]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:280$739'.
+     1/1: $0\io_r_bits_data[63:63]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:273$738'.
+     1/1: $0\nBeats[0:0]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:266$737'.
+     1/1: $0\nBeats[1:1]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:259$736'.
+     1/1: $0\nBeats[2:2]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:252$735'.
+     1/1: $0\nBeats[3:3]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:245$734'.
+     1/1: $0\nBeats[4:4]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:238$733'.
+     1/1: $0\nBeats[5:5]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:231$732'.
+     1/1: $0\nBeats[6:6]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:224$731'.
+     1/1: $0\nBeats[7:7]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:217$730'.
+     1/1: $0\io_r_bits_id[0:0]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:210$729'.
+     1/1: $0\io_r_bits_id[1:1]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:203$728'.
+     1/1: $0\io_r_bits_id[2:2]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:196$727'.
+     1/1: $0\io_r_bits_id[3:3]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:189$726'.
+     1/1: $0\io_r_bits_id[4:4]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:182$725'.
+     1/1: $0\io_r_bits_id[5:5]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:175$724'.
+     1/1: $0\sendInd[0:0]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:168$723'.
+     1/1: $0\sendDone[0:0]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:161$722'.
+     1/1: $0\io_smi_req_bits_addr[0:0]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:154$721'.
+     1/1: $0\io_smi_req_bits_addr[1:1]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:147$720'.
+     1/1: $0\io_smi_req_bits_addr[2:2]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:140$719'.
+     1/1: $0\io_smi_req_bits_addr[3:3]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:133$718'.
+     1/1: $0\io_smi_req_bits_addr[4:4]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:126$717'.
+     1/1: $0\io_smi_req_bits_addr[5:5]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:119$716'.
+     1/1: $0\T56[0:0]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:112$715'.
+     1/1: $0\nWords[0:0]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:105$714'.
+     1/1: $0\state[0:0]
+Creating decoders for process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:98$713'.
+     1/1: $0\state[1:1]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\SmiIONastiReadIOConverter_1.\T49 [0]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:742$805'.
+  created $dff cell `$procdff$1141' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\T49 [1]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:735$804'.
+  created $dff cell `$procdff$1142' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\T49 [2]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:728$803'.
+  created $dff cell `$procdff$1143' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [0]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:721$802'.
+  created $dff cell `$procdff$1144' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [1]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:714$801'.
+  created $dff cell `$procdff$1145' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [2]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:707$800'.
+  created $dff cell `$procdff$1146' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [3]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:700$799'.
+  created $dff cell `$procdff$1147' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [4]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:693$798'.
+  created $dff cell `$procdff$1148' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [5]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:686$797'.
+  created $dff cell `$procdff$1149' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [6]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:679$796'.
+  created $dff cell `$procdff$1150' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [7]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:672$795'.
+  created $dff cell `$procdff$1151' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [8]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:665$794'.
+  created $dff cell `$procdff$1152' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [9]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:658$793'.
+  created $dff cell `$procdff$1153' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [10]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:651$792'.
+  created $dff cell `$procdff$1154' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [11]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:644$791'.
+  created $dff cell `$procdff$1155' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [12]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:637$790'.
+  created $dff cell `$procdff$1156' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [13]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:630$789'.
+  created $dff cell `$procdff$1157' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [14]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:623$788'.
+  created $dff cell `$procdff$1158' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [15]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:616$787'.
+  created $dff cell `$procdff$1159' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [16]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:609$786'.
+  created $dff cell `$procdff$1160' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [17]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:602$785'.
+  created $dff cell `$procdff$1161' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [18]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:595$784'.
+  created $dff cell `$procdff$1162' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [19]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:588$783'.
+  created $dff cell `$procdff$1163' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [20]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:581$782'.
+  created $dff cell `$procdff$1164' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [21]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:574$781'.
+  created $dff cell `$procdff$1165' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [22]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:567$780'.
+  created $dff cell `$procdff$1166' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [23]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:560$779'.
+  created $dff cell `$procdff$1167' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [24]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:553$778'.
+  created $dff cell `$procdff$1168' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [25]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:546$777'.
+  created $dff cell `$procdff$1169' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [26]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:539$776'.
+  created $dff cell `$procdff$1170' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [27]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:532$775'.
+  created $dff cell `$procdff$1171' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [28]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:525$774'.
+  created $dff cell `$procdff$1172' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [29]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:518$773'.
+  created $dff cell `$procdff$1173' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [30]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:511$772'.
+  created $dff cell `$procdff$1174' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [31]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:504$771'.
+  created $dff cell `$procdff$1175' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [32]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:497$770'.
+  created $dff cell `$procdff$1176' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [33]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:490$769'.
+  created $dff cell `$procdff$1177' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [34]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:483$768'.
+  created $dff cell `$procdff$1178' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [35]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:476$767'.
+  created $dff cell `$procdff$1179' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [36]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:469$766'.
+  created $dff cell `$procdff$1180' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [37]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:462$765'.
+  created $dff cell `$procdff$1181' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [38]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:455$764'.
+  created $dff cell `$procdff$1182' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [39]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:448$763'.
+  created $dff cell `$procdff$1183' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [40]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:441$762'.
+  created $dff cell `$procdff$1184' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [41]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:434$761'.
+  created $dff cell `$procdff$1185' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [42]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:427$760'.
+  created $dff cell `$procdff$1186' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [43]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:420$759'.
+  created $dff cell `$procdff$1187' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [44]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:413$758'.
+  created $dff cell `$procdff$1188' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [45]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:406$757'.
+  created $dff cell `$procdff$1189' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [46]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:399$756'.
+  created $dff cell `$procdff$1190' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [47]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:392$755'.
+  created $dff cell `$procdff$1191' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [48]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:385$754'.
+  created $dff cell `$procdff$1192' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [49]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:378$753'.
+  created $dff cell `$procdff$1193' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [50]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:371$752'.
+  created $dff cell `$procdff$1194' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [51]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:364$751'.
+  created $dff cell `$procdff$1195' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [52]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:357$750'.
+  created $dff cell `$procdff$1196' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [53]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:350$749'.
+  created $dff cell `$procdff$1197' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [54]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:343$748'.
+  created $dff cell `$procdff$1198' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [55]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:336$747'.
+  created $dff cell `$procdff$1199' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [56]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:329$746'.
+  created $dff cell `$procdff$1200' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [57]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:322$745'.
+  created $dff cell `$procdff$1201' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [58]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:315$744'.
+  created $dff cell `$procdff$1202' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [59]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:308$743'.
+  created $dff cell `$procdff$1203' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [60]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:301$742'.
+  created $dff cell `$procdff$1204' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [61]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:294$741'.
+  created $dff cell `$procdff$1205' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [62]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:287$740'.
+  created $dff cell `$procdff$1206' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_data [63]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:280$739'.
+  created $dff cell `$procdff$1207' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\nBeats [0]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:273$738'.
+  created $dff cell `$procdff$1208' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\nBeats [1]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:266$737'.
+  created $dff cell `$procdff$1209' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\nBeats [2]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:259$736'.
+  created $dff cell `$procdff$1210' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\nBeats [3]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:252$735'.
+  created $dff cell `$procdff$1211' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\nBeats [4]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:245$734'.
+  created $dff cell `$procdff$1212' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\nBeats [5]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:238$733'.
+  created $dff cell `$procdff$1213' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\nBeats [6]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:231$732'.
+  created $dff cell `$procdff$1214' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\nBeats [7]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:224$731'.
+  created $dff cell `$procdff$1215' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_id [0]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:217$730'.
+  created $dff cell `$procdff$1216' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_id [1]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:210$729'.
+  created $dff cell `$procdff$1217' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_id [2]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:203$728'.
+  created $dff cell `$procdff$1218' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_id [3]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:196$727'.
+  created $dff cell `$procdff$1219' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_id [4]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:189$726'.
+  created $dff cell `$procdff$1220' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_r_bits_id [5]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:182$725'.
+  created $dff cell `$procdff$1221' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\sendInd' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:175$724'.
+  created $dff cell `$procdff$1222' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\sendDone' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:168$723'.
+  created $dff cell `$procdff$1223' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_smi_req_bits_addr [0]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:161$722'.
+  created $dff cell `$procdff$1224' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_smi_req_bits_addr [1]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:154$721'.
+  created $dff cell `$procdff$1225' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_smi_req_bits_addr [2]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:147$720'.
+  created $dff cell `$procdff$1226' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_smi_req_bits_addr [3]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:140$719'.
+  created $dff cell `$procdff$1227' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_smi_req_bits_addr [4]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:133$718'.
+  created $dff cell `$procdff$1228' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\io_smi_req_bits_addr [5]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:126$717'.
+  created $dff cell `$procdff$1229' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\T56' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:119$716'.
+  created $dff cell `$procdff$1230' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\nWords' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:112$715'.
+  created $dff cell `$procdff$1231' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\state [0]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:105$714'.
+  created $dff cell `$procdff$1232' with positive edge clock.
+Creating register for signal `\SmiIONastiReadIOConverter_1.\state [1]' using process `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:98$713'.
+  created $dff cell `$procdff$1233' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:742$805'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:742$805'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:735$804'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:735$804'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:728$803'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:728$803'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:721$802'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:721$802'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:714$801'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:714$801'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:707$800'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:707$800'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:700$799'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:700$799'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:693$798'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:693$798'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:686$797'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:686$797'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:679$796'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:679$796'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:672$795'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:672$795'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:665$794'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:665$794'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:658$793'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:658$793'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:651$792'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:651$792'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:644$791'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:644$791'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:637$790'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:637$790'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:630$789'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:630$789'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:623$788'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:623$788'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:616$787'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:616$787'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:609$786'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:609$786'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:602$785'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:602$785'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:595$784'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:595$784'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:588$783'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:588$783'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:581$782'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:581$782'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:574$781'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:574$781'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:567$780'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:567$780'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:560$779'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:560$779'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:553$778'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:553$778'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:546$777'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:546$777'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:539$776'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:539$776'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:532$775'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:532$775'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:525$774'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:525$774'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:518$773'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:518$773'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:511$772'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:511$772'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:504$771'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:504$771'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:497$770'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:497$770'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:490$769'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:490$769'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:483$768'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:483$768'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:476$767'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:476$767'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:469$766'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:469$766'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:462$765'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:462$765'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:455$764'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:455$764'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:448$763'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:448$763'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:441$762'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:441$762'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:434$761'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:434$761'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:427$760'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:427$760'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:420$759'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:420$759'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:413$758'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:413$758'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:406$757'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:406$757'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:399$756'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:399$756'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:392$755'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:392$755'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:385$754'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:385$754'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:378$753'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:378$753'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:371$752'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:371$752'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:364$751'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:364$751'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:357$750'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:357$750'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:350$749'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:350$749'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:343$748'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:343$748'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:336$747'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:336$747'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:329$746'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:329$746'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:322$745'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:322$745'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:315$744'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:315$744'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:308$743'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:308$743'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:301$742'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:301$742'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:294$741'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:294$741'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:287$740'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:287$740'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:280$739'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:280$739'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:273$738'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:273$738'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:266$737'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:266$737'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:259$736'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:259$736'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:252$735'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:252$735'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:245$734'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:245$734'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:238$733'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:238$733'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:231$732'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:231$732'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:224$731'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:224$731'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:217$730'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:217$730'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:210$729'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:210$729'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:203$728'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:203$728'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:196$727'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:196$727'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:189$726'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:189$726'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:182$725'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:182$725'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:175$724'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:175$724'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:168$723'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:168$723'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:161$722'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:161$722'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:154$721'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:154$721'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:147$720'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:147$720'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:140$719'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:140$719'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:133$718'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:133$718'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:126$717'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:126$717'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:119$716'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:119$716'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:112$715'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:112$715'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:105$714'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:105$714'.
+Found and cleaned up 1 empty switch in `\SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:98$713'.
+Removing empty process `SmiIONastiReadIOConverter_1.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:98$713'.
+Cleaned up 93 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module SmiIONastiReadIOConverter_1.
+<suppressed ~28 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module SmiIONastiReadIOConverter_1.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \SmiIONastiReadIOConverter_1..
+Removed 24 unused cells and 340 unused wires.
+<suppressed ~49 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module SmiIONastiReadIOConverter_1...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module SmiIONastiReadIOConverter_1.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 302 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 291 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 289 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+<suppressed ~39 debug messages>
+Removed a total of 13 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \SmiIONastiReadIOConverter_1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~478 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \SmiIONastiReadIOConverter_1.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 289 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 288 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 287 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 286 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+<suppressed ~9 debug messages>
+Removed a total of 3 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \SmiIONastiReadIOConverter_1..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module SmiIONastiReadIOConverter_1.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \SmiIONastiReadIOConverter_1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~474 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \SmiIONastiReadIOConverter_1.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 286 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \SmiIONastiReadIOConverter_1..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module SmiIONastiReadIOConverter_1.
+
+3.7.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \SmiIONastiReadIOConverter_1..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module SmiIONastiReadIOConverter_1.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 286 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \SmiIONastiReadIOConverter_1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~474 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \SmiIONastiReadIOConverter_1.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 286 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$1184 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N95, Q = \io_r_bits_data [40]).
+Adding SRST signal on $auto$ff.cc:337:slice$1240 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [40], Q = \io_r_bits_data [40], rval = 1'0).
+Adding EN signal on $procdff$1182 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N93, Q = \io_r_bits_data [38]).
+Adding SRST signal on $auto$ff.cc:337:slice$1246 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [38], Q = \io_r_bits_data [38], rval = 1'0).
+Adding EN signal on $procdff$1185 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N96, Q = \io_r_bits_data [41]).
+Adding SRST signal on $auto$ff.cc:337:slice$1252 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [41], Q = \io_r_bits_data [41], rval = 1'0).
+Adding EN signal on $procdff$1228 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N28, Q = \io_smi_req_bits_addr [4]).
+Adding EN signal on $procdff$1227 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N27, Q = \io_smi_req_bits_addr [3]).
+Adding EN signal on $procdff$1226 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N26, Q = \io_smi_req_bits_addr [2]).
+Adding EN signal on $procdff$1233 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N15, Q = \state [1]).
+Adding SRST signal on $auto$ff.cc:337:slice$1261 ($dffe) from module SmiIONastiReadIOConverter_1 (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:784$839_Y [1], Q = \state [1], rval = 1'0).
+Adding EN signal on $procdff$1225 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N25, Q = \io_smi_req_bits_addr [1]).
+Adding EN signal on $procdff$1224 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N24, Q = \io_smi_req_bits_addr [0]).
+Adding EN signal on $procdff$1232 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N14, Q = \state [0]).
+Adding SRST signal on $auto$ff.cc:337:slice$1267 ($dffe) from module SmiIONastiReadIOConverter_1 (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:783$840_Y [0], Q = \state [0], rval = 1'0).
+Adding EN signal on $procdff$1223 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N34, Q = \sendDone).
+Adding SRST signal on $auto$ff.cc:337:slice$1269 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T31, Q = \sendDone, rval = 1'0).
+Adding EN signal on $procdff$1181 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N92, Q = \io_r_bits_data [37]).
+Adding SRST signal on $auto$ff.cc:337:slice$1275 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [37], Q = \io_r_bits_data [37], rval = 1'0).
+Adding EN signal on $procdff$1180 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N91, Q = \io_r_bits_data [36]).
+Adding SRST signal on $auto$ff.cc:337:slice$1281 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [36], Q = \io_r_bits_data [36], rval = 1'0).
+Adding EN signal on $procdff$1179 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N90, Q = \io_r_bits_data [35]).
+Adding SRST signal on $auto$ff.cc:337:slice$1287 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [35], Q = \io_r_bits_data [35], rval = 1'0).
+Adding EN signal on $procdff$1222 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N39, Q = \sendInd).
+Adding SRST signal on $auto$ff.cc:337:slice$1293 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T34, Q = \sendInd, rval = 1'0).
+Adding EN signal on $procdff$1221 ($dff) from module SmiIONastiReadIOConverter_1 (D = \io_ar_bits_id [5], Q = \io_r_bits_id [5]).
+Adding EN signal on $procdff$1231 ($dff) from module SmiIONastiReadIOConverter_1 (D = \T7, Q = \nWords).
+Adding SRST signal on $auto$ff.cc:337:slice$1300 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T11, Q = \nWords, rval = 1'0).
+Adding EN signal on $procdff$1220 ($dff) from module SmiIONastiReadIOConverter_1 (D = \io_ar_bits_id [4], Q = \io_r_bits_id [4]).
+Adding EN signal on $procdff$1230 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N20, Q = \T56).
+Adding SRST signal on $auto$ff.cc:337:slice$1303 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T55, Q = \T56, rval = 1'0).
+Adding EN signal on $procdff$1219 ($dff) from module SmiIONastiReadIOConverter_1 (D = \io_ar_bits_id [3], Q = \io_r_bits_id [3]).
+Adding EN signal on $procdff$1229 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N29, Q = \io_smi_req_bits_addr [5]).
+Adding EN signal on $procdff$1186 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N97, Q = \io_r_bits_data [42]).
+Adding SRST signal on $auto$ff.cc:337:slice$1311 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [42], Q = \io_r_bits_data [42], rval = 1'0).
+Adding EN signal on $procdff$1218 ($dff) from module SmiIONastiReadIOConverter_1 (D = \io_ar_bits_id [2], Q = \io_r_bits_id [2]).
+Adding EN signal on $procdff$1217 ($dff) from module SmiIONastiReadIOConverter_1 (D = \io_ar_bits_id [1], Q = \io_r_bits_id [1]).
+Adding EN signal on $procdff$1216 ($dff) from module SmiIONastiReadIOConverter_1 (D = \io_ar_bits_id [0], Q = \io_r_bits_id [0]).
+Adding EN signal on $procdff$1215 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N50, Q = \nBeats [7]).
+Adding EN signal on $procdff$1214 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N49, Q = \nBeats [6]).
+Adding EN signal on $procdff$1213 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N48, Q = \nBeats [5]).
+Adding EN signal on $procdff$1212 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N47, Q = \nBeats [4]).
+Adding EN signal on $procdff$1211 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N46, Q = \nBeats [3]).
+Adding EN signal on $procdff$1210 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N45, Q = \nBeats [2]).
+Adding EN signal on $procdff$1209 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N44, Q = \nBeats [1]).
+Adding EN signal on $procdff$1208 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N43, Q = \nBeats [0]).
+Adding EN signal on $procdff$1207 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N118, Q = \io_r_bits_data [63]).
+Adding SRST signal on $auto$ff.cc:337:slice$1328 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [63], Q = \io_r_bits_data [63], rval = 1'0).
+Adding EN signal on $procdff$1206 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N117, Q = \io_r_bits_data [62]).
+Adding SRST signal on $auto$ff.cc:337:slice$1334 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [62], Q = \io_r_bits_data [62], rval = 1'0).
+Adding EN signal on $procdff$1205 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N116, Q = \io_r_bits_data [61]).
+Adding SRST signal on $auto$ff.cc:337:slice$1340 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [61], Q = \io_r_bits_data [61], rval = 1'0).
+Adding EN signal on $procdff$1204 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N115, Q = \io_r_bits_data [60]).
+Adding SRST signal on $auto$ff.cc:337:slice$1346 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [60], Q = \io_r_bits_data [60], rval = 1'0).
+Adding EN signal on $procdff$1203 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N114, Q = \io_r_bits_data [59]).
+Adding SRST signal on $auto$ff.cc:337:slice$1352 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [59], Q = \io_r_bits_data [59], rval = 1'0).
+Adding EN signal on $procdff$1202 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N113, Q = \io_r_bits_data [58]).
+Adding SRST signal on $auto$ff.cc:337:slice$1358 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [58], Q = \io_r_bits_data [58], rval = 1'0).
+Adding EN signal on $procdff$1201 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N112, Q = \io_r_bits_data [57]).
+Adding SRST signal on $auto$ff.cc:337:slice$1364 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [57], Q = \io_r_bits_data [57], rval = 1'0).
+Adding EN signal on $procdff$1200 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N111, Q = \io_r_bits_data [56]).
+Adding SRST signal on $auto$ff.cc:337:slice$1370 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [56], Q = \io_r_bits_data [56], rval = 1'0).
+Adding EN signal on $procdff$1199 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N110, Q = \io_r_bits_data [55]).
+Adding SRST signal on $auto$ff.cc:337:slice$1376 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [55], Q = \io_r_bits_data [55], rval = 1'0).
+Adding EN signal on $procdff$1198 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N109, Q = \io_r_bits_data [54]).
+Adding SRST signal on $auto$ff.cc:337:slice$1382 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [54], Q = \io_r_bits_data [54], rval = 1'0).
+Adding EN signal on $procdff$1197 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N108, Q = \io_r_bits_data [53]).
+Adding SRST signal on $auto$ff.cc:337:slice$1388 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [53], Q = \io_r_bits_data [53], rval = 1'0).
+Adding EN signal on $procdff$1187 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N98, Q = \io_r_bits_data [43]).
+Adding SRST signal on $auto$ff.cc:337:slice$1394 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [43], Q = \io_r_bits_data [43], rval = 1'0).
+Adding EN signal on $procdff$1188 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N99, Q = \io_r_bits_data [44]).
+Adding SRST signal on $auto$ff.cc:337:slice$1400 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [44], Q = \io_r_bits_data [44], rval = 1'0).
+Adding EN signal on $procdff$1189 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N100, Q = \io_r_bits_data [45]).
+Adding SRST signal on $auto$ff.cc:337:slice$1406 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [45], Q = \io_r_bits_data [45], rval = 1'0).
+Adding EN signal on $procdff$1190 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N101, Q = \io_r_bits_data [46]).
+Adding SRST signal on $auto$ff.cc:337:slice$1412 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [46], Q = \io_r_bits_data [46], rval = 1'0).
+Adding EN signal on $procdff$1191 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N102, Q = \io_r_bits_data [47]).
+Adding SRST signal on $auto$ff.cc:337:slice$1418 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [47], Q = \io_r_bits_data [47], rval = 1'0).
+Adding EN signal on $procdff$1192 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N103, Q = \io_r_bits_data [48]).
+Adding SRST signal on $auto$ff.cc:337:slice$1424 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [48], Q = \io_r_bits_data [48], rval = 1'0).
+Adding EN signal on $procdff$1183 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N94, Q = \io_r_bits_data [39]).
+Adding SRST signal on $auto$ff.cc:337:slice$1430 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [39], Q = \io_r_bits_data [39], rval = 1'0).
+Adding EN signal on $procdff$1193 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N104, Q = \io_r_bits_data [49]).
+Adding SRST signal on $auto$ff.cc:337:slice$1436 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [49], Q = \io_r_bits_data [49], rval = 1'0).
+Adding EN signal on $procdff$1194 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N105, Q = \io_r_bits_data [50]).
+Adding SRST signal on $auto$ff.cc:337:slice$1442 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [50], Q = \io_r_bits_data [50], rval = 1'0).
+Adding EN signal on $procdff$1196 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N107, Q = \io_r_bits_data [52]).
+Adding SRST signal on $auto$ff.cc:337:slice$1448 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [52], Q = \io_r_bits_data [52], rval = 1'0).
+Adding EN signal on $procdff$1195 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N106, Q = \io_r_bits_data [51]).
+Adding SRST signal on $auto$ff.cc:337:slice$1454 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [51], Q = \io_r_bits_data [51], rval = 1'0).
+Adding EN signal on $procdff$1141 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N122, Q = \T49 [0]).
+Adding SRST signal on $auto$ff.cc:337:slice$1460 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \io_ar_bits_addr [0], Q = \T49 [0], rval = 1'0).
+Adding EN signal on $procdff$1142 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N123, Q = \T49 [1]).
+Adding SRST signal on $auto$ff.cc:337:slice$1466 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \io_ar_bits_addr [1], Q = \T49 [1], rval = 1'0).
+Adding EN signal on $procdff$1143 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N124, Q = \T49 [2]).
+Adding SRST signal on $auto$ff.cc:337:slice$1472 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \io_ar_bits_addr [2], Q = \T49 [2], rval = 1'0).
+Adding EN signal on $procdff$1144 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N55, Q = \io_r_bits_data [0]).
+Adding SRST signal on $auto$ff.cc:337:slice$1478 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [0], Q = \io_r_bits_data [0], rval = 1'0).
+Adding EN signal on $procdff$1145 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N56, Q = \io_r_bits_data [1]).
+Adding SRST signal on $auto$ff.cc:337:slice$1484 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [1], Q = \io_r_bits_data [1], rval = 1'0).
+Adding EN signal on $procdff$1146 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N57, Q = \io_r_bits_data [2]).
+Adding SRST signal on $auto$ff.cc:337:slice$1490 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [2], Q = \io_r_bits_data [2], rval = 1'0).
+Adding EN signal on $procdff$1147 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N58, Q = \io_r_bits_data [3]).
+Adding SRST signal on $auto$ff.cc:337:slice$1496 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [3], Q = \io_r_bits_data [3], rval = 1'0).
+Adding EN signal on $procdff$1148 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N59, Q = \io_r_bits_data [4]).
+Adding SRST signal on $auto$ff.cc:337:slice$1502 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [4], Q = \io_r_bits_data [4], rval = 1'0).
+Adding EN signal on $procdff$1149 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N60, Q = \io_r_bits_data [5]).
+Adding SRST signal on $auto$ff.cc:337:slice$1508 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [5], Q = \io_r_bits_data [5], rval = 1'0).
+Adding EN signal on $procdff$1150 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N61, Q = \io_r_bits_data [6]).
+Adding SRST signal on $auto$ff.cc:337:slice$1514 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [6], Q = \io_r_bits_data [6], rval = 1'0).
+Adding EN signal on $procdff$1151 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N62, Q = \io_r_bits_data [7]).
+Adding SRST signal on $auto$ff.cc:337:slice$1520 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [7], Q = \io_r_bits_data [7], rval = 1'0).
+Adding EN signal on $procdff$1152 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N63, Q = \io_r_bits_data [8]).
+Adding SRST signal on $auto$ff.cc:337:slice$1526 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [8], Q = \io_r_bits_data [8], rval = 1'0).
+Adding EN signal on $procdff$1153 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N64, Q = \io_r_bits_data [9]).
+Adding SRST signal on $auto$ff.cc:337:slice$1532 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [9], Q = \io_r_bits_data [9], rval = 1'0).
+Adding EN signal on $procdff$1154 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N65, Q = \io_r_bits_data [10]).
+Adding SRST signal on $auto$ff.cc:337:slice$1538 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [10], Q = \io_r_bits_data [10], rval = 1'0).
+Adding EN signal on $procdff$1155 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N66, Q = \io_r_bits_data [11]).
+Adding SRST signal on $auto$ff.cc:337:slice$1544 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [11], Q = \io_r_bits_data [11], rval = 1'0).
+Adding EN signal on $procdff$1156 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N67, Q = \io_r_bits_data [12]).
+Adding SRST signal on $auto$ff.cc:337:slice$1550 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [12], Q = \io_r_bits_data [12], rval = 1'0).
+Adding EN signal on $procdff$1157 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N68, Q = \io_r_bits_data [13]).
+Adding SRST signal on $auto$ff.cc:337:slice$1556 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [13], Q = \io_r_bits_data [13], rval = 1'0).
+Adding EN signal on $procdff$1158 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N69, Q = \io_r_bits_data [14]).
+Adding SRST signal on $auto$ff.cc:337:slice$1562 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [14], Q = \io_r_bits_data [14], rval = 1'0).
+Adding EN signal on $procdff$1159 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N70, Q = \io_r_bits_data [15]).
+Adding SRST signal on $auto$ff.cc:337:slice$1568 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [15], Q = \io_r_bits_data [15], rval = 1'0).
+Adding EN signal on $procdff$1160 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N71, Q = \io_r_bits_data [16]).
+Adding SRST signal on $auto$ff.cc:337:slice$1574 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [16], Q = \io_r_bits_data [16], rval = 1'0).
+Adding EN signal on $procdff$1161 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N72, Q = \io_r_bits_data [17]).
+Adding SRST signal on $auto$ff.cc:337:slice$1580 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [17], Q = \io_r_bits_data [17], rval = 1'0).
+Adding EN signal on $procdff$1162 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N73, Q = \io_r_bits_data [18]).
+Adding SRST signal on $auto$ff.cc:337:slice$1586 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [18], Q = \io_r_bits_data [18], rval = 1'0).
+Adding EN signal on $procdff$1163 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N74, Q = \io_r_bits_data [19]).
+Adding SRST signal on $auto$ff.cc:337:slice$1592 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [19], Q = \io_r_bits_data [19], rval = 1'0).
+Adding EN signal on $procdff$1164 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N75, Q = \io_r_bits_data [20]).
+Adding SRST signal on $auto$ff.cc:337:slice$1598 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [20], Q = \io_r_bits_data [20], rval = 1'0).
+Adding EN signal on $procdff$1165 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N76, Q = \io_r_bits_data [21]).
+Adding SRST signal on $auto$ff.cc:337:slice$1604 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [21], Q = \io_r_bits_data [21], rval = 1'0).
+Adding EN signal on $procdff$1166 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N77, Q = \io_r_bits_data [22]).
+Adding SRST signal on $auto$ff.cc:337:slice$1610 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [22], Q = \io_r_bits_data [22], rval = 1'0).
+Adding EN signal on $procdff$1167 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N78, Q = \io_r_bits_data [23]).
+Adding SRST signal on $auto$ff.cc:337:slice$1616 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [23], Q = \io_r_bits_data [23], rval = 1'0).
+Adding EN signal on $procdff$1168 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N79, Q = \io_r_bits_data [24]).
+Adding SRST signal on $auto$ff.cc:337:slice$1622 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [24], Q = \io_r_bits_data [24], rval = 1'0).
+Adding EN signal on $procdff$1169 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N80, Q = \io_r_bits_data [25]).
+Adding SRST signal on $auto$ff.cc:337:slice$1628 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [25], Q = \io_r_bits_data [25], rval = 1'0).
+Adding EN signal on $procdff$1170 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N81, Q = \io_r_bits_data [26]).
+Adding SRST signal on $auto$ff.cc:337:slice$1634 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [26], Q = \io_r_bits_data [26], rval = 1'0).
+Adding EN signal on $procdff$1171 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N82, Q = \io_r_bits_data [27]).
+Adding SRST signal on $auto$ff.cc:337:slice$1640 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [27], Q = \io_r_bits_data [27], rval = 1'0).
+Adding EN signal on $procdff$1172 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N83, Q = \io_r_bits_data [28]).
+Adding SRST signal on $auto$ff.cc:337:slice$1646 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [28], Q = \io_r_bits_data [28], rval = 1'0).
+Adding EN signal on $procdff$1173 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N84, Q = \io_r_bits_data [29]).
+Adding SRST signal on $auto$ff.cc:337:slice$1652 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [29], Q = \io_r_bits_data [29], rval = 1'0).
+Adding EN signal on $procdff$1174 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N85, Q = \io_r_bits_data [30]).
+Adding SRST signal on $auto$ff.cc:337:slice$1658 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [30], Q = \io_r_bits_data [30], rval = 1'0).
+Adding EN signal on $procdff$1175 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N86, Q = \io_r_bits_data [31]).
+Adding SRST signal on $auto$ff.cc:337:slice$1664 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [31], Q = \io_r_bits_data [31], rval = 1'0).
+Adding EN signal on $procdff$1176 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N87, Q = \io_r_bits_data [32]).
+Adding SRST signal on $auto$ff.cc:337:slice$1670 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [32], Q = \io_r_bits_data [32], rval = 1'0).
+Adding EN signal on $procdff$1177 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N88, Q = \io_r_bits_data [33]).
+Adding SRST signal on $auto$ff.cc:337:slice$1676 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [33], Q = \io_r_bits_data [33], rval = 1'0).
+Adding EN signal on $procdff$1178 ($dff) from module SmiIONastiReadIOConverter_1 (D = \N89, Q = \io_r_bits_data [34]).
+Adding SRST signal on $auto$ff.cc:337:slice$1682 ($dffe) from module SmiIONastiReadIOConverter_1 (D = \T48 [34], Q = \io_r_bits_data [34], rval = 1'0).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \SmiIONastiReadIOConverter_1..
+Removed 109 unused cells and 175 unused wires.
+<suppressed ~183 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module SmiIONastiReadIOConverter_1.
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \SmiIONastiReadIOConverter_1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~37 debug messages>
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \SmiIONastiReadIOConverter_1.
+Performed a total of 0 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 318 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 252 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 186 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+<suppressed ~396 debug messages>
+Removed a total of 132 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \SmiIONastiReadIOConverter_1..
+Removed 0 unused cells and 132 unused wires.
+<suppressed ~1 debug messages>
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module SmiIONastiReadIOConverter_1.
+
+3.9.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \SmiIONastiReadIOConverter_1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~37 debug messages>
+
+3.9.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \SmiIONastiReadIOConverter_1.
+Performed a total of 0 changes.
+
+3.9.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 186 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+Removed a total of 0 cells.
+
+3.9.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \SmiIONastiReadIOConverter_1..
+
+3.9.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module SmiIONastiReadIOConverter_1.
+
+3.9.23. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 2) from mux cell SmiIONastiReadIOConverter_1.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:785$838 ($mux).
+Removed top 1 bits (of 2) from mux cell SmiIONastiReadIOConverter_1.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:783$840 ($mux).
+Removed top 1 bits (of 2) from wire SmiIONastiReadIOConverter_1.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:783$840_Y.
+Removed top 1 bits (of 2) from wire SmiIONastiReadIOConverter_1.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:785$838_Y.
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \SmiIONastiReadIOConverter_1..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module SmiIONastiReadIOConverter_1:
+  creating $macc model for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:770$828 ($sub).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:768$826 ($add).
+  creating $macc model for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:766$824 ($sub).
+  creating $alu model for $macc $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:766$824.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:768$826.
+  creating $alu model for $macc $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:770$828.
+  creating $alu model for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:93$709 ($lt): merged with $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:766$824.
+  creating $alu cell for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:770$828: $auto$alumacc.cc:512:replace_alu$1690
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:768$826: $auto$alumacc.cc:512:replace_alu$1693
+  creating $alu cell for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:766$824, $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:93$709: $auto$alumacc.cc:512:replace_alu$1696
+  created 3 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module SmiIONastiReadIOConverter_1.
+<suppressed ~1 debug messages>
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 185 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \SmiIONastiReadIOConverter_1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~37 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \SmiIONastiReadIOConverter_1.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 185 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 184 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \SmiIONastiReadIOConverter_1..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module SmiIONastiReadIOConverter_1.
+
+3.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \SmiIONastiReadIOConverter_1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~39 debug messages>
+
+3.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \SmiIONastiReadIOConverter_1.
+Performed a total of 0 changes.
+
+3.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 184 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+Removed a total of 0 cells.
+
+3.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \SmiIONastiReadIOConverter_1..
+
+3.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module SmiIONastiReadIOConverter_1.
+
+3.15.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \SmiIONastiReadIOConverter_1..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \SmiIONastiReadIOConverter_1..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \SmiIONastiReadIOConverter_1..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module SmiIONastiReadIOConverter_1.
+<suppressed ~19 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 177 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+Removed a total of 0 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \SmiIONastiReadIOConverter_1..
+Removed 0 unused cells and 7 unused wires.
+<suppressed ~1 debug messages>
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module SmiIONastiReadIOConverter_1.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 177 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \SmiIONastiReadIOConverter_1..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \SmiIONastiReadIOConverter_1.
+Performed a total of 0 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 177 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \SmiIONastiReadIOConverter_1..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module SmiIONastiReadIOConverter_1.
+
+3.20.10. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod$2116a631f856d4d4902c2618dca73dafa3b8c9c0\_90_alu for cells of type $alu.
+Using template $paramod$32efbfac1c4dc57230cf86180788fdfd12e3b511\_90_alu for cells of type $alu.
+Using template $paramod$403a3c2fa431a154c52a6a5429d7a6260b5d144f\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $sdffce.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod$constmap:4336d9ba0408dafaa7f702f557049e33ffdf93d0$paramod$a38ca63589d5073c040497f4afd2c2746e4720be\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shr.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001000 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000110 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000110 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~1881 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module SmiIONastiReadIOConverter_1.
+<suppressed ~136 debug messages>
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 459 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 458 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:337:slice$1898 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [40], Q = \io_r_bits_data [40], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1897 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [38], Q = \io_r_bits_data [38], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1896 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [41], Q = \io_r_bits_data [41], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1885 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [37], Q = \io_r_bits_data [37], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1884 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [36], Q = \io_r_bits_data [36], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1883 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [35], Q = \io_r_bits_data [35], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1786 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [34], Q = \io_r_bits_data [34], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1865 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [42], Q = \io_r_bits_data [42], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1853 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [63], Q = \io_r_bits_data [63], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1852 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [62], Q = \io_r_bits_data [62], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1851 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [61], Q = \io_r_bits_data [61], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1850 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [60], Q = \io_r_bits_data [60], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1849 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [59], Q = \io_r_bits_data [59], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1848 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [58], Q = \io_r_bits_data [58], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1842 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [57], Q = \io_r_bits_data [57], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1841 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [56], Q = \io_r_bits_data [56], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1840 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [55], Q = \io_r_bits_data [55], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1839 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [54], Q = \io_r_bits_data [54], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1838 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [53], Q = \io_r_bits_data [53], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1837 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [43], Q = \io_r_bits_data [43], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1836 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [44], Q = \io_r_bits_data [44], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1835 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [45], Q = \io_r_bits_data [45], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1834 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [46], Q = \io_r_bits_data [46], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1833 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [47], Q = \io_r_bits_data [47], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1832 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [48], Q = \io_r_bits_data [48], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1831 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [39], Q = \io_r_bits_data [39], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1830 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [49], Q = \io_r_bits_data [49], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1829 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [50], Q = \io_r_bits_data [50], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1828 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [52], Q = \io_r_bits_data [52], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1827 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [51], Q = \io_r_bits_data [51], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1788 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [32], Q = \io_r_bits_data [32], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1787 ($_SDFFCE_PP0P_) from module SmiIONastiReadIOConverter_1 (D = $techmap$shr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/SmiIONastiReadIOConverter_1.v:96$712.$13\buffer[63:0] [33], Q = \io_r_bits_data [33], rval = 1'0).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \SmiIONastiReadIOConverter_1..
+Removed 47 unused cells and 192 unused wires.
+<suppressed ~48 debug messages>
+
+3.22.5. Rerunning OPT passes. (Removed registers in this run.)
+
+3.22.6. Executing OPT_EXPR pass (perform const folding).
+Optimizing module SmiIONastiReadIOConverter_1.
+
+3.22.7. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 443 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 412 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+<suppressed ~93 debug messages>
+Removed a total of 31 cells.
+
+3.22.8. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \SmiIONastiReadIOConverter_1..
+Removed 0 unused cells and 31 unused wires.
+<suppressed ~1 debug messages>
+
+3.22.10. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\SmiIONastiReadIOConverter_1' to `<abc-temp-dir>/input.blif'..
+
+3.23.1.1. Executed ABC.
+Extracted 319 gates and 429 wires to a netlist network with 109 inputs and 105 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:            ANDNOT cells:       55
+ABC RESULTS:               MUX cells:      151
+ABC RESULTS:              NAND cells:        6
+ABC RESULTS:               NOR cells:        8
+ABC RESULTS:               NOT cells:       14
+ABC RESULTS:                OR cells:       29
+ABC RESULTS:             ORNOT cells:       11
+ABC RESULTS:              XNOR cells:        4
+ABC RESULTS:               XOR cells:       12
+ABC RESULTS:        internal signals:      215
+ABC RESULTS:           input signals:      109
+ABC RESULTS:          output signals:      105
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module SmiIONastiReadIOConverter_1.
+<suppressed ~30 debug messages>
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 385 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+Computing hashes of 382 cells of `\SmiIONastiReadIOConverter_1'.
+Finding duplicate cells in `\SmiIONastiReadIOConverter_1'.
+<suppressed ~9 debug messages>
+Removed a total of 3 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \SmiIONastiReadIOConverter_1..
+Removed 2 unused cells and 281 unused wires.
+<suppressed ~62 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `SmiIONastiReadIOConverter_1'. Setting top module to SmiIONastiReadIOConverter_1.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \SmiIONastiReadIOConverter_1
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \SmiIONastiReadIOConverter_1
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== SmiIONastiReadIOConverter_1 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      294 wires
+      561 wire bits
+       72 public wires
+      339 public wire bits
+       29 ports
+      223 port bits
+      380 cells
+       54   $_ANDNOT_
+        2   $_AND_
+       20   $_DFFE_PP_
+      151   $_MUX_
+        6   $_NAND_
+        7   $_NOR_
+       12   $_NOT_
+       11   $_ORNOT_
+       28   $_OR_
+        1   $_SDFFCE_PN0N_
+       72   $_SDFFCE_PP0P_
+        4   $_XNOR_
+       12   $_XOR_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module SmiIONastiReadIOConverter_1...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\SmiIONastiReadIOConverter_1':
+  mapped 93 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\SmiIONastiReadIOConverter_1' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 453 gates and 648 wires to a netlist network with 194 inputs and 98 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.08 sec
+ABC: Memory =   11.38 MB. Time =     0.08 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:        9
+ABC RESULTS:           AND3_X1 cells:        9
+ABC RESULTS:           AND4_X1 cells:        1
+ABC RESULTS:         AOI211_X1 cells:       19
+ABC RESULTS:          AOI21_X1 cells:       47
+ABC RESULTS:         AOI221_X1 cells:        1
+ABC RESULTS:          AOI22_X1 cells:       12
+ABC RESULTS:            INV_X1 cells:      111
+ABC RESULTS:           MUX2_X1 cells:       66
+ABC RESULTS:          NAND2_X1 cells:       29
+ABC RESULTS:          NAND3_X1 cells:       31
+ABC RESULTS:          NAND4_X1 cells:        2
+ABC RESULTS:           NOR2_X1 cells:       28
+ABC RESULTS:           NOR3_X1 cells:        4
+ABC RESULTS:           NOR4_X1 cells:        2
+ABC RESULTS:         OAI211_X1 cells:       10
+ABC RESULTS:          OAI21_X1 cells:       41
+ABC RESULTS:          OAI22_X1 cells:       50
+ABC RESULTS:            OR2_X1 cells:        6
+ABC RESULTS:            OR4_X1 cells:        2
+ABC RESULTS:          XNOR2_X1 cells:        3
+ABC RESULTS:           XOR2_X1 cells:        3
+ABC RESULTS:        internal signals:      356
+ABC RESULTS:           input signals:      194
+ABC RESULTS:          output signals:       98
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \SmiIONastiReadIOConverter_1..
+Removed 0 unused cells and 692 unused wires.
+<suppressed ~98 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\SmiIONastiReadIOConverter_1'.
+
+11. Printing statistics.
+
+=== SmiIONastiReadIOConverter_1 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      624        - wires
+      818        - wire bits
+       48        - public wires
+      242        - public wire bits
+       29        - ports
+      223        - port bits
+      583  951.216 cells
+        9    9.576   AND2_X1
+        9    11.97   AND3_X1
+        1    1.596   AND4_X1
+       19    25.27   AOI211_X1
+       47   50.008   AOI21_X1
+        1    1.596   AOI221_X1
+       12    15.96   AOI22_X1
+       93  420.546   DFF_X1
+      111   59.052   INV_X1
+        4    2.128   LOGIC0_X1
+       66  122.892   MUX2_X1
+       29   23.142   NAND2_X1
+       31   32.984   NAND3_X1
+        2     2.66   NAND4_X1
+       28   22.344   NOR2_X1
+        4    4.256   NOR3_X1
+        2     2.66   NOR4_X1
+       10     13.3   OAI211_X1
+       41   43.624   OAI21_X1
+       50     66.5   OAI22_X1
+        6    6.384   OR2_X1
+        2    3.192   OR4_X1
+        3    4.788   XNOR2_X1
+        3    4.788   XOR2_X1
+
+   Chip area for module '\SmiIONastiReadIOConverter_1': 951.216000
+     of which used for sequential elements: 420.546000 (44.21%)
+
+End of script. Logfile hash: 091084df50, CPU: user 0.38s system 0.01s, MEM: 38.86 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 44% 2x abc (0 sec), 7% 2x stat (0 sec), ...

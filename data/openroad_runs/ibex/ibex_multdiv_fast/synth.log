@@ -1,0 +1,1411 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/ibex/ibex_multdiv_fast/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v' to AST representation.
+Generating RTLIL representation for module `\ibex_multdiv_fast'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \ibex_multdiv_fast
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \ibex_multdiv_fast
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:294$769 in module ibex_multdiv_fast.
+Removed 1 dead cases from process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:229$759 in module ibex_multdiv_fast.
+Marked 3 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:229$759 in module ibex_multdiv_fast.
+Marked 4 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:323$730 in module ibex_multdiv_fast.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:307$721 in module ibex_multdiv_fast.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:91$711 in module ibex_multdiv_fast.
+Removed a total of 1 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 21 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst_ni in `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:294$769'.
+Found async reset \rst_ni in `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:91$711'.
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~10 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:294$769'.
+     1/1: $0\gen_mult_fast.mult_state_q[1:0]
+Creating decoders for process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:229$759'.
+     1/16: $1\accum[33:0] [33:18]
+     2/16: $1\accum[33:0] [17:0]
+     3/16: $2\gen_mult_fast.mult_state_d[1:0]
+     4/16: $2\mult_valid[0:0]
+     5/16: $3\mac_res_d[33:0]
+     6/16: $2\accum[33:0]
+     7/16: $2\mac_res_d[33:0]
+     8/16: $1\gen_mult_fast.mult_state_d[1:0]
+     9/16: $1\mac_res_d[33:0]
+    10/16: $2\mult_hold[0:0]
+    11/16: $1\sign_b[0:0]
+    12/16: $1\sign_a[0:0]
+    13/16: $1\gen_mult_fast.mult_op_b[15:0]
+    14/16: $1\gen_mult_fast.mult_op_a[15:0]
+    15/16: $1\mult_hold[0:0]
+    16/16: $1\mult_valid[0:0]
+Creating decoders for process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:323$730'.
+     1/16: $4\op_remainder_d[33:0]
+     2/16: $3\op_remainder_d[33:0]
+     3/16: $2\div_by_zero_d[0:0]
+     4/16: $2\md_state_d[2:0]
+     5/16: $2\op_remainder_d[33:0]
+     6/16: $1\div_counter_d[4:0]
+     7/16: $1\alu_operand_b_o[32:0]
+     8/16: $1\alu_operand_a_o[32:0]
+     9/16: $1\md_state_d[2:0]
+    10/16: $1\div_by_zero_d[0:0]
+    11/16: $1\op_remainder_d[33:0]
+    12/16: $1\div_hold[0:0]
+    13/16: $1\div_valid[0:0]
+    14/16: $1\op_quotient_d[31:0]
+    15/16: $1\op_numerator_d[31:0]
+    16/16: $1\op_denominator_d[31:0]
+Creating decoders for process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:307$721'.
+     1/1: $1\is_greater_equal[0:0]
+Creating decoders for process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:91$711'.
+     1/5: $0\md_state_q[2:0]
+     2/5: $0\div_by_zero_q[0:0]
+     3/5: $0\div_counter_q[4:0]
+     4/5: $0\op_quotient_q[31:0]
+     5/5: $0\op_numerator_q[31:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\ibex_multdiv_fast.\accum' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:229$759'.
+No latch inferred for signal `\ibex_multdiv_fast.\sign_a' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:229$759'.
+No latch inferred for signal `\ibex_multdiv_fast.\sign_b' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:229$759'.
+No latch inferred for signal `\ibex_multdiv_fast.\mult_valid' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:229$759'.
+No latch inferred for signal `\ibex_multdiv_fast.\mac_res_d' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:229$759'.
+No latch inferred for signal `\ibex_multdiv_fast.\mult_hold' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:229$759'.
+No latch inferred for signal `\ibex_multdiv_fast.\gen_mult_fast.mult_op_a' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:229$759'.
+No latch inferred for signal `\ibex_multdiv_fast.\gen_mult_fast.mult_op_b' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:229$759'.
+No latch inferred for signal `\ibex_multdiv_fast.\gen_mult_fast.mult_state_d' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:229$759'.
+No latch inferred for signal `\ibex_multdiv_fast.\alu_operand_a_o' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:323$730'.
+No latch inferred for signal `\ibex_multdiv_fast.\alu_operand_b_o' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:323$730'.
+No latch inferred for signal `\ibex_multdiv_fast.\op_remainder_d' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:323$730'.
+No latch inferred for signal `\ibex_multdiv_fast.\op_denominator_d' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:323$730'.
+No latch inferred for signal `\ibex_multdiv_fast.\op_numerator_d' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:323$730'.
+No latch inferred for signal `\ibex_multdiv_fast.\op_quotient_d' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:323$730'.
+No latch inferred for signal `\ibex_multdiv_fast.\div_valid' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:323$730'.
+No latch inferred for signal `\ibex_multdiv_fast.\div_counter_d' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:323$730'.
+No latch inferred for signal `\ibex_multdiv_fast.\div_hold' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:323$730'.
+No latch inferred for signal `\ibex_multdiv_fast.\div_by_zero_d' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:323$730'.
+No latch inferred for signal `\ibex_multdiv_fast.\md_state_d' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:323$730'.
+No latch inferred for signal `\ibex_multdiv_fast.\is_greater_equal' from process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:307$721'.
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\ibex_multdiv_fast.\gen_mult_fast.mult_state_q' using process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:294$769'.
+  created $adff cell `$procdff$1006' with positive edge clock and positive level reset.
+Creating register for signal `\ibex_multdiv_fast.\op_numerator_q' using process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:91$711'.
+  created $adff cell `$procdff$1011' with positive edge clock and positive level reset.
+Creating register for signal `\ibex_multdiv_fast.\op_quotient_q' using process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:91$711'.
+  created $adff cell `$procdff$1016' with positive edge clock and positive level reset.
+Creating register for signal `\ibex_multdiv_fast.\div_counter_q' using process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:91$711'.
+  created $adff cell `$procdff$1021' with positive edge clock and positive level reset.
+Creating register for signal `\ibex_multdiv_fast.\div_by_zero_q' using process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:91$711'.
+  created $adff cell `$procdff$1026' with positive edge clock and positive level reset.
+Creating register for signal `\ibex_multdiv_fast.\md_state_q' using process `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:91$711'.
+  created $adff cell `$procdff$1031' with positive edge clock and positive level reset.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:294$769'.
+Removing empty process `ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:294$769'.
+Found and cleaned up 3 empty switches in `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:229$759'.
+Removing empty process `ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:229$759'.
+Found and cleaned up 4 empty switches in `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:323$730'.
+Removing empty process `ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:323$730'.
+Found and cleaned up 1 empty switch in `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:307$721'.
+Removing empty process `ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:307$721'.
+Found and cleaned up 1 empty switch in `\ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:91$711'.
+Removing empty process `ibex_multdiv_fast.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:91$711'.
+Cleaned up 10 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_multdiv_fast.
+<suppressed ~36 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_multdiv_fast.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_multdiv_fast..
+Removed 9 unused cells and 128 unused wires.
+<suppressed ~10 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module ibex_multdiv_fast...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_multdiv_fast.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_multdiv_fast'.
+Computing hashes of 192 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Computing hashes of 110 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Computing hashes of 109 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+<suppressed ~249 debug messages>
+Removed a total of 83 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ibex_multdiv_fast..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$828.
+    dead port 2/2 on $mux $procmux$909.
+    dead port 2/2 on $mux $procmux$897.
+    dead port 2/2 on $mux $procmux$885.
+    dead port 2/2 on $mux $procmux$812.
+    dead port 2/2 on $mux $procmux$805.
+    dead port 2/2 on $mux $procmux$799.
+    dead port 2/2 on $mux $procmux$873.
+    dead port 2/2 on $mux $procmux$793.
+    dead port 2/2 on $mux $procmux$787.
+    dead port 2/2 on $mux $procmux$865.
+Removed 11 multiplexer ports.
+<suppressed ~105 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ibex_multdiv_fast.
+    New ctrl vector for $pmux cell $procmux$916: $auto$opt_reduce.cc:137:opt_pmux$1033
+    New ctrl vector for $pmux cell $procmux$819: { $procmux$858_CMP $procmux$857_CMP $auto$opt_reduce.cc:137:opt_pmux$1035 }
+    New ctrl vector for $pmux cell $procmux$835: { $auto$opt_reduce.cc:137:opt_pmux$1039 $auto$opt_reduce.cc:137:opt_pmux$1037 }
+    New ctrl vector for $pmux cell $procmux$922: { $procmux$981_CMP $auto$opt_reduce.cc:137:opt_pmux$1041 $procmux$956_CMP }
+    New ctrl vector for $pmux cell $procmux$830: { $auto$opt_reduce.cc:137:opt_pmux$1045 $auto$opt_reduce.cc:137:opt_pmux$1043 }
+    New ctrl vector for $pmux cell $procmux$855: { $auto$opt_reduce.cc:137:opt_pmux$1047 $procmux$857_CMP $procmux$856_CMP }
+    New ctrl vector for $pmux cell $procmux$773: { $auto$opt_reduce.cc:137:opt_pmux$1049 $procmux$857_CMP $procmux$856_CMP }
+    New ctrl vector for $pmux cell $procmux$850: { $auto$opt_reduce.cc:137:opt_pmux$1051 $procmux$857_CMP $procmux$856_CMP }
+    New ctrl vector for $pmux cell $procmux$840: { $auto$opt_reduce.cc:137:opt_pmux$1055 $auto$opt_reduce.cc:137:opt_pmux$1053 }
+    New ctrl vector for $pmux cell $procmux$845: { $auto$opt_reduce.cc:137:opt_pmux$1059 $auto$opt_reduce.cc:137:opt_pmux$1057 }
+    New ctrl vector for $pmux cell $procmux$932: $auto$opt_reduce.cc:137:opt_pmux$1061
+  Optimizing cells in module \ibex_multdiv_fast.
+Performed a total of 11 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_multdiv_fast'.
+Computing hashes of 113 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Computing hashes of 103 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+<suppressed ~30 debug messages>
+Removed a total of 10 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_multdiv_fast..
+Removed 0 unused cells and 104 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_multdiv_fast.
+<suppressed ~1 debug messages>
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ibex_multdiv_fast..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~86 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ibex_multdiv_fast.
+    New ctrl vector for $pmux cell $procmux$819: { $auto$opt_reduce.cc:137:opt_pmux$1063 $auto$opt_reduce.cc:137:opt_pmux$1035 }
+  Optimizing cells in module \ibex_multdiv_fast.
+Performed a total of 1 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_multdiv_fast'.
+Computing hashes of 103 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_multdiv_fast..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_multdiv_fast.
+
+3.7.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ibex_multdiv_fast..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~83 debug messages>
+
+3.7.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ibex_multdiv_fast.
+Performed a total of 0 changes.
+
+3.7.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_multdiv_fast'.
+Computing hashes of 103 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Removed a total of 0 cells.
+
+3.7.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_multdiv_fast..
+
+3.7.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_multdiv_fast.
+
+3.7.23. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+Found FSM state register ibex_multdiv_fast.gen_mult_fast.mult_state_q.
+Found FSM state register ibex_multdiv_fast.md_state_q.
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+Extracting FSM `\gen_mult_fast.mult_state_q' from module `\ibex_multdiv_fast'.
+  found $adff cell for state register: $procdff$1006
+  root of input selection tree: $0\gen_mult_fast.mult_state_q[1:0]
+  found reset state: 2'00 (from async reset)
+  found ctrl input: \mult_en_internal
+  found ctrl input: $procmux$774_CMP
+  found ctrl input: $procmux$775_CMP
+  found ctrl input: $procmux$776_CMP
+  found ctrl input: $procmux$777_CMP
+  found ctrl input: $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:255$761_Y
+  found state code: 2'11
+  found state code: 2'10
+  found state code: 2'01
+  found ctrl output: $procmux$774_CMP
+  found ctrl output: $procmux$775_CMP
+  found ctrl output: $procmux$776_CMP
+  found ctrl output: $procmux$777_CMP
+  ctrl inputs: { $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:255$761_Y \mult_en_internal }
+  ctrl outputs: { $procmux$777_CMP $procmux$776_CMP $procmux$775_CMP $procmux$774_CMP $0\gen_mult_fast.mult_state_q[1:0] }
+  transition:       2'00 2'-0 ->       2'00 6'100000
+  transition:       2'00 2'-1 ->       2'01 6'100001
+  transition:       2'10 2'-0 ->       2'10 6'001010
+  transition:       2'10 2'01 ->       2'11 6'001011
+  transition:       2'10 2'11 ->       2'00 6'001000
+  transition:       2'01 2'-0 ->       2'01 6'010001
+  transition:       2'01 2'-1 ->       2'10 6'010010
+  transition:       2'11 2'-0 ->       2'11 6'000111
+  transition:       2'11 2'-1 ->       2'00 6'000100
+Extracting FSM `\md_state_q' from module `\ibex_multdiv_fast'.
+  found $adff cell for state register: $procdff$1031
+  root of input selection tree: $0\md_state_q[2:0]
+  found reset state: 3'000 (from async reset)
+  found ctrl input: \div_en_internal
+  found ctrl input: $procmux$866_CMP
+  found ctrl input: $procmux$874_CMP
+  found ctrl input: $procmux$925_CMP
+  found ctrl input: $procmux$917_CMP
+  found ctrl input: $procmux$918_CMP
+  found ctrl input: $procmux$886_CMP
+  found state code: 3'110
+  found state code: 3'101
+  found ctrl input: $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:369$746_Y
+  found state code: 3'011
+  found state code: 3'100
+  found state code: 3'010
+  found ctrl input: $logic_and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:339$735_Y
+  found state code: 3'001
+  found ctrl output: $procmux$866_CMP
+  found ctrl output: $procmux$874_CMP
+  found ctrl output: $procmux$886_CMP
+  found ctrl output: $procmux$963_CMP
+  found ctrl output: $procmux$925_CMP
+  found ctrl output: $procmux$918_CMP
+  found ctrl output: $procmux$917_CMP
+  ctrl inputs: { $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:369$746_Y $logic_and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:339$735_Y \div_en_internal }
+  ctrl outputs: { $procmux$963_CMP $procmux$925_CMP $procmux$918_CMP $procmux$917_CMP $procmux$886_CMP $procmux$874_CMP $procmux$866_CMP $0\md_state_q[2:0] }
+  transition:      3'000 3'--0 ->      3'000 10'0000100000
+  transition:      3'000 3'-01 ->      3'001 10'0000100001
+  transition:      3'000 3'-11 ->      3'110 10'0000100110
+  transition:      3'100 3'--0 ->      3'100 10'0000010100
+  transition:      3'100 3'--1 ->      3'101 10'0000010101
+  transition:      3'010 3'--0 ->      3'010 10'0001000010
+  transition:      3'010 3'--1 ->      3'011 10'0001000011
+  transition:      3'110 3'--0 ->      3'110 10'1000000110
+  transition:      3'110 3'--1 ->      3'000 10'1000000000
+  transition:      3'001 3'--0 ->      3'001 10'0010000001
+  transition:      3'001 3'--1 ->      3'010 10'0010000010
+  transition:      3'101 3'--0 ->      3'101 10'0000001101
+  transition:      3'101 3'--1 ->      3'110 10'0000001110
+  transition:      3'011 3'--0 ->      3'011 10'0100000011
+  transition:      3'011 3'0-1 ->      3'011 10'0100000011
+  transition:      3'011 3'1-1 ->      3'100 10'0100000100
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\md_state_q$1070' from module `\ibex_multdiv_fast'.
+Optimizing FSM `$fsm$\gen_mult_fast.mult_state_q$1064' from module `\ibex_multdiv_fast'.
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_multdiv_fast..
+Removed 20 unused cells and 20 unused wires.
+<suppressed ~23 debug messages>
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\gen_mult_fast.mult_state_q$1064' from module `\ibex_multdiv_fast'.
+  Removing unused output signal $0\gen_mult_fast.mult_state_q[1:0] [0].
+  Removing unused output signal $0\gen_mult_fast.mult_state_q[1:0] [1].
+Optimizing FSM `$fsm$\md_state_q$1070' from module `\ibex_multdiv_fast'.
+  Removing unused output signal $0\md_state_q[2:0] [0].
+  Removing unused output signal $0\md_state_q[2:0] [1].
+  Removing unused output signal $0\md_state_q[2:0] [2].
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+Recoding FSM `$fsm$\gen_mult_fast.mult_state_q$1064' from module `\ibex_multdiv_fast' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  00 -> ---1
+  10 -> --1-
+  01 -> -1--
+  11 -> 1---
+Recoding FSM `$fsm$\md_state_q$1070' from module `\ibex_multdiv_fast' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  000 -> ------1
+  100 -> -----1-
+  010 -> ----1--
+  110 -> ---1---
+  001 -> --1----
+  101 -> -1-----
+  011 -> 1------
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+FSM `$fsm$\gen_mult_fast.mult_state_q$1064' from module `ibex_multdiv_fast':
+-------------------------------------
+
+  Information on FSM $fsm$\gen_mult_fast.mult_state_q$1064 (\gen_mult_fast.mult_state_q):
+
+  Number of input signals:    2
+  Number of output signals:   4
+  Number of state bits:       4
+
+  Input signals:
+    0: \mult_en_internal
+    1: $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:255$761_Y
+
+  Output signals:
+    0: $procmux$774_CMP
+    1: $procmux$775_CMP
+    2: $procmux$776_CMP
+    3: $procmux$777_CMP
+
+  State encoding:
+    0:     4'---1  <RESET STATE>
+    1:     4'--1-
+    2:     4'-1--
+    3:     4'1---
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 2'-0   ->     0 4'1000
+      1:     0 2'-1   ->     2 4'1000
+      2:     1 2'11   ->     0 4'0010
+      3:     1 2'-0   ->     1 4'0010
+      4:     1 2'01   ->     3 4'0010
+      5:     2 2'-1   ->     1 4'0100
+      6:     2 2'-0   ->     2 4'0100
+      7:     3 2'-1   ->     0 4'0001
+      8:     3 2'-0   ->     3 4'0001
+
+-------------------------------------
+
+FSM `$fsm$\md_state_q$1070' from module `ibex_multdiv_fast':
+-------------------------------------
+
+  Information on FSM $fsm$\md_state_q$1070 (\md_state_q):
+
+  Number of input signals:    3
+  Number of output signals:   7
+  Number of state bits:       7
+
+  Input signals:
+    0: \div_en_internal
+    1: $logic_and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:339$735_Y
+    2: $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:369$746_Y
+
+  Output signals:
+    0: $procmux$866_CMP
+    1: $procmux$874_CMP
+    2: $procmux$886_CMP
+    3: $procmux$917_CMP
+    4: $procmux$918_CMP
+    5: $procmux$925_CMP
+    6: $procmux$963_CMP
+
+  State encoding:
+    0:  7'------1  <RESET STATE>
+    1:  7'-----1-
+    2:  7'----1--
+    3:  7'---1---
+    4:  7'--1----
+    5:  7'-1-----
+    6:  7'1------
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 3'--0   ->     0 7'0000100
+      1:     0 3'-11   ->     3 7'0000100
+      2:     0 3'-01   ->     4 7'0000100
+      3:     1 3'--0   ->     1 7'0000010
+      4:     1 3'--1   ->     5 7'0000010
+      5:     2 3'--0   ->     2 7'0001000
+      6:     2 3'--1   ->     6 7'0001000
+      7:     3 3'--1   ->     0 7'1000000
+      8:     3 3'--0   ->     3 7'1000000
+      9:     4 3'--1   ->     2 7'0010000
+     10:     4 3'--0   ->     4 7'0010000
+     11:     5 3'--1   ->     3 7'0000001
+     12:     5 3'--0   ->     5 7'0000001
+     13:     6 3'1-1   ->     1 7'0100000
+     14:     6 3'--0   ->     6 7'0100000
+     15:     6 3'0-1   ->     6 7'0100000
+
+-------------------------------------
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+Mapping FSM `$fsm$\gen_mult_fast.mult_state_q$1064' from module `\ibex_multdiv_fast'.
+Mapping FSM `$fsm$\md_state_q$1070' from module `\ibex_multdiv_fast'.
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_multdiv_fast.
+<suppressed ~19 debug messages>
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_multdiv_fast'.
+Computing hashes of 138 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Computing hashes of 129 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+<suppressed ~27 debug messages>
+Removed a total of 9 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ibex_multdiv_fast..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~74 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ibex_multdiv_fast.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_multdiv_fast'.
+Computing hashes of 129 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$1011 ($adff) from module ibex_multdiv_fast (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:352$741_Y, Q = \op_numerator_q).
+Adding EN signal on $procdff$1026 ($adff) from module ibex_multdiv_fast (D = \equal_to_zero_i, Q = \div_by_zero_q).
+Adding EN signal on $procdff$1016 ($adff) from module ibex_multdiv_fast (D = \op_quotient_d, Q = \op_quotient_q).
+Adding EN signal on $procdff$1021 ($adff) from module ibex_multdiv_fast (D = \div_counter_d, Q = \div_counter_q).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_multdiv_fast..
+Removed 7 unused cells and 41 unused wires.
+<suppressed ~10 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_multdiv_fast.
+<suppressed ~1 debug messages>
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ibex_multdiv_fast..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~66 debug messages>
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ibex_multdiv_fast.
+Performed a total of 0 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_multdiv_fast'.
+Computing hashes of 126 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Removed a total of 0 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_multdiv_fast..
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_multdiv_fast.
+
+3.9.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 2) from port B of cell ibex_multdiv_fast.$auto$fsm_map.cc:77:implement_pattern_cache$1190 ($eq).
+Removed top 1 bits (of 2) from port B of cell ibex_multdiv_fast.$auto$fsm_map.cc:77:implement_pattern_cache$1172 ($eq).
+Removed top 1 bits (of 2) from port B of cell ibex_multdiv_fast.$auto$fsm_map.cc:77:implement_pattern_cache$1119 ($eq).
+Removed top 1 bits (of 33) from port A of cell ibex_multdiv_fast.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:305$718 ($or).
+Removed top 1 bits (of 33) from port B of cell ibex_multdiv_fast.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:305$718 ($or).
+Removed top 1 bits (of 33) from port Y of cell ibex_multdiv_fast.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:305$718 ($or).
+Removed top 1 bits (of 33) from mux cell ibex_multdiv_fast.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:305$719 ($mux).
+Removed top 31 bits (of 32) from port A of cell ibex_multdiv_fast.$shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:306$720 ($shl).
+Removed top 4 bits (of 5) from port B of cell ibex_multdiv_fast.$sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:324$731 ($sub).
+Removed top 4 bits (of 5) from port B of cell ibex_multdiv_fast.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:369$746 ($eq).
+Converting cell ibex_multdiv_fast.$mul$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:226$757 ($mul) from unsigned to signed.
+Removed top 18 bits (of 35) from port A of cell ibex_multdiv_fast.$mul$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:226$757 ($mul).
+Removed top 18 bits (of 35) from port B of cell ibex_multdiv_fast.$mul$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:226$757 ($mul).
+Removed top 1 bits (of 35) from port Y of cell ibex_multdiv_fast.$mul$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:226$757 ($mul).
+Converting cell ibex_multdiv_fast.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:226$758 ($add) from unsigned to signed.
+Removed top 1 bits (of 35) from port A of cell ibex_multdiv_fast.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:226$758 ($add).
+Removed top 1 bits (of 35) from port B of cell ibex_multdiv_fast.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:226$758 ($add).
+Removed top 1 bits (of 35) from port Y of cell ibex_multdiv_fast.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:226$758 ($add).
+Removed top 2 bits (of 34) from mux cell ibex_multdiv_fast.$procmux$871 ($mux).
+Removed top 2 bits (of 34) from wire ibex_multdiv_fast.$3\op_remainder_d[33:0].
+Removed top 1 bits (of 33) from wire ibex_multdiv_fast.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:305$718_Y.
+Removed top 1 bits (of 33) from wire ibex_multdiv_fast.next_quotient.
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_multdiv_fast..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module ibex_multdiv_fast:
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:226$758 ($add).
+  creating $macc model for $mul$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:226$757 ($mul).
+  creating $macc model for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:324$731 ($sub).
+  merging $macc model for $mul$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:226$757 into $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:226$758.
+  creating $alu model for $macc $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:324$731.
+  creating $macc cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:226$758: $auto$alumacc.cc:382:replace_macc$1213
+  creating $alu model for $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:369$746 ($eq): merged with $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:324$731.
+  creating $alu cell for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:324$731, $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:369$746: $auto$alumacc.cc:512:replace_alu$1214
+  created 1 $alu and 1 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+Found 2 cells in module ibex_multdiv_fast that may be considered for resource sharing.
+  Analyzing resource sharing options for $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:306$720 ($shl):
+    Found 2 activation_patterns using ctrl signal { $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:337$733_Y \md_state_q [6] \md_state_q [1] \is_greater_equal \div_sel_i }.
+    No candidates found.
+  Analyzing resource sharing options for $mul$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:226$757 ($mul):
+    Found cell that is never activated: $mul$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:226$757
+    Cell is never active. Sharing is pointless, we simply remove it.
+Removing 1 cells in module ibex_multdiv_fast:
+  Removing cell $mul$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:226$757 ($mul).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_multdiv_fast.
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_multdiv_fast'.
+Computing hashes of 125 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ibex_multdiv_fast..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~66 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ibex_multdiv_fast.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_multdiv_fast'.
+Computing hashes of 125 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_multdiv_fast..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_multdiv_fast.
+
+3.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ibex_multdiv_fast..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~66 debug messages>
+
+3.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ibex_multdiv_fast.
+Performed a total of 0 changes.
+
+3.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_multdiv_fast'.
+Computing hashes of 125 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Removed a total of 0 cells.
+
+3.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_multdiv_fast..
+
+3.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_multdiv_fast.
+
+3.15.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_multdiv_fast..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_multdiv_fast..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_multdiv_fast..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_multdiv_fast.
+<suppressed ~17 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_multdiv_fast'.
+Computing hashes of 123 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Removed a total of 0 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_multdiv_fast..
+Removed 3 unused cells and 4 unused wires.
+<suppressed ~4 debug messages>
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_multdiv_fast.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_multdiv_fast'.
+Computing hashes of 120 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ibex_multdiv_fast..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~56 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ibex_multdiv_fast.
+    Consolidated identical input bits for $pmux cell $procmux$922:
+      Old ports: A={ $not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:331$732_Y 1'1 }, B={ $not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:356$742_Y 1'1 $not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:371$748_Y 1'1 $not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:389$754_Y 1'1 }, Y=\alu_operand_b_o
+      New ports: A=$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:331$732_Y, B={ $not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:356$742_Y $not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:371$748_Y $not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_multdiv_fast.v:389$754_Y }, Y=\alu_operand_b_o [32:1]
+      New connections: \alu_operand_b_o [0] = 1'1
+    Consolidated identical input bits for $mux cell $procmux$932:
+      Old ports: A=33'000000000000000000000000000000001, B={ \imd_val_q_i [65:34] 1'1 }, Y=\alu_operand_a_o
+      New ports: A=0, B=\imd_val_q_i [65:34], Y=\alu_operand_a_o [32:1]
+      New connections: \alu_operand_a_o [0] = 1'1
+    Consolidated identical input bits for $mux cell $procmux$907:
+      Old ports: A={ 2'00 \op_a_i }, B=34'1111111111111111111111111111111111, Y=$2\op_remainder_d[33:0]
+      New ports: A={ 1'0 \op_a_i }, B=33'111111111111111111111111111111111, Y=$2\op_remainder_d[33:0] [32:0]
+      New connections: $2\op_remainder_d[33:0] [33] = $2\op_remainder_d[33:0] [32]
+  Optimizing cells in module \ibex_multdiv_fast.
+Performed a total of 3 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_multdiv_fast'.
+Computing hashes of 120 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_multdiv_fast..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_multdiv_fast.
+
+3.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ibex_multdiv_fast..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~56 debug messages>
+
+3.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ibex_multdiv_fast.
+Performed a total of 0 changes.
+
+3.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_multdiv_fast'.
+Computing hashes of 120 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Removed a total of 0 cells.
+
+3.20.14. Executing OPT_SHARE pass.
+
+3.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_multdiv_fast..
+
+3.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_multdiv_fast.
+
+3.20.18. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$dc04b7d98e503a7bab16fce2df70e6e2c5ca34d6\_90_alu for cells of type $alu.
+Using extmapper maccmap for cells of type $macc_v2.
+  add { \sign_a \gen_mult_fast.mult_op_a } * { \sign_b \gen_mult_fast.mult_op_b } (17x17 bits, signed)
+  add \accum (34 bits, signed)
+Using extmapper simplemap for cells of type $adffe.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $adff.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $mux.
+Using template $paramod$constmap:a41b8f4040b87ae5d920b3d7ca07fea41b6d39cd$paramod$3bf4391c2edcd7fdc564361d03ba2cf3a33c67d4\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $logic_and.
+Using template $paramod$constmap:72fea0cd6927a9676e2527442b1383d29cc29f51$paramod$e194a9e890de0a7be18db8bd15a1479dea055e42\_90_shift_shiftx for cells of type $shiftx.
+Using template $paramod$0d149ffe75563ef6fcc1a3dddc59d00af28651a7\_90_pmux for cells of type $pmux.
+Using template $paramod$f82acee89384ec32d02677f87ba8e014268c54c7\_90_pmux for cells of type $pmux.
+Using template $paramod$c5c783b17ab1d780abfad8cfe6563a0a7b47a3b0\_90_pmux for cells of type $pmux.
+Using template $paramod$54d740639e1393b22262823179ff783ea9f17a35\_90_pmux for cells of type $pmux.
+Using template $paramod$2a856e3f506406473a6cb16b983405919bbf7851\_90_pmux for cells of type $pmux.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000100010 for cells of type $fa.
+Using template $paramod$dbef6e48cd28208af1b77a9bd7dfc80580f16131\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000101 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000101 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100010 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~1607 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_multdiv_fast.
+<suppressed ~1402 debug messages>
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_multdiv_fast'.
+Computing hashes of 4664 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Computing hashes of 4480 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Computing hashes of 4379 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Computing hashes of 4309 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Computing hashes of 4273 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Computing hashes of 4248 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Computing hashes of 4224 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Computing hashes of 4212 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Computing hashes of 4208 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Computing hashes of 4204 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Computing hashes of 4202 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+<suppressed ~1386 debug messages>
+Removed a total of 462 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_multdiv_fast..
+Removed 194 unused cells and 705 unused wires.
+<suppressed ~195 debug messages>
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\ibex_multdiv_fast' to `<abc-temp-dir>/input.blif'..
+
+3.23.1.1. Executed ABC.
+Extracted 3927 gates and 4214 wires to a netlist network with 285 inputs and 248 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       94
+ABC RESULTS:            ANDNOT cells:     1181
+ABC RESULTS:               MUX cells:      576
+ABC RESULTS:              NAND cells:       45
+ABC RESULTS:               NOR cells:      291
+ABC RESULTS:               NOT cells:      198
+ABC RESULTS:                OR cells:      494
+ABC RESULTS:             ORNOT cells:      254
+ABC RESULTS:              XNOR cells:      235
+ABC RESULTS:               XOR cells:      578
+ABC RESULTS:        internal signals:     3681
+ABC RESULTS:           input signals:      285
+ABC RESULTS:          output signals:      248
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_multdiv_fast.
+<suppressed ~66 debug messages>
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_multdiv_fast'.
+Computing hashes of 4027 cells of `\ibex_multdiv_fast'.
+Finding duplicate cells in `\ibex_multdiv_fast'.
+Removed a total of 0 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_multdiv_fast..
+Removed 1 unused cells and 942 unused wires.
+<suppressed ~23 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `ibex_multdiv_fast'. Setting top module to ibex_multdiv_fast.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \ibex_multdiv_fast
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \ibex_multdiv_fast
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== ibex_multdiv_fast ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     3785 wires
+     4416 wire bits
+       42 public wires
+      673 public wire bits
+       22 ports
+      380 port bits
+     4026 cells
+     1181   $_ANDNOT_
+       94   $_AND_
+       70   $_DFFE_PN0P_
+        9   $_DFF_PN0_
+        2   $_DFF_PN1_
+      576   $_MUX_
+       45   $_NAND_
+      291   $_NOR_
+      197   $_NOT_
+      254   $_ORNOT_
+      494   $_OR_
+      235   $_XNOR_
+      578   $_XOR_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module ibex_multdiv_fast...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\ibex_multdiv_fast':
+  mapped 79 $_DFF_PN0_ cells to \DFFR_X1 cells.
+  mapped 2 $_DFF_PN1_ cells to \DFFS_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\ibex_multdiv_fast' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 4015 gates and 4338 wires to a netlist network with 323 inputs and 246 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.07 sec
+ABC: Memory =   11.38 MB. Time =     0.07 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:       87
+ABC RESULTS:           AND3_X1 cells:       58
+ABC RESULTS:           AND4_X1 cells:        8
+ABC RESULTS:         AOI211_X1 cells:       45
+ABC RESULTS:          AOI21_X1 cells:      254
+ABC RESULTS:         AOI221_X1 cells:       49
+ABC RESULTS:         AOI222_X1 cells:        3
+ABC RESULTS:          AOI22_X1 cells:      142
+ABC RESULTS:            INV_X1 cells:      315
+ABC RESULTS:           MUX2_X1 cells:      203
+ABC RESULTS:          NAND2_X1 cells:      541
+ABC RESULTS:          NAND3_X1 cells:      109
+ABC RESULTS:          NAND4_X1 cells:        6
+ABC RESULTS:           NOR2_X1 cells:      246
+ABC RESULTS:           NOR3_X1 cells:       31
+ABC RESULTS:           NOR4_X1 cells:       11
+ABC RESULTS:         OAI211_X1 cells:       37
+ABC RESULTS:          OAI21_X1 cells:      362
+ABC RESULTS:         OAI221_X1 cells:       49
+ABC RESULTS:          OAI22_X1 cells:       31
+ABC RESULTS:          OAI33_X1 cells:        1
+ABC RESULTS:            OR2_X1 cells:      101
+ABC RESULTS:            OR3_X1 cells:       71
+ABC RESULTS:            OR4_X1 cells:        2
+ABC RESULTS:          XNOR2_X1 cells:      346
+ABC RESULTS:           XOR2_X1 cells:      244
+ABC RESULTS:        internal signals:     3769
+ABC RESULTS:           input signals:      323
+ABC RESULTS:          output signals:      246
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_multdiv_fast..
+Removed 0 unused cells and 4551 unused wires.
+<suppressed ~213 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\ibex_multdiv_fast'.
+
+11. Printing statistics.
+
+=== ibex_multdiv_fast ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     3375        - wires
+     3733        - wire bits
+      103        - public wires
+      461        - public wire bits
+       22        - ports
+      380        - port bits
+     3437  4266.64 cells
+       87   92.568   AND2_X1
+       58    77.14   AND3_X1
+        8   12.768   AND4_X1
+       45    59.85   AOI211_X1
+      254  270.256   AOI21_X1
+       49   78.204   AOI221_X1
+        3    6.384   AOI222_X1
+      142   188.86   AOI22_X1
+       79   420.28   DFFR_X1
+        2    10.64   DFFS_X1
+      315   167.58   INV_X1
+        2    1.064   LOGIC0_X1
+        2    1.064   LOGIC1_X1
+      203  377.986   MUX2_X1
+      541  431.718   NAND2_X1
+      109  115.976   NAND3_X1
+        6     7.98   NAND4_X1
+      246  196.308   NOR2_X1
+       31   32.984   NOR3_X1
+       11    14.63   NOR4_X1
+       37    49.21   OAI211_X1
+      362  385.168   OAI21_X1
+       49   78.204   OAI221_X1
+       31    41.23   OAI22_X1
+        1    1.862   OAI33_X1
+      101  107.464   OR2_X1
+       71    94.43   OR3_X1
+        2    3.192   OR4_X1
+      346  552.216   XNOR2_X1
+      244  389.424   XOR2_X1
+
+   Chip area for module '\ibex_multdiv_fast': 4266.640000
+     of which used for sequential elements: 430.920000 (10.10%)
+
+End of script. Logfile hash: 017d245808, CPU: user 0.85s system 0.02s, MEM: 45.05 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 55% 2x abc (0 sec), 9% 2x write_verilog (0 sec), ...

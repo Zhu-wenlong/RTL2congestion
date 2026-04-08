@@ -1,0 +1,1157 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/megaboom/DecodeUnit/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v' to AST representation.
+Generating RTLIL representation for module `\DecodeUnit'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \DecodeUnit
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \DecodeUnit
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DecodeUnit.
+<suppressed ~215 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DecodeUnit.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DecodeUnit..
+Removed 5 unused cells and 742 unused wires.
+<suppressed ~11 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module DecodeUnit...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DecodeUnit.
+<suppressed ~3 debug messages>
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DecodeUnit'.
+Computing hashes of 528 cells of `\DecodeUnit'.
+Finding duplicate cells in `\DecodeUnit'.
+Removed a total of 0 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DecodeUnit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DecodeUnit.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DecodeUnit'.
+Computing hashes of 528 cells of `\DecodeUnit'.
+Finding duplicate cells in `\DecodeUnit'.
+Removed a total of 0 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DecodeUnit..
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DecodeUnit.
+
+3.7.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DecodeUnit..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DecodeUnit.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DecodeUnit'.
+Computing hashes of 528 cells of `\DecodeUnit'.
+Finding duplicate cells in `\DecodeUnit'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DecodeUnit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DecodeUnit.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DecodeUnit'.
+Computing hashes of 528 cells of `\DecodeUnit'.
+Finding duplicate cells in `\DecodeUnit'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DecodeUnit..
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DecodeUnit.
+
+3.9.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 6 bits (of 8) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1252$708 ($eq).
+Removed top 5 bits (of 7) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1254$710 ($eq).
+Removed top 5 bits (of 9) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1256$712 ($eq).
+Removed top 5 bits (of 9) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1258$714 ($eq).
+Removed top 1 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1260$716 ($eq).
+Removed top 7 bits (of 13) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1262$718 ($eq).
+Removed top 10 bits (of 15) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1264$720 ($eq).
+Removed top 1 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1266$722 ($eq).
+Removed top 4 bits (of 11) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1268$724 ($eq).
+Removed top 3 bits (of 9) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1270$726 ($eq).
+Removed top 24 bits (of 31) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1274$730 ($eq).
+Removed top 7 bits (of 14) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1276$732 ($eq).
+Removed top 8 bits (of 15) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1278$734 ($eq).
+Removed top 1 bits (of 7) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1280$736 ($eq).
+Removed top 3 bits (of 11) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1283$739 ($eq).
+Removed top 5 bits (of 15) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1286$742 ($eq).
+Removed top 6 bits (of 15) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1288$744 ($eq).
+Removed top 6 bits (of 15) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1289$745 ($eq).
+Removed top 6 bits (of 14) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1291$747 ($eq).
+Removed top 3 bits (of 13) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1293$749 ($eq).
+Removed top 3 bits (of 19) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1295$751 ($eq).
+Removed top 2 bits (of 31) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1297$753 ($eq).
+Removed top 3 bits (of 27) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1299$755 ($eq).
+Removed top 3 bits (of 32) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1300$756 ($eq).
+Removed top 2 bits (of 14) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1302$758 ($eq).
+Removed top 1 bits (of 14) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1304$760 ($eq).
+Removed top 1 bits (of 14) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1306$762 ($eq).
+Removed top 1 bits (of 18) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1311$767 ($eq).
+Removed top 1 bits (of 32) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1312$768 ($eq).
+Removed top 2 bits (of 8) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1320$776 ($eq).
+Removed top 1 bits (of 8) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1322$778 ($eq).
+Removed top 10 bits (of 15) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1326$782 ($eq).
+Removed top 1 bits (of 8) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1368$824 ($eq).
+Removed top 1 bits (of 2) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1383$839 ($eq).
+Removed top 2 bits (of 3) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1390$846 ($eq).
+Removed top 1 bits (of 3) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1392$848 ($eq).
+Removed top 2 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1396$852 ($eq).
+Removed top 1 bits (of 4) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1398$854 ($eq).
+Removed top 1 bits (of 5) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1400$856 ($eq).
+Removed top 1 bits (of 5) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1404$860 ($eq).
+Removed top 2 bits (of 7) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1406$862 ($eq).
+Removed top 2 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1411$867 ($eq).
+Removed top 2 bits (of 7) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1415$871 ($eq).
+Removed top 1 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1417$873 ($eq).
+Removed top 5 bits (of 8) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1431$887 ($eq).
+Removed top 3 bits (of 4) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1462$918 ($eq).
+Removed top 3 bits (of 4) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1464$920 ($eq).
+Removed top 1 bits (of 3) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1466$922 ($eq).
+Removed top 1 bits (of 3) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1468$924 ($eq).
+Removed top 5 bits (of 9) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1470$926 ($eq).
+Removed top 2 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1473$929 ($eq).
+Removed top 1 bits (of 5) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1474$930 ($eq).
+Removed top 1 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1476$932 ($eq).
+Removed top 2 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1478$934 ($eq).
+Removed top 1 bits (of 7) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1482$938 ($eq).
+Removed top 4 bits (of 8) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1488$944 ($eq).
+Removed top 1 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1492$948 ($eq).
+Removed top 1 bits (of 8) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1494$950 ($eq).
+Removed top 1 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1496$952 ($eq).
+Removed top 1 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1500$956 ($eq).
+Removed top 1 bits (of 7) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1504$960 ($eq).
+Removed top 1 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1511$967 ($eq).
+Removed top 5 bits (of 7) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1541$997 ($eq).
+Removed top 1 bits (of 3) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1545$1001 ($eq).
+Removed top 3 bits (of 5) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1547$1003 ($eq).
+Removed top 1 bits (of 5) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1549$1005 ($eq).
+Removed top 1 bits (of 5) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1553$1009 ($eq).
+Removed top 2 bits (of 5) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1555$1011 ($eq).
+Removed top 1 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1559$1015 ($eq).
+Removed top 1 bits (of 5) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1561$1017 ($eq).
+Removed top 1 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1575$1031 ($eq).
+Removed top 1 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1577$1033 ($eq).
+Removed top 1 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1579$1035 ($eq).
+Removed top 1 bits (of 7) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1581$1037 ($eq).
+Removed top 5 bits (of 7) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1591$1047 ($eq).
+Removed top 3 bits (of 4) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1620$1076 ($eq).
+Removed top 5 bits (of 8) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1622$1078 ($eq).
+Removed top 6 bits (of 9) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1624$1080 ($eq).
+Removed top 3 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1626$1082 ($eq).
+Removed top 3 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1628$1084 ($eq).
+Removed top 2 bits (of 5) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1630$1086 ($eq).
+Removed top 3 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1632$1088 ($eq).
+Removed top 6 bits (of 9) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1636$1092 ($eq).
+Removed top 4 bits (of 9) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1638$1094 ($eq).
+Removed top 2 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1640$1096 ($eq).
+Removed top 3 bits (of 7) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1642$1098 ($eq).
+Removed top 1 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1644$1100 ($eq).
+Removed top 1 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1645$1101 ($eq).
+Removed top 2 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1649$1105 ($eq).
+Removed top 1 bits (of 7) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1657$1113 ($eq).
+Removed top 1 bits (of 5) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1659$1115 ($eq).
+Removed top 3 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1683$1139 ($eq).
+Removed top 1 bits (of 4) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1687$1143 ($eq).
+Removed top 3 bits (of 4) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1725$1181 ($eq).
+Removed top 2 bits (of 4) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1727$1183 ($eq).
+Removed top 5 bits (of 7) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1732$1188 ($eq).
+Removed top 5 bits (of 7) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1734$1190 ($eq).
+Removed top 1 bits (of 7) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1741$1197 ($eq).
+Removed top 1 bits (of 3) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1747$1203 ($eq).
+Removed top 3 bits (of 5) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1766$1222 ($eq).
+Removed top 1 bits (of 4) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1768$1224 ($eq).
+Removed top 3 bits (of 5) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1771$1227 ($eq).
+Removed top 2 bits (of 4) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1784$1233 ($eq).
+Removed top 2 bits (of 4) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1785$1234 ($eq).
+Removed top 1 bits (of 3) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1798$1247 ($eq).
+Removed top 1 bits (of 3) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1799$1248 ($eq).
+Removed top 1 bits (of 9) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1810$1252 ($eq).
+Removed top 2 bits (of 15) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1812$1254 ($eq).
+Removed top 1 bits (of 19) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1814$1256 ($eq).
+Removed top 1 bits (of 19) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1815$1257 ($eq).
+Removed top 3 bits (of 10) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1829$1271 ($eq).
+Removed top 1 bits (of 8) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1833$1275 ($eq).
+Removed top 1 bits (of 3) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1868$1309 ($eq).
+Removed top 3 bits (of 4) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1873$1314 ($eq).
+Removed top 2 bits (of 5) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1874$1315 ($eq).
+Removed top 1 bits (of 5) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1881$1321 ($eq).
+Removed top 1 bits (of 3) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1883$1323 ($eq).
+Removed top 1 bits (of 2) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1900$1339 ($eq).
+Removed top 3 bits (of 4) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1904$1341 ($eq).
+Removed top 4 bits (of 5) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1907$1344 ($eq).
+Removed top 2 bits (of 10) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1908$1345 ($eq).
+Removed top 2 bits (of 3) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1929$1366 ($eq).
+Removed top 2 bits (of 3) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1945$1376 ($eq).
+Removed top 2 bits (of 3) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1964$1394 ($eq).
+Removed top 1 bits (of 2) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1996$1424 ($eq).
+Removed top 1 bits (of 2) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1999$1425 ($eq).
+Removed top 1 bits (of 2) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:2002$1426 ($eq).
+Removed top 1 bits (of 3) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:2010$1430 ($eq).
+Removed top 2 bits (of 3) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:2011$1431 ($eq).
+Removed top 1 bits (of 7) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:2018$1434 ($eq).
+Removed top 5 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:2022$1438 ($eq).
+Removed top 1 bits (of 7) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:2024$1440 ($eq).
+Removed top 5 bits (of 6) from port B of cell DecodeUnit.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:2026$1442 ($eq).
+Removed top 1 bits (of 3) from wire DecodeUnit._T_2314.
+Removed top 3 bits (of 32) from wire DecodeUnit._T_2307.
+Removed top 3 bits (of 32) from wire DecodeUnit._T_2303.
+Removed top 3 bits (of 32) from wire DecodeUnit._T_2290.
+Removed top 18 bits (of 32) from wire DecodeUnit._T_2286.
+Removed top 19 bits (of 32) from wire DecodeUnit._T_2282.
+Removed top 25 bits (of 32) from wire DecodeUnit._T_2278.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_2235.
+Removed top 25 bits (of 32) from wire DecodeUnit._T_2231.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_2223.
+Removed top 18 bits (of 32) from wire DecodeUnit._T_2217.
+Removed top 19 bits (of 32) from wire DecodeUnit._T_2211.
+Removed top 1 bits (of 3) from wire DecodeUnit._T_2208.
+Removed top 3 bits (of 32) from wire DecodeUnit._T_2200.
+Removed top 4 bits (of 32) from wire DecodeUnit._T_2188.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_2181.
+Removed top 3 bits (of 32) from wire DecodeUnit._T_2177.
+Removed top 2 bits (of 32) from wire DecodeUnit._T_2169.
+Removed top 3 bits (of 32) from wire DecodeUnit._T_2165.
+Removed top 26 bits (of 32) from wire DecodeUnit._T_2161.
+Removed top 18 bits (of 32) from wire DecodeUnit._T_2149.
+Removed top 19 bits (of 32) from wire DecodeUnit._T_2140.
+Removed top 27 bits (of 32) from wire DecodeUnit._T_2130.
+Removed top 25 bits (of 32) from wire DecodeUnit._T_2123.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_2106.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_2094.
+Removed top 25 bits (of 32) from wire DecodeUnit._T_2090.
+Removed top 18 bits (of 32) from wire DecodeUnit._T_2075.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_2026.
+Removed top 19 bits (of 32) from wire DecodeUnit._T_2022.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_2018.
+Removed top 3 bits (of 32) from wire DecodeUnit._T_1956.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1950.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1944.
+Removed top 25 bits (of 32) from wire DecodeUnit._T_1938.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1915.
+Removed top 2 bits (of 9) from wire DecodeUnit._T_1913.
+Removed top 2 bits (of 5) from wire DecodeUnit._T_1912.
+Removed top 3 bits (of 32) from wire DecodeUnit._T_1895.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1887.
+Removed top 11 bits (of 32) from wire DecodeUnit._T_1883.
+Removed top 25 bits (of 32) from wire DecodeUnit._T_1879.
+Removed top 18 bits (of 32) from wire DecodeUnit._T_1858.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1850.
+Removed top 4 bits (of 32) from wire DecodeUnit._T_1842.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1838.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1830.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1826.
+Removed top 25 bits (of 32) from wire DecodeUnit._T_1822.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1814.
+Removed top 18 bits (of 32) from wire DecodeUnit._T_1810.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1774.
+Removed top 3 bits (of 32) from wire DecodeUnit._T_1770.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1766.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1762.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1758.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1750.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1746.
+Removed top 18 bits (of 32) from wire DecodeUnit._T_1742.
+Removed top 11 bits (of 32) from wire DecodeUnit._T_1738.
+Removed top 2 bits (of 32) from wire DecodeUnit._T_1703.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1699.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1695.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1691.
+Removed top 2 bits (of 32) from wire DecodeUnit._T_1687.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1683.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1675.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1671.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1667.
+Removed top 25 bits (of 32) from wire DecodeUnit._T_1655.
+Removed top 9 bits (of 32) from wire DecodeUnit._T_1651.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1639.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1631.
+Removed top 18 bits (of 32) from wire DecodeUnit._T_1627.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1594.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1578.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1574.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1570.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1566.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1562.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1558.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1554.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1550.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1546.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1542.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1538.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1534.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1530.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1526.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1522.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1518.
+Removed top 25 bits (of 32) from wire DecodeUnit._T_1514.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1510.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1506.
+Removed top 18 bits (of 32) from wire DecodeUnit._T_1502.
+Removed top 27 bits (of 32) from wire DecodeUnit._T_1498.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1494.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1437.
+Removed top 2 bits (of 32) from wire DecodeUnit._T_1429.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1425.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1421.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1417.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1413.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1405.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1401.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1397.
+Removed top 18 bits (of 32) from wire DecodeUnit._T_1393.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1389.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1385.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1377.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1369.
+Removed top 25 bits (of 32) from wire DecodeUnit._T_1365.
+Removed top 26 bits (of 32) from wire DecodeUnit._T_1361.
+Removed top 19 bits (of 32) from wire DecodeUnit._T_1357.
+Removed top 18 bits (of 32) from wire DecodeUnit._T_1353.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1322.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1318.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1314.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1302.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1298.
+Removed top 2 bits (of 32) from wire DecodeUnit._T_1294.
+Removed top 2 bits (of 32) from wire DecodeUnit._T_1290.
+Removed top 2 bits (of 32) from wire DecodeUnit._T_1282.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1278.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1270.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1262.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1258.
+Removed top 18 bits (of 32) from wire DecodeUnit._T_1254.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1250.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1246.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1242.
+Removed top 26 bits (of 32) from wire DecodeUnit._T_1238.
+Removed top 27 bits (of 32) from wire DecodeUnit._T_1234.
+Removed top 26 bits (of 32) from wire DecodeUnit._T_1230.
+Removed top 25 bits (of 32) from wire DecodeUnit._T_1226.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1222.
+Removed top 6 bits (of 32) from wire DecodeUnit._T_1215.
+Removed top 19 bits (of 32) from wire DecodeUnit._T_1211.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1194.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1144.
+Removed top 18 bits (of 32) from wire DecodeUnit._T_1140.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1136.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1110.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1106.
+Removed top 1 bits (of 32) from wire DecodeUnit._T_1102.
+Removed top 3 bits (of 32) from wire DecodeUnit._T_1056.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1048.
+Removed top 25 bits (of 32) from wire DecodeUnit._T_1032.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1028.
+Removed top 5 bits (of 32) from wire DecodeUnit._T_1020.
+Removed top 25 bits (of 32) from wire DecodeUnit._T_1008.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1004.
+Removed top 17 bits (of 32) from wire DecodeUnit._T_1000.
+Removed top 19 bits (of 32) from wire DecodeUnit._T_996.
+Removed top 18 bits (of 32) from wire DecodeUnit._T_992.
+Removed top 1 bits (of 3) from wire DecodeUnit.cs_csr_cmd.
+Removed top 2 bits (of 9) from wire DecodeUnit.cs_uopc.
+Removed top 2 bits (of 9) from wire DecodeUnit.uop_uopc.
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DecodeUnit..
+Removed 0 unused cells and 158 unused wires.
+<suppressed ~1 debug messages>
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module DecodeUnit:
+  created 0 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DecodeUnit.
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DecodeUnit'.
+Computing hashes of 528 cells of `\DecodeUnit'.
+Finding duplicate cells in `\DecodeUnit'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DecodeUnit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DecodeUnit.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DecodeUnit'.
+Computing hashes of 528 cells of `\DecodeUnit'.
+Finding duplicate cells in `\DecodeUnit'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DecodeUnit..
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DecodeUnit.
+
+3.15.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DecodeUnit..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DecodeUnit..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DecodeUnit..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DecodeUnit.
+<suppressed ~8 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DecodeUnit'.
+Computing hashes of 528 cells of `\DecodeUnit'.
+Finding duplicate cells in `\DecodeUnit'.
+Removed a total of 0 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DecodeUnit..
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DecodeUnit.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DecodeUnit'.
+Computing hashes of 528 cells of `\DecodeUnit'.
+Finding duplicate cells in `\DecodeUnit'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DecodeUnit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DecodeUnit.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DecodeUnit.v:1994$1422:
+      Old ports: A={ 2'00 \_T_2333 }, B=4'1110, Y=\_T_2334
+      New ports: A={ 1'0 \_T_2333 }, B=3'110, Y=\_T_2334 [2:0]
+      New connections: \_T_2334 [3] = \_T_2334 [2]
+  Optimizing cells in module \DecodeUnit.
+Performed a total of 1 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DecodeUnit'.
+Computing hashes of 528 cells of `\DecodeUnit'.
+Finding duplicate cells in `\DecodeUnit'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DecodeUnit..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DecodeUnit.
+
+3.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DecodeUnit..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+3.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DecodeUnit.
+Performed a total of 0 changes.
+
+3.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DecodeUnit'.
+Computing hashes of 528 cells of `\DecodeUnit'.
+Finding duplicate cells in `\DecodeUnit'.
+Removed a total of 0 cells.
+
+3.20.14. Executing OPT_SHARE pass.
+
+3.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DecodeUnit..
+
+3.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DecodeUnit.
+
+3.20.18. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $ne.
+No more expansions possible.
+<suppressed ~605 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DecodeUnit.
+<suppressed ~1621 debug messages>
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DecodeUnit'.
+Computing hashes of 2693 cells of `\DecodeUnit'.
+Finding duplicate cells in `\DecodeUnit'.
+Computing hashes of 1807 cells of `\DecodeUnit'.
+Finding duplicate cells in `\DecodeUnit'.
+Computing hashes of 1402 cells of `\DecodeUnit'.
+Finding duplicate cells in `\DecodeUnit'.
+Computing hashes of 1277 cells of `\DecodeUnit'.
+Finding duplicate cells in `\DecodeUnit'.
+Computing hashes of 1257 cells of `\DecodeUnit'.
+Finding duplicate cells in `\DecodeUnit'.
+Computing hashes of 1251 cells of `\DecodeUnit'.
+Finding duplicate cells in `\DecodeUnit'.
+<suppressed ~4326 debug messages>
+Removed a total of 1442 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DecodeUnit..
+Removed 0 unused cells and 1278 unused wires.
+<suppressed ~1 debug messages>
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\DecodeUnit' to `<abc-temp-dir>/input.blif'..
+
+3.23.1.1. Executed ABC.
+Extracted 1251 gates and 1354 wires to a netlist network with 101 inputs and 117 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       96
+ABC RESULTS:            ANDNOT cells:      295
+ABC RESULTS:               MUX cells:        9
+ABC RESULTS:              NAND cells:       55
+ABC RESULTS:               NOR cells:       57
+ABC RESULTS:               NOT cells:       17
+ABC RESULTS:                OR cells:      394
+ABC RESULTS:             ORNOT cells:       77
+ABC RESULTS:        internal signals:     1136
+ABC RESULTS:           input signals:      101
+ABC RESULTS:          output signals:      117
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DecodeUnit.
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DecodeUnit'.
+Computing hashes of 1000 cells of `\DecodeUnit'.
+Finding duplicate cells in `\DecodeUnit'.
+Removed a total of 0 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DecodeUnit..
+Removed 0 unused cells and 1233 unused wires.
+<suppressed ~484 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `DecodeUnit'. Setting top module to DecodeUnit.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \DecodeUnit
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \DecodeUnit
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== DecodeUnit ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1461 wires
+     7436 wire bits
+      578 public wires
+     6553 public wire bits
+      185 ports
+     1072 port bits
+     1000 cells
+      295   $_ANDNOT_
+       96   $_AND_
+        9   $_MUX_
+       55   $_NAND_
+       57   $_NOR_
+       17   $_NOT_
+       77   $_ORNOT_
+      394   $_OR_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module DecodeUnit...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\DecodeUnit':
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\DecodeUnit' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 1000 gates and 1101 wires to a netlist network with 101 inputs and 117 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.08 sec
+ABC: Memory =   11.38 MB. Time =     0.08 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:       67
+ABC RESULTS:           AND3_X1 cells:        6
+ABC RESULTS:           AND4_X1 cells:       10
+ABC RESULTS:         AOI211_X1 cells:       10
+ABC RESULTS:          AOI21_X1 cells:       29
+ABC RESULTS:         AOI221_X1 cells:        1
+ABC RESULTS:          AOI22_X1 cells:        7
+ABC RESULTS:            INV_X1 cells:       36
+ABC RESULTS:           MUX2_X1 cells:        5
+ABC RESULTS:          NAND2_X1 cells:       60
+ABC RESULTS:          NAND3_X1 cells:       41
+ABC RESULTS:          NAND4_X1 cells:       39
+ABC RESULTS:           NOR2_X1 cells:       47
+ABC RESULTS:           NOR3_X1 cells:       33
+ABC RESULTS:           NOR4_X1 cells:       37
+ABC RESULTS:         OAI211_X1 cells:       12
+ABC RESULTS:          OAI21_X1 cells:       16
+ABC RESULTS:         OAI221_X1 cells:       11
+ABC RESULTS:         OAI222_X1 cells:        3
+ABC RESULTS:          OAI22_X1 cells:        5
+ABC RESULTS:          OAI33_X1 cells:       16
+ABC RESULTS:            OR2_X1 cells:       16
+ABC RESULTS:            OR3_X1 cells:       13
+ABC RESULTS:            OR4_X1 cells:        8
+ABC RESULTS:          XNOR2_X1 cells:        1
+ABC RESULTS:        internal signals:      883
+ABC RESULTS:           input signals:      101
+ABC RESULTS:          output signals:      117
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DecodeUnit..
+Removed 0 unused cells and 6582 unused wires.
+<suppressed ~5482 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\DecodeUnit'.
+
+11. Printing statistics.
+
+=== DecodeUnit ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      600        - wires
+     1487        - wire bits
+      185        - public wires
+     1072        - public wire bits
+      185        - ports
+     1072        - port bits
+      532  587.594 cells
+       67   71.288   AND2_X1
+        6     7.98   AND3_X1
+       10    15.96   AND4_X1
+       10     13.3   AOI211_X1
+       29   30.856   AOI21_X1
+        1    1.596   AOI221_X1
+        7     9.31   AOI22_X1
+       36   19.152   INV_X1
+        2    1.064   LOGIC0_X1
+        1    0.532   LOGIC1_X1
+        5     9.31   MUX2_X1
+       60    47.88   NAND2_X1
+       41   43.624   NAND3_X1
+       39    51.87   NAND4_X1
+       47   37.506   NOR2_X1
+       33   35.112   NOR3_X1
+       37    49.21   NOR4_X1
+       12    15.96   OAI211_X1
+       16   17.024   OAI21_X1
+       11   17.556   OAI221_X1
+        3    6.384   OAI222_X1
+        5     6.65   OAI22_X1
+       16   29.792   OAI33_X1
+       16   17.024   OR2_X1
+       13    17.29   OR3_X1
+        8   12.768   OR4_X1
+        1    1.596   XNOR2_X1
+
+   Chip area for module '\DecodeUnit': 587.594000
+     of which used for sequential elements: 0.000000 (0.00%)
+
+End of script. Logfile hash: 302058f7e0, CPU: user 0.57s system 0.02s, MEM: 44.25 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 44% 2x abc (0 sec), 10% 15x opt_clean (0 sec), ...

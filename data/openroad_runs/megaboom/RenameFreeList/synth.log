@@ -1,0 +1,1959 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/megaboom/RenameFreeList/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v' to AST representation.
+Generating RTLIL representation for module `\RenameFreeList'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \RenameFreeList
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \RenameFreeList
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 130 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10108$3413 in module RenameFreeList.
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~195 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\RenameFreeList.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10108$3413'.
+     1/9: $0\allocation_lists_7[127:0]
+     2/9: $0\allocation_lists_6[127:0]
+     3/9: $0\allocation_lists_5[127:0]
+     4/9: $0\allocation_lists_4[127:0]
+     5/9: $0\allocation_lists_3[127:0]
+     6/9: $0\allocation_lists_2[127:0]
+     7/9: $0\allocation_lists_1[127:0]
+     8/9: $0\allocation_lists_0[127:0]
+     9/9: $0\free_list[127:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\RenameFreeList.\free_list' using process `\RenameFreeList.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10108$3413'.
+  created $dff cell `$procdff$4022' with positive edge clock.
+Creating register for signal `\RenameFreeList.\allocation_lists_0' using process `\RenameFreeList.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10108$3413'.
+  created $dff cell `$procdff$4023' with positive edge clock.
+Creating register for signal `\RenameFreeList.\allocation_lists_1' using process `\RenameFreeList.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10108$3413'.
+  created $dff cell `$procdff$4024' with positive edge clock.
+Creating register for signal `\RenameFreeList.\allocation_lists_2' using process `\RenameFreeList.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10108$3413'.
+  created $dff cell `$procdff$4025' with positive edge clock.
+Creating register for signal `\RenameFreeList.\allocation_lists_3' using process `\RenameFreeList.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10108$3413'.
+  created $dff cell `$procdff$4026' with positive edge clock.
+Creating register for signal `\RenameFreeList.\allocation_lists_4' using process `\RenameFreeList.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10108$3413'.
+  created $dff cell `$procdff$4027' with positive edge clock.
+Creating register for signal `\RenameFreeList.\allocation_lists_5' using process `\RenameFreeList.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10108$3413'.
+  created $dff cell `$procdff$4028' with positive edge clock.
+Creating register for signal `\RenameFreeList.\allocation_lists_6' using process `\RenameFreeList.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10108$3413'.
+  created $dff cell `$procdff$4029' with positive edge clock.
+Creating register for signal `\RenameFreeList.\allocation_lists_7' using process `\RenameFreeList.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10108$3413'.
+  created $dff cell `$procdff$4030' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 195 empty switches in `\RenameFreeList.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10108$3413'.
+Removing empty process `RenameFreeList.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10108$3413'.
+Cleaned up 195 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RenameFreeList.
+<suppressed ~604 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RenameFreeList.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RenameFreeList..
+Removed 99 unused cells and 2948 unused wires.
+<suppressed ~185 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module RenameFreeList...
+Warning: Wire RenameFreeList.\io_debug_isprlist [127] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [126] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [125] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [124] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [123] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [122] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [121] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [120] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [119] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [118] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [117] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [116] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [115] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [114] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [113] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [112] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [111] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [110] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [109] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [108] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [107] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [106] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [105] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [104] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [103] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [102] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [101] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [100] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [99] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [98] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [97] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [96] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [95] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [94] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [93] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [92] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [91] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [90] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [89] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [88] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [87] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [86] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [85] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [84] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [83] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [82] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [81] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [80] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [79] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [78] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [77] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [76] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [75] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [74] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [73] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [72] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [71] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [70] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [69] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [68] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [67] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [66] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [65] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [64] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [63] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [62] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [61] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [60] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [59] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [58] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [57] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [56] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [55] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [54] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [53] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [52] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [51] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [50] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [49] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [48] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [47] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [46] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [45] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [44] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [43] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [42] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [41] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [40] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [39] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [38] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [37] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [36] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [35] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [34] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [33] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [32] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [31] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [30] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [29] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [28] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [27] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [26] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [25] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [24] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [23] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [22] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [21] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [20] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [19] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [18] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [17] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [16] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [15] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [14] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [13] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [12] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [11] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [10] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [9] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [8] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [7] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [6] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [5] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [4] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [3] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [2] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [1] is used but has no driver.
+Warning: Wire RenameFreeList.\io_debug_isprlist [0] is used but has no driver.
+Found and reported 128 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RenameFreeList.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RenameFreeList'.
+Computing hashes of 2853 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Computing hashes of 2757 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+<suppressed ~288 debug messages>
+Removed a total of 96 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RenameFreeList..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$4014.
+Removed 1 multiplexer ports.
+<suppressed ~1270 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RenameFreeList.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RenameFreeList'.
+Computing hashes of 2756 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Computing hashes of 2716 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Computing hashes of 2676 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Computing hashes of 2660 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Computing hashes of 2644 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Computing hashes of 2636 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Computing hashes of 2628 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+<suppressed ~384 debug messages>
+Removed a total of 128 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RenameFreeList..
+Removed 0 unused cells and 225 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RenameFreeList.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RenameFreeList..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~1445 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RenameFreeList.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RenameFreeList'.
+Computing hashes of 2628 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RenameFreeList..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RenameFreeList.
+
+3.7.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RenameFreeList..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RenameFreeList.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RenameFreeList'.
+Computing hashes of 2628 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RenameFreeList..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~1445 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RenameFreeList.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RenameFreeList'.
+Computing hashes of 2628 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$4022 ($dff) from module RenameFreeList (D = $procmux$4017_Y, Q = \free_list, rval = 128'11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111110).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RenameFreeList..
+Removed 1 unused cells and 1 unused wires.
+<suppressed ~2 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RenameFreeList.
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RenameFreeList..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~1444 debug messages>
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RenameFreeList.
+Performed a total of 0 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RenameFreeList'.
+Computing hashes of 2627 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Removed a total of 0 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RenameFreeList..
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RenameFreeList.
+
+3.9.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 6 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8164$2612 ($mux).
+Removed top 5 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8165$2613 ($mux).
+Removed top 5 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8166$2614 ($mux).
+Removed top 4 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8167$2615 ($mux).
+Removed top 4 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8168$2616 ($mux).
+Removed top 4 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8169$2617 ($mux).
+Removed top 4 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8170$2618 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8171$2619 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8172$2620 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8173$2621 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8174$2622 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8175$2623 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8176$2624 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8177$2625 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8178$2626 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8179$2627 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8180$2628 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8181$2629 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8182$2630 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8183$2631 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8184$2632 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8185$2633 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8186$2634 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8187$2635 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8188$2636 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8189$2637 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8190$2638 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8191$2639 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8192$2640 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8193$2641 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8194$2642 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8195$2643 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8196$2644 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8197$2645 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8198$2646 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8199$2647 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8200$2648 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8201$2649 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8202$2650 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8203$2651 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8204$2652 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8205$2653 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8206$2654 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8207$2655 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8208$2656 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8209$2657 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8210$2658 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8211$2659 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8212$2660 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8213$2661 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8214$2662 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8215$2663 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8216$2664 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8217$2665 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8218$2666 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8219$2667 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8220$2668 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8221$2669 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8222$2670 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8223$2671 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8224$2672 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8225$2673 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8226$2674 ($mux).
+Removed top 6 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8673$2739 ($mux).
+Removed top 5 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8674$2740 ($mux).
+Removed top 5 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8675$2741 ($mux).
+Removed top 4 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8676$2742 ($mux).
+Removed top 4 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8677$2743 ($mux).
+Removed top 4 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8678$2744 ($mux).
+Removed top 4 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8679$2745 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8680$2746 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8681$2747 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8682$2748 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8683$2749 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8684$2750 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8685$2751 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8686$2752 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8687$2753 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8688$2754 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8689$2755 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8690$2756 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8691$2757 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8692$2758 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8693$2759 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8694$2760 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8695$2761 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8696$2762 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8697$2763 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8698$2764 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8699$2765 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8700$2766 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8701$2767 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8702$2768 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8703$2769 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8704$2770 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8705$2771 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8706$2772 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8707$2773 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8708$2774 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8709$2775 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8710$2776 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8711$2777 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8712$2778 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8713$2779 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8714$2780 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8715$2781 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8716$2782 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8717$2783 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8718$2784 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8719$2785 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8720$2786 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8721$2787 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8722$2788 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8723$2789 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8724$2790 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8725$2791 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8726$2792 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8727$2793 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8728$2794 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8729$2795 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8730$2796 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8731$2797 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8732$2798 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8733$2799 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8734$2800 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:8735$2801 ($mux).
+Removed top 6 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9182$2866 ($mux).
+Removed top 5 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9183$2867 ($mux).
+Removed top 5 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9184$2868 ($mux).
+Removed top 4 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9185$2869 ($mux).
+Removed top 4 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9186$2870 ($mux).
+Removed top 4 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9187$2871 ($mux).
+Removed top 4 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9188$2872 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9189$2873 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9190$2874 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9191$2875 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9192$2876 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9193$2877 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9194$2878 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9195$2879 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9196$2880 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9197$2881 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9198$2882 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9199$2883 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9200$2884 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9201$2885 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9202$2886 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9203$2887 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9204$2888 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9205$2889 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9206$2890 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9207$2891 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9208$2892 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9209$2893 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9210$2894 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9211$2895 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9212$2896 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9213$2897 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9214$2898 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9215$2899 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9216$2900 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9217$2901 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9218$2902 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9219$2903 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9220$2904 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9221$2905 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9222$2906 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9223$2907 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9224$2908 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9225$2909 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9226$2910 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9227$2911 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9228$2912 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9229$2913 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9230$2914 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9231$2915 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9232$2916 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9233$2917 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9234$2918 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9235$2919 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9236$2920 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9237$2921 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9238$2922 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9239$2923 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9240$2924 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9241$2925 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9242$2926 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9243$2927 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9244$2928 ($mux).
+Removed top 6 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9691$2993 ($mux).
+Removed top 5 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9692$2994 ($mux).
+Removed top 5 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9693$2995 ($mux).
+Removed top 4 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9694$2996 ($mux).
+Removed top 4 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9695$2997 ($mux).
+Removed top 4 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9696$2998 ($mux).
+Removed top 4 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9697$2999 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9698$3000 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9699$3001 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9700$3002 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9701$3003 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9702$3004 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9703$3005 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9704$3006 ($mux).
+Removed top 3 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9705$3007 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9706$3008 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9707$3009 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9708$3010 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9709$3011 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9710$3012 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9711$3013 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9712$3014 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9713$3015 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9714$3016 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9715$3017 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9716$3018 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9717$3019 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9718$3020 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9719$3021 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9720$3022 ($mux).
+Removed top 2 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9721$3023 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9722$3024 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9723$3025 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9724$3026 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9725$3027 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9726$3028 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9727$3029 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9728$3030 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9729$3031 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9730$3032 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9731$3033 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9732$3034 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9733$3035 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9734$3036 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9735$3037 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9736$3038 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9737$3039 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9738$3040 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9739$3041 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9740$3042 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9741$3043 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9742$3044 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9743$3045 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9744$3046 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9745$3047 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9746$3048 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9747$3049 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9748$3050 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9749$3051 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9750$3052 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9751$3053 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9752$3054 ($mux).
+Removed top 1 bits (of 7) from mux cell RenameFreeList.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9753$3055 ($mux).
+Removed top 127 bits (of 128) from port A of cell RenameFreeList.$shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9999$3347 ($shl).
+Removed top 127 bits (of 128) from port A of cell RenameFreeList.$shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10003$3351 ($shl).
+Removed top 127 bits (of 128) from port A of cell RenameFreeList.$shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10005$3353 ($shl).
+Removed top 127 bits (of 128) from port A of cell RenameFreeList.$shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10009$3357 ($shl).
+Removed top 127 bits (of 128) from port A of cell RenameFreeList.$shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359 ($shl).
+Removed top 127 bits (of 128) from port A of cell RenameFreeList.$shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363 ($shl).
+Removed top 127 bits (of 128) from port A of cell RenameFreeList.$shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10017$3365 ($shl).
+Removed top 127 bits (of 128) from port A of cell RenameFreeList.$shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10021$3369 ($shl).
+Removed top 2 bits (of 3) from port A of cell RenameFreeList.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10033$3379 ($eq).
+Removed top 1 bits (of 3) from port A of cell RenameFreeList.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10034$3381 ($eq).
+Removed top 1 bits (of 3) from port A of cell RenameFreeList.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10035$3383 ($eq).
+Removed top 2 bits (of 3) from port A of cell RenameFreeList.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10208$3425 ($eq).
+Removed top 2 bits (of 3) from port A of cell RenameFreeList.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10246$3432 ($eq).
+Removed top 2 bits (of 3) from port A of cell RenameFreeList.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10255$3433 ($eq).
+Removed top 2 bits (of 3) from port A of cell RenameFreeList.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10270$3435 ($eq).
+Removed top 1 bits (of 3) from port A of cell RenameFreeList.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10289$3436 ($eq).
+Removed top 1 bits (of 3) from port A of cell RenameFreeList.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10327$3443 ($eq).
+Removed top 1 bits (of 3) from port A of cell RenameFreeList.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10336$3444 ($eq).
+Removed top 1 bits (of 3) from port A of cell RenameFreeList.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10351$3446 ($eq).
+Removed top 1 bits (of 3) from port A of cell RenameFreeList.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10370$3447 ($eq).
+Removed top 1 bits (of 3) from port A of cell RenameFreeList.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10408$3454 ($eq).
+Removed top 1 bits (of 3) from port A of cell RenameFreeList.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10417$3455 ($eq).
+Removed top 1 bits (of 3) from port A of cell RenameFreeList.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10432$3457 ($eq).
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7871.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7870.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7869.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7868.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7867.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7866.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7865.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7864.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7863.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7862.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7861.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7860.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7859.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7858.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7857.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7856.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7855.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7854.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7853.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7852.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7851.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7850.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7849.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7848.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7847.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7846.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7845.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7844.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7843.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7842.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7841.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7840.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7839.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7838.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7837.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7836.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7835.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7834.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7833.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7832.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7831.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7830.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7829.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7828.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7827.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7826.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7825.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7824.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_7823.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_7822.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_7821.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_7820.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_7819.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_7818.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_7817.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_7816.
+Removed top 4 bits (of 7) from wire RenameFreeList._T_7815.
+Removed top 4 bits (of 7) from wire RenameFreeList._T_7814.
+Removed top 4 bits (of 7) from wire RenameFreeList._T_7813.
+Removed top 4 bits (of 7) from wire RenameFreeList._T_7812.
+Removed top 5 bits (of 7) from wire RenameFreeList._T_7811.
+Removed top 5 bits (of 7) from wire RenameFreeList._T_7810.
+Removed top 6 bits (of 7) from wire RenameFreeList._T_7809.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7099.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7098.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7097.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7096.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7095.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7094.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7093.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7092.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7091.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7090.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7089.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7088.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7087.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7086.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7085.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7084.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7083.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7082.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7081.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7080.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7079.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7078.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7077.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7076.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7075.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7074.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7073.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7072.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7071.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7070.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7069.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_7068.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7067.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7066.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7065.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7064.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7063.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7062.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7061.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7060.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7059.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7058.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7057.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7056.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7055.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7054.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7053.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_7052.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_7051.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_7050.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_7049.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_7048.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_7047.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_7046.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_7045.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_7044.
+Removed top 4 bits (of 7) from wire RenameFreeList._T_7043.
+Removed top 4 bits (of 7) from wire RenameFreeList._T_7042.
+Removed top 4 bits (of 7) from wire RenameFreeList._T_7041.
+Removed top 4 bits (of 7) from wire RenameFreeList._T_7040.
+Removed top 5 bits (of 7) from wire RenameFreeList._T_7039.
+Removed top 5 bits (of 7) from wire RenameFreeList._T_7038.
+Removed top 6 bits (of 7) from wire RenameFreeList._T_7037.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6327.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6326.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6325.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6324.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6323.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6322.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6321.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6320.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6319.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6318.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6317.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6316.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6315.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6314.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6313.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6312.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6311.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6310.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6309.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6308.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6307.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6306.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6305.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6304.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6303.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6302.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6301.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6300.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6299.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6298.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6297.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_6296.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_6295.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_6294.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_6293.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_6292.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_6291.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_6290.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_6289.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_6288.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_6287.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_6286.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_6285.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_6284.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_6283.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_6282.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_6281.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_6280.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_6279.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_6278.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_6277.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_6276.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_6275.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_6274.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_6273.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_6272.
+Removed top 4 bits (of 7) from wire RenameFreeList._T_6271.
+Removed top 4 bits (of 7) from wire RenameFreeList._T_6270.
+Removed top 4 bits (of 7) from wire RenameFreeList._T_6269.
+Removed top 4 bits (of 7) from wire RenameFreeList._T_6268.
+Removed top 5 bits (of 7) from wire RenameFreeList._T_6267.
+Removed top 5 bits (of 7) from wire RenameFreeList._T_6266.
+Removed top 6 bits (of 7) from wire RenameFreeList._T_6265.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5555.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5554.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5553.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5552.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5551.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5550.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5549.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5548.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5547.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5546.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5545.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5544.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5543.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5542.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5541.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5540.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5539.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5538.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5537.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5536.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5535.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5534.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5533.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5532.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5531.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5530.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5529.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5528.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5527.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5526.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5525.
+Removed top 1 bits (of 7) from wire RenameFreeList._T_5524.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_5523.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_5522.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_5521.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_5520.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_5519.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_5518.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_5517.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_5516.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_5515.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_5514.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_5513.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_5512.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_5511.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_5510.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_5509.
+Removed top 2 bits (of 7) from wire RenameFreeList._T_5508.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_5507.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_5506.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_5505.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_5504.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_5503.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_5502.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_5501.
+Removed top 3 bits (of 7) from wire RenameFreeList._T_5500.
+Removed top 4 bits (of 7) from wire RenameFreeList._T_5499.
+Removed top 4 bits (of 7) from wire RenameFreeList._T_5498.
+Removed top 4 bits (of 7) from wire RenameFreeList._T_5497.
+Removed top 4 bits (of 7) from wire RenameFreeList._T_5496.
+Removed top 5 bits (of 7) from wire RenameFreeList._T_5495.
+Removed top 5 bits (of 7) from wire RenameFreeList._T_5494.
+Removed top 6 bits (of 7) from wire RenameFreeList._T_5493.
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RenameFreeList..
+Removed 0 unused cells and 252 unused wires.
+<suppressed ~1 debug messages>
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module RenameFreeList:
+  created 0 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+Found 8 cells in module RenameFreeList that may be considered for resource sharing.
+  Analyzing resource sharing options for $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10003$3351 ($shl):
+    Found 1 activation_patterns using ctrl signal \_T_7995.
+    Found 7 candidates: $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10005$3353 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10021$3369 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10009$3357 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9999$3347 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10017$3365
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10005$3353 ($shl):
+      Found 1 activation_patterns using ctrl signal { \_T_8003 \io_enq_vals_1 }.
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10003$3351: \_T_7995 = 1'1
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10005$3353: { \_T_8003 \io_enq_vals_1 } = 2'01
+      Size of SAT problem: 4 cells, 37 variables, 88 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8003 \_T_7995 \io_enq_vals_1 } = 3'011
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10021$3369 ($shl):
+      Found 1 activation_patterns using ctrl signal \_T_8019.
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10003$3351: \_T_7995 = 1'1
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10021$3369: \_T_8019 = 1'1
+      Size of SAT problem: 4 cells, 32 variables, 73 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8019 \_T_7995 } = 2'11
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10009$3357 ($shl):
+      Found 1 activation_patterns using ctrl signal \_T_8003.
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10003$3351: \_T_7995 = 1'1
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10009$3357: \_T_8003 = 1'1
+      Size of SAT problem: 4 cells, 32 variables, 73 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8003 \_T_7995 } = 2'11
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9999$3347 ($shl):
+      Found 1 activation_patterns using ctrl signal { \_T_7995 \io_enq_vals_0 }.
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10003$3351: \_T_7995 = 1'1
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9999$3347: { \_T_7995 \io_enq_vals_0 } = 2'01
+      According to the SAT solver this pair of cells can be shared. (Pattern only case)
+      Simplified activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10003$3351: \_T_7995 = 1'1
+      Simplified activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9999$3347: \_T_7995 = 1'0
+      Activation signal for $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10003$3351: $auto$share.cc:1068:make_cell_activation_logic$4284
+      New cell: $auto$share.cc:669:make_supercell$4291 ($shl)
+  Analyzing resource sharing options for $auto$share.cc:669:make_supercell$4291 ($shl):
+    Found 2 activation_patterns using ctrl signal { \_T_7995 \io_enq_vals_0 }.
+    Found 6 candidates: $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10021$3369 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10009$3357 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10005$3353 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10017$3365
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10021$3369 ($shl):
+      Found 1 activation_patterns using ctrl signal \_T_8019.
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4291: \_T_7995 = 1'1
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4291: { \_T_7995 \io_enq_vals_0 } = 2'01
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10021$3369: \_T_8019 = 1'1
+      Size of SAT problem: 4 cells, 42 variables, 103 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8019 \_T_7995 \io_enq_vals_0 } = 3'101
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10009$3357 ($shl):
+      Found 1 activation_patterns using ctrl signal \_T_8003.
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4291: \_T_7995 = 1'1
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4291: { \_T_7995 \io_enq_vals_0 } = 2'01
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10009$3357: \_T_8003 = 1'1
+      Size of SAT problem: 4 cells, 42 variables, 103 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8003 \_T_7995 \io_enq_vals_0 } = 3'101
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10005$3353 ($shl):
+      Found 1 activation_patterns using ctrl signal { \_T_8003 \io_enq_vals_1 }.
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4291: \_T_7995 = 1'1
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4291: { \_T_7995 \io_enq_vals_0 } = 2'01
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10005$3353: { \_T_8003 \io_enq_vals_1 } = 2'01
+      Size of SAT problem: 4 cells, 47 variables, 118 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8003 \_T_7995 \io_enq_vals_1 \io_enq_vals_0 } = 4'0011
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359 ($shl):
+      Found 1 activation_patterns using ctrl signal { \_T_8011 \io_enq_vals_2 }.
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4291: \_T_7995 = 1'1
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4291: { \_T_7995 \io_enq_vals_0 } = 2'01
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359: { \_T_8011 \io_enq_vals_2 } = 2'01
+      Size of SAT problem: 4 cells, 47 variables, 118 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8011 \_T_7995 \io_enq_vals_2 \io_enq_vals_0 } = 4'0011
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363 ($shl):
+      Found 1 activation_patterns using ctrl signal \_T_8011.
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4291: \_T_7995 = 1'1
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4291: { \_T_7995 \io_enq_vals_0 } = 2'01
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363: \_T_8011 = 1'1
+      Size of SAT problem: 4 cells, 42 variables, 103 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8011 \_T_7995 \io_enq_vals_0 } = 3'101
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10017$3365 ($shl):
+      Found 1 activation_patterns using ctrl signal { \_T_8019 \io_enq_vals_3 }.
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4291: \_T_7995 = 1'1
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4291: { \_T_7995 \io_enq_vals_0 } = 2'01
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10017$3365: { \_T_8019 \io_enq_vals_3 } = 2'01
+      Size of SAT problem: 4 cells, 47 variables, 118 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8019 \_T_7995 \io_enq_vals_3 \io_enq_vals_0 } = 4'0011
+  Analyzing resource sharing options for $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10021$3369 ($shl):
+    Found 1 activation_patterns using ctrl signal \_T_8019.
+    Found 5 candidates: $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10009$3357 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10005$3353 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10017$3365
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10009$3357 ($shl):
+      Found 1 activation_patterns using ctrl signal \_T_8003.
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10021$3369: \_T_8019 = 1'1
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10009$3357: \_T_8003 = 1'1
+      Size of SAT problem: 4 cells, 32 variables, 73 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8019 \_T_8003 } = 2'11
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10005$3353 ($shl):
+      Found 1 activation_patterns using ctrl signal { \_T_8003 \io_enq_vals_1 }.
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10021$3369: \_T_8019 = 1'1
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10005$3353: { \_T_8003 \io_enq_vals_1 } = 2'01
+      Size of SAT problem: 4 cells, 37 variables, 88 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8019 \_T_8003 \io_enq_vals_1 } = 3'101
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359 ($shl):
+      Found 1 activation_patterns using ctrl signal { \_T_8011 \io_enq_vals_2 }.
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10021$3369: \_T_8019 = 1'1
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359: { \_T_8011 \io_enq_vals_2 } = 2'01
+      Size of SAT problem: 4 cells, 37 variables, 88 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8019 \_T_8011 \io_enq_vals_2 } = 3'101
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363 ($shl):
+      Found 1 activation_patterns using ctrl signal \_T_8011.
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10021$3369: \_T_8019 = 1'1
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363: \_T_8011 = 1'1
+      Size of SAT problem: 4 cells, 32 variables, 73 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8019 \_T_8011 } = 2'11
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10017$3365 ($shl):
+      Found 1 activation_patterns using ctrl signal { \_T_8019 \io_enq_vals_3 }.
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10021$3369: \_T_8019 = 1'1
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10017$3365: { \_T_8019 \io_enq_vals_3 } = 2'01
+      According to the SAT solver this pair of cells can be shared. (Pattern only case)
+      Simplified activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10021$3369: \_T_8019 = 1'1
+      Simplified activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10017$3365: \_T_8019 = 1'0
+      Activation signal for $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10021$3369: $auto$share.cc:1068:make_cell_activation_logic$4294
+      New cell: $auto$share.cc:669:make_supercell$4301 ($shl)
+  Analyzing resource sharing options for $auto$share.cc:669:make_supercell$4301 ($shl):
+    Found 2 activation_patterns using ctrl signal { \_T_8019 \io_enq_vals_3 }.
+    Found 4 candidates: $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10005$3353 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10009$3357
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10005$3353 ($shl):
+      Found 1 activation_patterns using ctrl signal { \_T_8003 \io_enq_vals_1 }.
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4301: \_T_8019 = 1'1
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4301: { \_T_8019 \io_enq_vals_3 } = 2'01
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10005$3353: { \_T_8003 \io_enq_vals_1 } = 2'01
+      Size of SAT problem: 4 cells, 47 variables, 118 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8019 \_T_8003 \io_enq_vals_3 \io_enq_vals_1 } = 4'0011
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359 ($shl):
+      Found 1 activation_patterns using ctrl signal { \_T_8011 \io_enq_vals_2 }.
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4301: \_T_8019 = 1'1
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4301: { \_T_8019 \io_enq_vals_3 } = 2'01
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359: { \_T_8011 \io_enq_vals_2 } = 2'01
+      Size of SAT problem: 4 cells, 47 variables, 118 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8019 \_T_8011 \io_enq_vals_3 \io_enq_vals_2 } = 4'0011
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363 ($shl):
+      Found 1 activation_patterns using ctrl signal \_T_8011.
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4301: \_T_8019 = 1'1
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4301: { \_T_8019 \io_enq_vals_3 } = 2'01
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363: \_T_8011 = 1'1
+      Size of SAT problem: 4 cells, 42 variables, 103 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8019 \_T_8011 \io_enq_vals_3 } = 3'011
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10009$3357 ($shl):
+      Found 1 activation_patterns using ctrl signal \_T_8003.
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4301: \_T_8019 = 1'1
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4301: { \_T_8019 \io_enq_vals_3 } = 2'01
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10009$3357: \_T_8003 = 1'1
+      Size of SAT problem: 4 cells, 42 variables, 103 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8019 \_T_8003 \io_enq_vals_3 } = 3'011
+  Analyzing resource sharing options for $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10005$3353 ($shl):
+    Found 1 activation_patterns using ctrl signal { \_T_8003 \io_enq_vals_1 }.
+    Found 3 candidates: $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10009$3357
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359 ($shl):
+      Found 1 activation_patterns using ctrl signal { \_T_8011 \io_enq_vals_2 }.
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10005$3353: { \_T_8003 \io_enq_vals_1 } = 2'01
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359: { \_T_8011 \io_enq_vals_2 } = 2'01
+      Size of SAT problem: 4 cells, 42 variables, 103 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8011 \_T_8003 \io_enq_vals_2 \io_enq_vals_1 } = 4'0011
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363 ($shl):
+      Found 1 activation_patterns using ctrl signal \_T_8011.
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10005$3353: { \_T_8003 \io_enq_vals_1 } = 2'01
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363: \_T_8011 = 1'1
+      Size of SAT problem: 4 cells, 37 variables, 88 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8011 \_T_8003 \io_enq_vals_1 } = 3'101
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10009$3357 ($shl):
+      Found 1 activation_patterns using ctrl signal \_T_8003.
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10005$3353: { \_T_8003 \io_enq_vals_1 } = 2'01
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10009$3357: \_T_8003 = 1'1
+      According to the SAT solver this pair of cells can be shared. (Pattern only case)
+      Simplified activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10005$3353: \_T_8003 = 1'0
+      Simplified activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10009$3357: \_T_8003 = 1'1
+      Activation signal for $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10005$3353: $auto$share.cc:1068:make_cell_activation_logic$4304
+      New cell: $auto$share.cc:669:make_supercell$4311 ($shl)
+  Analyzing resource sharing options for $auto$share.cc:669:make_supercell$4311 ($shl):
+    Found 2 activation_patterns using ctrl signal { \_T_8003 \io_enq_vals_1 }.
+    Found 2 candidates: $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363 $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363 ($shl):
+      Found 1 activation_patterns using ctrl signal \_T_8011.
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4311: { \_T_8003 \io_enq_vals_1 } = 2'01
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4311: \_T_8003 = 1'1
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363: \_T_8011 = 1'1
+      Size of SAT problem: 4 cells, 42 variables, 103 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8011 \_T_8003 \io_enq_vals_1 } = 3'110
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359 ($shl):
+      Found 1 activation_patterns using ctrl signal { \_T_8011 \io_enq_vals_2 }.
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4311: { \_T_8003 \io_enq_vals_1 } = 2'01
+      Activation pattern for cell $auto$share.cc:669:make_supercell$4311: \_T_8003 = 1'1
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359: { \_T_8011 \io_enq_vals_2 } = 2'01
+      Size of SAT problem: 4 cells, 47 variables, 118 clauses
+      According to the SAT solver this pair of cells can not be shared.
+      Model from SAT solver: { \_T_8011 \_T_8003 \io_enq_vals_2 \io_enq_vals_1 } = 4'0110
+  Analyzing resource sharing options for $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363 ($shl):
+    Found 1 activation_patterns using ctrl signal \_T_8011.
+    Found 1 candidates: $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359
+    Analyzing resource sharing with $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359 ($shl):
+      Found 1 activation_patterns using ctrl signal { \_T_8011 \io_enq_vals_2 }.
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363: \_T_8011 = 1'1
+      Activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359: { \_T_8011 \io_enq_vals_2 } = 2'01
+      According to the SAT solver this pair of cells can be shared. (Pattern only case)
+      Simplified activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363: \_T_8011 = 1'1
+      Simplified activation pattern for cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359: \_T_8011 = 1'0
+      Activation signal for $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363: $auto$share.cc:1068:make_cell_activation_logic$4314
+      New cell: $auto$share.cc:669:make_supercell$4321 ($shl)
+  Analyzing resource sharing options for $auto$share.cc:669:make_supercell$4321 ($shl):
+    Found 2 activation_patterns using ctrl signal { \_T_8011 \io_enq_vals_2 }.
+    No candidates found.
+Removing 8 cells in module RenameFreeList:
+  Removing cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10011$3359 ($shl).
+  Removing cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10015$3363 ($shl).
+  Removing cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10009$3357 ($shl).
+  Removing cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10005$3353 ($shl).
+  Removing cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10017$3365 ($shl).
+  Removing cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10021$3369 ($shl).
+  Removing cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9999$3347 ($shl).
+  Removing cell $shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10003$3351 ($shl).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RenameFreeList.
+<suppressed ~9 debug messages>
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RenameFreeList'.
+Computing hashes of 2636 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Computing hashes of 2632 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RenameFreeList..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~1452 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RenameFreeList.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RenameFreeList'.
+Computing hashes of 2632 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RenameFreeList..
+Removed 1 unused cells and 12 unused wires.
+<suppressed ~6 debug messages>
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RenameFreeList.
+
+3.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RenameFreeList..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~1452 debug messages>
+
+3.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RenameFreeList.
+Performed a total of 0 changes.
+
+3.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RenameFreeList'.
+Computing hashes of 2627 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Removed a total of 0 cells.
+
+3.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RenameFreeList..
+
+3.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RenameFreeList.
+
+3.15.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RenameFreeList..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RenameFreeList..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RenameFreeList..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RenameFreeList.
+<suppressed ~178 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RenameFreeList'.
+Computing hashes of 2619 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Removed a total of 0 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RenameFreeList..
+Removed 0 unused cells and 14 unused wires.
+<suppressed ~1 debug messages>
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RenameFreeList.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RenameFreeList'.
+Computing hashes of 2619 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RenameFreeList..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~1048 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RenameFreeList.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9974$3322:
+      Old ports: A=\_T_7962, B={ \_T_7965 [127:1] \_T_7962 [0] }, Y=\just_allocated_mask
+      New ports: A=\_T_7962 [127:1], B=\_T_7965 [127:1], Y=\just_allocated_mask [127:1]
+      New connections: \just_allocated_mask [0] = \_T_7962 [0]
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9937$3271:
+      Old ports: A=\_T_7958, B={ \_T_7961 [127:2] \_T_7958 [1:0] }, Y=\_T_7962
+      New ports: A=\_T_7958 [127:2], B=\_T_7961 [127:2], Y=\_T_7962 [127:2]
+      New connections: \_T_7962 [1:0] = \_T_7958 [1:0]
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9900$3220:
+      Old ports: A=\_T_7954, B={ \_T_7957 [127:3] \_T_7954 [2:0] }, Y=\_T_7958
+      New ports: A=\_T_7954 [127:3], B=\_T_7957 [127:3], Y=\_T_7958 [127:3]
+      New connections: \_T_7958 [2:0] = \_T_7954 [2:0]
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:9863$3169:
+      Old ports: A=128'00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, B={ \_T_4845 \_T_7679 \_T_7678 \_T_7677 \_T_7676 \_T_7675 \_T_7674 \_T_7673 \_T_7672 \_T_7671 \_T_7670 \_T_7669 \_T_7668 \_T_7667 \_T_7666 \_T_7665 \_T_7664 \_T_7663 \_T_7662 \_T_7661 \_T_7660 \_T_7659 \_T_7658 \_T_7657 \_T_7656 \_T_7655 \_T_7654 \_T_7653 \_T_7652 \_T_7651 \_T_7650 \_T_7649 \_T_7648 \_T_7647 \_T_7646 \_T_7645 \_T_7644 \_T_7643 \_T_7642 \_T_7641 \_T_7640 \_T_7639 \_T_7638 \_T_7637 \_T_7636 \_T_7635 \_T_7634 \_T_7633 \_T_7632 \_T_7631 \_T_7630 \_T_7629 \_T_7628 \_T_7627 \_T_7626 \_T_7625 \_T_7624 \_T_7623 \_T_7622 \_T_7621 \_T_7620 \_T_7619 \_T_7618 \_T_7617 \_T_7616 \_T_7615 \_T_7614 \_T_7613 \_T_7612 \_T_7611 \_T_7610 \_T_7609 \_T_7608 \_T_7607 \_T_7606 \_T_7605 \_T_7604 \_T_7603 \_T_7602 \_T_7601 \_T_7600 \_T_7599 \_T_7598 \_T_7597 \_T_7596 \_T_7595 \_T_7594 \_T_7593 \_T_7592 \_T_7591 \_T_7590 \_T_7589 \_T_7588 \_T_7587 \_T_7586 \_T_7585 \_T_7584 \_T_7583 \_T_7582 \_T_7581 \_T_7580 \_T_7579 \_T_7578 \_T_7577 \_T_7576 \_T_7575 \_T_7574 \_T_7573 \_T_7572 \_T_7571 \_T_7570 \_T_7569 \_T_7568 \_T_7567 \_T_7566 \_T_7565 \_T_7564 \_T_7563 \_T_7562 \_T_7561 \_T_7560 \_T_7559 \_T_7558 \_T_1628_3 4'0000 }, Y=\_T_7954
+      New ports: A=124'0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, B={ \_T_4845 \_T_7679 \_T_7678 \_T_7677 \_T_7676 \_T_7675 \_T_7674 \_T_7673 \_T_7672 \_T_7671 \_T_7670 \_T_7669 \_T_7668 \_T_7667 \_T_7666 \_T_7665 \_T_7664 \_T_7663 \_T_7662 \_T_7661 \_T_7660 \_T_7659 \_T_7658 \_T_7657 \_T_7656 \_T_7655 \_T_7654 \_T_7653 \_T_7652 \_T_7651 \_T_7650 \_T_7649 \_T_7648 \_T_7647 \_T_7646 \_T_7645 \_T_7644 \_T_7643 \_T_7642 \_T_7641 \_T_7640 \_T_7639 \_T_7638 \_T_7637 \_T_7636 \_T_7635 \_T_7634 \_T_7633 \_T_7632 \_T_7631 \_T_7630 \_T_7629 \_T_7628 \_T_7627 \_T_7626 \_T_7625 \_T_7624 \_T_7623 \_T_7622 \_T_7621 \_T_7620 \_T_7619 \_T_7618 \_T_7617 \_T_7616 \_T_7615 \_T_7614 \_T_7613 \_T_7612 \_T_7611 \_T_7610 \_T_7609 \_T_7608 \_T_7607 \_T_7606 \_T_7605 \_T_7604 \_T_7603 \_T_7602 \_T_7601 \_T_7600 \_T_7599 \_T_7598 \_T_7597 \_T_7596 \_T_7595 \_T_7594 \_T_7593 \_T_7592 \_T_7591 \_T_7590 \_T_7589 \_T_7588 \_T_7587 \_T_7586 \_T_7585 \_T_7584 \_T_7583 \_T_7582 \_T_7581 \_T_7580 \_T_7579 \_T_7578 \_T_7577 \_T_7576 \_T_7575 \_T_7574 \_T_7573 \_T_7572 \_T_7571 \_T_7570 \_T_7569 \_T_7568 \_T_7567 \_T_7566 \_T_7565 \_T_7564 \_T_7563 \_T_7562 \_T_7561 \_T_7560 \_T_7559 \_T_7558 \_T_1628_3 }, Y=\_T_7954 [127:4]
+      New connections: \_T_7954 [3:0] = 4'0000
+  Optimizing cells in module \RenameFreeList.
+Performed a total of 4 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RenameFreeList'.
+Computing hashes of 2619 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+    Found cells that share an operand and can be merged by moving the $mux $procmux$4017 in front of them:
+        $or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10041$3394
+        $or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/RenameFreeList.v:10029$3377
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RenameFreeList..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~2 debug messages>
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RenameFreeList.
+<suppressed ~67 debug messages>
+
+3.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RenameFreeList..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~1048 debug messages>
+
+3.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RenameFreeList.
+Performed a total of 0 changes.
+
+3.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RenameFreeList'.
+Computing hashes of 2618 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Removed a total of 0 cells.
+
+3.20.14. Executing OPT_SHARE pass.
+
+3.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$4030 ($dff) from module RenameFreeList (D = $0\allocation_lists_7[127:0] [0], Q = \allocation_lists_7 [0]).
+Adding EN signal on $procdff$4029 ($dff) from module RenameFreeList (D = $0\allocation_lists_6[127:0] [0], Q = \allocation_lists_6 [0]).
+Adding EN signal on $procdff$4028 ($dff) from module RenameFreeList (D = $0\allocation_lists_5[127:0] [0], Q = \allocation_lists_5 [0]).
+Adding EN signal on $procdff$4027 ($dff) from module RenameFreeList (D = $0\allocation_lists_4[127:0] [0], Q = \allocation_lists_4 [0]).
+Adding EN signal on $procdff$4026 ($dff) from module RenameFreeList (D = $0\allocation_lists_3[127:0] [0], Q = \allocation_lists_3 [0]).
+Adding EN signal on $procdff$4025 ($dff) from module RenameFreeList (D = $0\allocation_lists_2[127:0] [0], Q = \allocation_lists_2 [0]).
+Adding EN signal on $procdff$4024 ($dff) from module RenameFreeList (D = $0\allocation_lists_1[127:0] [0], Q = \allocation_lists_1 [0]).
+Adding EN signal on $procdff$4023 ($dff) from module RenameFreeList (D = $0\allocation_lists_0[127:0] [0], Q = \allocation_lists_0 [0]).
+
+3.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RenameFreeList..
+Removed 0 unused cells and 27 unused wires.
+<suppressed ~1 debug messages>
+
+3.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RenameFreeList.
+<suppressed ~8 debug messages>
+
+3.20.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RenameFreeList..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~1048 debug messages>
+
+3.20.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RenameFreeList.
+Performed a total of 0 changes.
+
+3.20.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RenameFreeList'.
+Computing hashes of 2634 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Removed a total of 0 cells.
+
+3.20.22. Executing OPT_SHARE pass.
+
+3.20.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RenameFreeList..
+
+3.20.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RenameFreeList.
+
+3.20.26. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $dff.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $mux.
+Using template $paramod$constmap:ba2dc44933444c38b71a0c380112d0c368be242f$paramod$0b7ef1ec7ff4cd51af214180028bea8c50fdcd6a\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $logic_not.
+No more expansions possible.
+<suppressed ~4391 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RenameFreeList.
+<suppressed ~5097 debug messages>
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RenameFreeList'.
+Computing hashes of 23547 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Computing hashes of 23498 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Computing hashes of 23483 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+<suppressed ~192 debug messages>
+Removed a total of 64 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RenameFreeList..
+Removed 7 unused cells and 169 unused wires.
+<suppressed ~8 debug messages>
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\RenameFreeList' to `<abc-temp-dir>/input.blif'..
+Replacing 8 occurrences of constant undef bits with constant zero bits
+
+3.23.1.1. Executed ABC.
+Extracted 22324 gates and 23567 wires to a netlist network with 1240 inputs and 1192 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:      950
+ABC RESULTS:            ANDNOT cells:     4024
+ABC RESULTS:               MUX cells:    11099
+ABC RESULTS:              NAND cells:       44
+ABC RESULTS:               NOR cells:      204
+ABC RESULTS:               NOT cells:      163
+ABC RESULTS:                OR cells:     5069
+ABC RESULTS:             ORNOT cells:      100
+ABC RESULTS:        internal signals:    21135
+ABC RESULTS:           input signals:     1240
+ABC RESULTS:          output signals:     1192
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RenameFreeList.
+<suppressed ~5398 debug messages>
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RenameFreeList'.
+Computing hashes of 22805 cells of `\RenameFreeList'.
+Finding duplicate cells in `\RenameFreeList'.
+Removed a total of 0 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RenameFreeList..
+Removed 4 unused cells and 6972 unused wires.
+<suppressed ~4485 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `RenameFreeList'. Setting top module to RenameFreeList.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \RenameFreeList
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \RenameFreeList
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== RenameFreeList ===
+
+        +----------Local Count, excluding submodules.
+        | 
+    21247 wires
+    29896 wire bits
+      646 public wires
+     8279 public wire bits
+      359 ports
+     2195 port bits
+    22801 cells
+     4024   $_ANDNOT_
+      950   $_AND_
+        8   $_DFFE_PP_
+     1016   $_DFF_P_
+    11099   $_MUX_
+       44   $_NAND_
+      204   $_NOR_
+      159   $_NOT_
+      100   $_ORNOT_
+     5069   $_OR_
+        1   $_SDFF_PP0_
+      127   $_SDFF_PP1_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module RenameFreeList...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\RenameFreeList':
+  mapped 1152 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\RenameFreeList' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 21785 gates and 23040 wires to a netlist network with 1253 inputs and 1184 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.08 sec
+ABC: Memory =   11.38 MB. Time =     0.08 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:      226
+ABC RESULTS:           AND3_X1 cells:       78
+ABC RESULTS:           AND4_X1 cells:       88
+ABC RESULTS:         AOI211_X1 cells:      510
+ABC RESULTS:          AOI21_X1 cells:     1441
+ABC RESULTS:         AOI221_X1 cells:      464
+ABC RESULTS:         AOI222_X1 cells:       12
+ABC RESULTS:          AOI22_X1 cells:      507
+ABC RESULTS:            INV_X1 cells:      404
+ABC RESULTS:           MUX2_X1 cells:       32
+ABC RESULTS:          NAND2_X1 cells:     1750
+ABC RESULTS:          NAND3_X1 cells:      495
+ABC RESULTS:          NAND4_X1 cells:      215
+ABC RESULTS:           NOR2_X1 cells:     1155
+ABC RESULTS:           NOR3_X1 cells:      685
+ABC RESULTS:           NOR4_X1 cells:      194
+ABC RESULTS:         OAI211_X1 cells:      828
+ABC RESULTS:          OAI21_X1 cells:     2006
+ABC RESULTS:         OAI221_X1 cells:      255
+ABC RESULTS:         OAI222_X1 cells:       25
+ABC RESULTS:          OAI22_X1 cells:      211
+ABC RESULTS:          OAI33_X1 cells:      113
+ABC RESULTS:            OR2_X1 cells:      446
+ABC RESULTS:            OR3_X1 cells:       43
+ABC RESULTS:            OR4_X1 cells:       53
+ABC RESULTS:        internal signals:    20603
+ABC RESULTS:           input signals:     1253
+ABC RESULTS:          output signals:     1184
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RenameFreeList..
+Removed 0 unused cells and 28110 unused wires.
+<suppressed ~5061 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\RenameFreeList'.
+
+11. Printing statistics.
+
+=== RenameFreeList ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+    14867        - wires
+    16703        - wire bits
+     1383        - public wires
+     3219        - public wire bits
+      359        - ports
+     2195        - port bits
+    13516 1.86E+04 cells
+      226  240.464   AND2_X1
+       78   103.74   AND3_X1
+       88  140.448   AND4_X1
+      510    678.3   AOI211_X1
+     1441 1.53E+03   AOI21_X1
+      464  740.544   AOI221_X1
+       12   25.536   AOI222_X1
+      507   674.31   AOI22_X1
+     1152 5.21E+03   DFF_X1
+      404  214.928   INV_X1
+      128   68.096   LOGIC0_X1
+       32   59.584   MUX2_X1
+     1750   1396.5   NAND2_X1
+      495   526.68   NAND3_X1
+      215   285.95   NAND4_X1
+     1155   921.69   NOR2_X1
+      685   728.84   NOR3_X1
+      194   258.02   NOR4_X1
+      828  1101.24   OAI211_X1
+     2006 2.13E+03   OAI21_X1
+      255   406.98   OAI221_X1
+       25     53.2   OAI222_X1
+      211   280.63   OAI22_X1
+      113  210.406   OAI33_X1
+      446  474.544   OR2_X1
+       43    57.19   OR3_X1
+       53   84.588   OR4_X1
+
+   Chip area for module '\RenameFreeList': 18609.360000
+     of which used for sequential elements: 5209.344000 (27.99%)
+
+Warnings: 128 unique messages, 128 total
+End of script. Logfile hash: a75e5602f8, CPU: user 7.11s system 0.32s, MEM: 108.37 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 57% 2x abc (9 sec), 9% 19x opt_clean (1 sec), ...

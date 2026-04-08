@@ -1,0 +1,1079 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v' to AST representation.
+Generating RTLIL representation for module `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.
+<suppressed ~255 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28..
+Removed 2 unused cells and 312 unused wires.
+<suppressed ~5 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Computing hashes of 770 cells of `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Finding duplicate cells in `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Removed a total of 0 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:564$1228.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:562$1226.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:560$1224.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:558$1222.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:556$1220.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:554$1218.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:552$1216.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:550$1214.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:548$1212.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:546$1210.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:544$1208.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:542$1206.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:540$1204.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:538$1202.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:536$1200.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:534$1198.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:532$1196.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:530$1194.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:528$1192.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:526$1190.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:524$1188.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:522$1186.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:520$1184.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:518$1182.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:516$1180.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:514$1178.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:512$1176.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:510$1174.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:508$1172.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:506$1170.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:504$1168.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:502$1166.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:500$1164.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:498$1162.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:496$1160.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:494$1158.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:492$1156.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:490$1154.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:488$1152.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:486$1150.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:484$1148.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:482$1146.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:480$1144.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:478$1142.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:476$1140.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:474$1138.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:472$1136.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:470$1134.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:468$1132.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:466$1130.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:464$1128.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:462$1126.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:460$1124.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:458$1122.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:456$1120.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:454$1118.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:452$1116.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:450$1114.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:448$1112.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:446$1110.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:444$1108.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:442$1106.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:440$1104.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:438$1102.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:436$1100.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:434$1098.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:432$1096.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:430$1094.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:428$1092.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:426$1090.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:424$1088.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:422$1086.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:420$1084.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:418$1082.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:416$1080.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:414$1078.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:412$1076.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:410$1074.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:408$1072.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:406$1070.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:404$1068.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:402$1066.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:400$1064.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:398$1062.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:396$1060.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:394$1058.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:392$1056.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:390$1054.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:388$1052.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:386$1050.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:384$1048.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:382$1046.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:380$1044.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:378$1042.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:376$1040.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:374$1038.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:372$1036.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:370$1034.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:368$1032.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:366$1030.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:364$1028.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:362$1026.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:360$1024.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:358$1022.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:356$1020.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:354$1018.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:352$1016.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:350$1014.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:348$1012.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:346$1010.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:344$1008.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:342$1006.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:340$1004.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:338$1002.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:336$1000.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:334$998.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:332$996.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:330$994.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:328$992.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:326$990.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:324$988.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:322$986.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:320$984.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:318$982.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:316$980.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:314$978.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:312$976.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:310$974.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:308$972.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:306$970.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:304$968.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:302$966.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:300$964.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:298$962.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:296$960.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:294$958.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:292$956.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:290$954.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:288$952.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:286$950.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:284$948.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:282$946.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:280$944.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:278$942.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:276$940.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:274$938.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:272$936.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:270$934.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:268$932.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:266$930.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:264$928.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:262$926.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:260$924.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:258$922.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:256$920.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:254$918.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:252$916.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:250$914.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:248$912.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:246$910.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:244$908.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:242$906.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:240$904.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:238$902.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:236$900.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:234$898.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:232$896.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:230$894.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:228$892.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:226$890.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:224$888.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:222$886.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:220$884.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:218$882.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:216$880.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:214$878.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:212$876.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:210$874.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:208$872.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:206$870.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:204$868.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:202$866.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:200$864.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:198$862.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:196$860.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:194$858.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:192$856.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:190$854.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:188$852.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:186$850.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:184$848.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:182$846.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:180$844.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:178$842.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:176$840.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:174$838.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:172$836.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:170$834.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:168$832.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:166$830.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:164$828.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:162$826.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:160$824.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:158$822.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:156$820.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:154$818.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:152$816.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:150$814.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:148$812.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:146$810.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:144$808.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:142$806.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:140$804.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:138$802.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:136$800.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:134$798.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:132$796.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:130$794.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:128$792.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:126$790.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:124$788.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:122$786.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:120$784.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:118$782.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:92$756.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:90$754.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:88$752.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:86$750.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:84$748.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:82$746.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:80$744.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:78$742.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:76$740.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:74$738.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:72$736.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:70$734.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:68$732.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:66$730.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:64$728.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:62$726.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:60$724.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:58$722.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:56$720.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:54$718.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:52$716.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:50$714.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:48$712.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:46$710.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.v:42$707.
+Removed 249 multiplexer ports.
+<suppressed ~751 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Computing hashes of 521 cells of `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Finding duplicate cells in `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Removed a total of 0 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28..
+Removed 0 unused cells and 249 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~502 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Computing hashes of 521 cells of `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Finding duplicate cells in `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.
+
+3.7.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Computing hashes of 521 cells of `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Finding duplicate cells in `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~502 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Computing hashes of 521 cells of `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Finding duplicate cells in `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28..
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.
+
+3.9.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28..
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28:
+  created 0 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Computing hashes of 521 cells of `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Finding duplicate cells in `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~502 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Computing hashes of 521 cells of `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Finding duplicate cells in `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28..
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.
+
+3.15.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.
+<suppressed ~31 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Computing hashes of 521 cells of `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Finding duplicate cells in `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Removed a total of 0 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28..
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Computing hashes of 521 cells of `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Finding duplicate cells in `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~502 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.
+Performed a total of 0 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Computing hashes of 521 cells of `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Finding duplicate cells in `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.
+
+3.20.10. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $not.
+No more expansions possible.
+<suppressed ~598 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Computing hashes of 553 cells of `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Finding duplicate cells in `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Removed a total of 0 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28' to `<abc-temp-dir>/input.blif'..
+
+3.23.1.1. Executed ABC.
+Extracted 553 gates and 1060 wires to a netlist network with 506 inputs and 30 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:            ANDNOT cells:       33
+ABC RESULTS:               MUX cells:      466
+ABC RESULTS:              NAND cells:        1
+ABC RESULTS:               NOR cells:        1
+ABC RESULTS:               NOT cells:      423
+ABC RESULTS:                OR cells:       12
+ABC RESULTS:             ORNOT cells:       32
+ABC RESULTS:               XOR cells:        2
+ABC RESULTS:        internal signals:      524
+ABC RESULTS:           input signals:      506
+ABC RESULTS:          output signals:       30
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.
+<suppressed ~210 debug messages>
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Computing hashes of 970 cells of `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Finding duplicate cells in `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+Removed a total of 0 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28..
+Removed 1 unused cells and 1058 unused wires.
+<suppressed ~304 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'. Setting top module to bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      948 wires
+     1476 wire bits
+        9 public wires
+      537 public wire bits
+        8 ports
+      536 port bits
+      969 cells
+       33   $_ANDNOT_
+      466   $_MUX_
+        1   $_NAND_
+        1   $_NOR_
+      422   $_NOT_
+       32   $_ORNOT_
+       12   $_OR_
+        2   $_XOR_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28':
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 969 gates and 1475 wires to a netlist network with 506 inputs and 30 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.08 sec
+ABC: Memory =   11.38 MB. Time =     0.08 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:       54
+ABC RESULTS:           AND3_X1 cells:        3
+ABC RESULTS:         AOI211_X1 cells:       55
+ABC RESULTS:          AOI21_X1 cells:       85
+ABC RESULTS:         AOI221_X1 cells:       57
+ABC RESULTS:         AOI222_X1 cells:        1
+ABC RESULTS:          AOI22_X1 cells:        6
+ABC RESULTS:            INV_X1 cells:       64
+ABC RESULTS:           MUX2_X1 cells:      115
+ABC RESULTS:          NAND2_X1 cells:       33
+ABC RESULTS:          NAND3_X1 cells:        4
+ABC RESULTS:           NOR2_X1 cells:        7
+ABC RESULTS:           NOR3_X1 cells:       35
+ABC RESULTS:         OAI211_X1 cells:       58
+ABC RESULTS:          OAI21_X1 cells:       32
+ABC RESULTS:          OAI33_X1 cells:        3
+ABC RESULTS:            OR2_X1 cells:       30
+ABC RESULTS:            OR3_X1 cells:        3
+ABC RESULTS:           XOR2_X1 cells:        2
+ABC RESULTS:        internal signals:      939
+ABC RESULTS:           input signals:      506
+ABC RESULTS:          output signals:       30
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28..
+Removed 0 unused cells and 1476 unused wires.
+<suppressed ~2 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28'.
+
+11. Printing statistics.
+
+=== bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      625        - wires
+     1153        - wire bits
+        8        - public wires
+      536        - public wire bits
+        8        - ports
+      536        - port bits
+      647  803.586 cells
+       54   57.456   AND2_X1
+        3     3.99   AND3_X1
+       55    73.15   AOI211_X1
+       85    90.44   AOI21_X1
+       57   90.972   AOI221_X1
+        1    2.128   AOI222_X1
+        6     7.98   AOI22_X1
+       64   34.048   INV_X1
+      115   214.13   MUX2_X1
+       33   26.334   NAND2_X1
+        4    4.256   NAND3_X1
+        7    5.586   NOR2_X1
+       35    37.24   NOR3_X1
+       58    77.14   OAI211_X1
+       32   34.048   OAI21_X1
+        3    5.586   OAI33_X1
+       30    31.92   OR2_X1
+        3     3.99   OR3_X1
+        2    3.192   XOR2_X1
+
+   Chip area for module '\bp_cce_dir_lru_extract_tag_sets_per_row_p2_row_width_p496_num_lce_p8_lce_assoc_p8_rows_per_set_p4_tag_width_p28': 803.586000
+     of which used for sequential elements: 0.000000 (0.00%)
+
+End of script. Logfile hash: a50f65fd9e, CPU: user 0.41s system 0.01s, MEM: 40.08 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 49% 2x abc (0 sec), 6% 2x stat (0 sec), ...

@@ -1,0 +1,1129 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/tinyRocket/ScratchpadSlavePort/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v' to AST representation.
+Generating RTLIL representation for module `\ScratchpadSlavePort'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \ScratchpadSlavePort
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \ScratchpadSlavePort
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `ScratchpadSlavePort.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:166$760'.
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 5 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:216$759 in module ScratchpadSlavePort.
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~14 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\ScratchpadSlavePort.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:216$759'.
+     1/9: $0\_T_60[31:0]
+     2/9: $0\acq_data[31:0]
+     3/9: $0\acq_mask[3:0]
+     4/9: $0\acq_address[31:0]
+     5/9: $0\acq_source[10:0]
+     6/9: $0\acq_size[1:0]
+     7/9: $0\acq_param[2:0]
+     8/9: $0\acq_opcode[2:0]
+     9/9: $0\state[2:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\ScratchpadSlavePort.\state' using process `\ScratchpadSlavePort.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:216$759'.
+  created $dff cell `$procdff$794' with positive edge clock.
+Creating register for signal `\ScratchpadSlavePort.\acq_opcode' using process `\ScratchpadSlavePort.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:216$759'.
+  created $dff cell `$procdff$795' with positive edge clock.
+Creating register for signal `\ScratchpadSlavePort.\acq_param' using process `\ScratchpadSlavePort.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:216$759'.
+  created $dff cell `$procdff$796' with positive edge clock.
+Creating register for signal `\ScratchpadSlavePort.\acq_size' using process `\ScratchpadSlavePort.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:216$759'.
+  created $dff cell `$procdff$797' with positive edge clock.
+Creating register for signal `\ScratchpadSlavePort.\acq_source' using process `\ScratchpadSlavePort.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:216$759'.
+  created $dff cell `$procdff$798' with positive edge clock.
+Creating register for signal `\ScratchpadSlavePort.\acq_address' using process `\ScratchpadSlavePort.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:216$759'.
+  created $dff cell `$procdff$799' with positive edge clock.
+Creating register for signal `\ScratchpadSlavePort.\acq_mask' using process `\ScratchpadSlavePort.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:216$759'.
+  created $dff cell `$procdff$800' with positive edge clock.
+Creating register for signal `\ScratchpadSlavePort.\acq_data' using process `\ScratchpadSlavePort.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:216$759'.
+  created $dff cell `$procdff$801' with positive edge clock.
+Creating register for signal `\ScratchpadSlavePort.\_T_60' using process `\ScratchpadSlavePort.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:216$759'.
+  created $dff cell `$procdff$802' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 14 empty switches in `\ScratchpadSlavePort.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:216$759'.
+Removing empty process `ScratchpadSlavePort.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:216$759'.
+Cleaned up 14 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ScratchpadSlavePort.
+<suppressed ~4 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ScratchpadSlavePort.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ScratchpadSlavePort..
+Removed 0 unused cells and 84 unused wires.
+<suppressed ~10 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module ScratchpadSlavePort...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ScratchpadSlavePort.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ScratchpadSlavePort'.
+Computing hashes of 75 cells of `\ScratchpadSlavePort'.
+Finding duplicate cells in `\ScratchpadSlavePort'.
+Computing hashes of 73 cells of `\ScratchpadSlavePort'.
+Finding duplicate cells in `\ScratchpadSlavePort'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ScratchpadSlavePort..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~49 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ScratchpadSlavePort.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ScratchpadSlavePort'.
+Computing hashes of 73 cells of `\ScratchpadSlavePort'.
+Finding duplicate cells in `\ScratchpadSlavePort'.
+Computing hashes of 72 cells of `\ScratchpadSlavePort'.
+Finding duplicate cells in `\ScratchpadSlavePort'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ScratchpadSlavePort..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ScratchpadSlavePort.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ScratchpadSlavePort..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~47 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ScratchpadSlavePort.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ScratchpadSlavePort'.
+Computing hashes of 72 cells of `\ScratchpadSlavePort'.
+Finding duplicate cells in `\ScratchpadSlavePort'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ScratchpadSlavePort..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ScratchpadSlavePort.
+
+3.7.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+Found FSM state register ScratchpadSlavePort.state.
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+Extracting FSM `\state' from module `\ScratchpadSlavePort'.
+  found $dff cell for state register: $procdff$794
+  root of input selection tree: $0\state[2:0]
+  found reset state: 3'000 (guessed from mux tree)
+  found ctrl input: \reset
+  found ctrl input: \_T_2
+  found ctrl input: \io_dmem_s2_nack
+  found ctrl input: \_T_1
+  found ctrl input: \io_dmem_resp_valid
+  found ctrl input: \_T
+  found state code: 3'010
+  found state code: 3'100
+  found state code: 3'000
+  found state code: 3'011
+  found state code: 3'001
+  found ctrl output: \_T
+  found ctrl output: \_T_51
+  found ctrl output: \_T_6
+  found ctrl output: \_T_7
+  found ctrl output: \_T_11
+  found ctrl output: \io_dmem_s1_kill
+  ctrl inputs: { \_T_2 \_T_1 \io_dmem_resp_valid \io_dmem_s2_nack \reset }
+  ctrl outputs: { $0\state[2:0] \_T_11 \_T_7 \_T_6 \_T_51 \_T \io_dmem_s1_kill }
+  transition:      3'000 5'00000 ->      3'000 9'000001001
+  transition:      3'000 5'00100 ->      3'100 9'100001001
+  transition:      3'000 5'01-00 ->      3'000 9'000001001
+  transition:      3'000 5'0--10 ->      3'011 9'011001001
+  transition:      3'000 5'1---0 ->      3'001 9'001001001
+  transition:      3'000 5'----1 ->      3'000 9'000001001
+  transition:      3'100 5'00000 ->      3'100 9'100000101
+  transition:      3'100 5'00100 ->      3'100 9'100000101
+  transition:      3'100 5'01-00 ->      3'000 9'000000101
+  transition:      3'100 5'0--10 ->      3'011 9'011000101
+  transition:      3'100 5'1---0 ->      3'001 9'001000101
+  transition:      3'100 5'----1 ->      3'000 9'000000101
+  transition:      3'010 5'00000 ->      3'010 9'010010001
+  transition:      3'010 5'00100 ->      3'100 9'100010001
+  transition:      3'010 5'01-00 ->      3'000 9'000010001
+  transition:      3'010 5'0--10 ->      3'011 9'011010001
+  transition:      3'010 5'1---0 ->      3'001 9'001010001
+  transition:      3'010 5'----1 ->      3'000 9'000010001
+  transition:      3'001 5'00000 ->      3'010 9'010000010
+  transition:      3'001 5'00100 ->      3'100 9'100000010
+  transition:      3'001 5'01-00 ->      3'000 9'000000010
+  transition:      3'001 5'0--10 ->      3'011 9'011000010
+  transition:      3'001 5'1---0 ->      3'001 9'001000010
+  transition:      3'001 5'----1 ->      3'000 9'000000010
+  transition:      3'011 5'00000 ->      3'011 9'011100001
+  transition:      3'011 5'00100 ->      3'100 9'100100001
+  transition:      3'011 5'01-00 ->      3'000 9'000100001
+  transition:      3'011 5'0--10 ->      3'011 9'011100001
+  transition:      3'011 5'1---0 ->      3'001 9'001100001
+  transition:      3'011 5'----1 ->      3'000 9'000100001
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\state$803' from module `\ScratchpadSlavePort'.
+  Merging pattern 5'00000 and 5'00100 from group (1 1 9'100000101).
+  Merging pattern 5'00100 and 5'00000 from group (1 1 9'100000101).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ScratchpadSlavePort..
+Removed 13 unused cells and 13 unused wires.
+<suppressed ~14 debug messages>
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\state$803' from module `\ScratchpadSlavePort'.
+  Removing unused output signal \_T.
+  Removing unused output signal $0\state[2:0] [0].
+  Removing unused output signal $0\state[2:0] [1].
+  Removing unused output signal $0\state[2:0] [2].
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+Recoding FSM `$fsm$\state$803' from module `\ScratchpadSlavePort' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  000 -> ----1
+  100 -> ---1-
+  010 -> --1--
+  001 -> -1---
+  011 -> 1----
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+FSM `$fsm$\state$803' from module `ScratchpadSlavePort':
+-------------------------------------
+
+  Information on FSM $fsm$\state$803 (\state):
+
+  Number of input signals:    5
+  Number of output signals:   5
+  Number of state bits:       5
+
+  Input signals:
+    0: \reset
+    1: \io_dmem_s2_nack
+    2: \io_dmem_resp_valid
+    3: \_T_1
+    4: \_T_2
+
+  Output signals:
+    0: \io_dmem_s1_kill
+    1: \_T_51
+    2: \_T_6
+    3: \_T_7
+    4: \_T_11
+
+  State encoding:
+    0:    5'----1  <RESET STATE>
+    1:    5'---1-
+    2:    5'--1--
+    3:    5'-1---
+    4:    5'1----
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 5'00000   ->     0 5'00101
+      1:     0 5'01-00   ->     0 5'00101
+      2:     0 5'----1   ->     0 5'00101
+      3:     0 5'00100   ->     1 5'00101
+      4:     0 5'1---0   ->     3 5'00101
+      5:     0 5'0--10   ->     4 5'00101
+      6:     1 5'01-00   ->     0 5'00011
+      7:     1 5'----1   ->     0 5'00011
+      8:     1 5'00-00   ->     1 5'00011
+      9:     1 5'1---0   ->     3 5'00011
+     10:     1 5'0--10   ->     4 5'00011
+     11:     2 5'01-00   ->     0 5'01001
+     12:     2 5'----1   ->     0 5'01001
+     13:     2 5'00100   ->     1 5'01001
+     14:     2 5'00000   ->     2 5'01001
+     15:     2 5'1---0   ->     3 5'01001
+     16:     2 5'0--10   ->     4 5'01001
+     17:     3 5'01-00   ->     0 5'00000
+     18:     3 5'----1   ->     0 5'00000
+     19:     3 5'00100   ->     1 5'00000
+     20:     3 5'00000   ->     2 5'00000
+     21:     3 5'1---0   ->     3 5'00000
+     22:     3 5'0--10   ->     4 5'00000
+     23:     4 5'01-00   ->     0 5'10001
+     24:     4 5'----1   ->     0 5'10001
+     25:     4 5'00100   ->     1 5'10001
+     26:     4 5'1---0   ->     3 5'10001
+     27:     4 5'00000   ->     4 5'10001
+     28:     4 5'0--10   ->     4 5'10001
+
+-------------------------------------
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+Mapping FSM `$fsm$\state$803' from module `\ScratchpadSlavePort'.
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ScratchpadSlavePort.
+<suppressed ~5 debug messages>
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ScratchpadSlavePort'.
+Computing hashes of 77 cells of `\ScratchpadSlavePort'.
+Finding duplicate cells in `\ScratchpadSlavePort'.
+Computing hashes of 75 cells of `\ScratchpadSlavePort'.
+Finding duplicate cells in `\ScratchpadSlavePort'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ScratchpadSlavePort..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~40 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ScratchpadSlavePort.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ScratchpadSlavePort'.
+Computing hashes of 75 cells of `\ScratchpadSlavePort'.
+Finding duplicate cells in `\ScratchpadSlavePort'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$799 ($dff) from module ScratchpadSlavePort (D = \auto_in_a_bits_address, Q = \acq_address).
+Adding EN signal on $procdff$801 ($dff) from module ScratchpadSlavePort (D = \auto_in_a_bits_data, Q = \acq_data).
+Adding EN signal on $procdff$798 ($dff) from module ScratchpadSlavePort (D = \auto_in_a_bits_source, Q = \acq_source).
+Adding EN signal on $procdff$797 ($dff) from module ScratchpadSlavePort (D = \auto_in_a_bits_size, Q = \acq_size).
+Adding EN signal on $procdff$796 ($dff) from module ScratchpadSlavePort (D = \auto_in_a_bits_param, Q = \acq_param).
+Adding EN signal on $procdff$800 ($dff) from module ScratchpadSlavePort (D = \auto_in_a_bits_mask, Q = \acq_mask).
+Adding EN signal on $procdff$795 ($dff) from module ScratchpadSlavePort (D = \auto_in_a_bits_opcode, Q = \acq_opcode).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ScratchpadSlavePort..
+Removed 7 unused cells and 15 unused wires.
+<suppressed ~9 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ScratchpadSlavePort.
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ScratchpadSlavePort..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~26 debug messages>
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ScratchpadSlavePort.
+Performed a total of 0 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ScratchpadSlavePort'.
+Computing hashes of 68 cells of `\ScratchpadSlavePort'.
+Finding duplicate cells in `\ScratchpadSlavePort'.
+Removed a total of 0 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ScratchpadSlavePort..
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ScratchpadSlavePort.
+
+3.9.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 3) from port B of cell ScratchpadSlavePort.$auto$fsm_map.cc:77:implement_pattern_cache$844 ($eq).
+Removed top 2 bits (of 5) from port B of cell ScratchpadSlavePort.$auto$fsm_map.cc:77:implement_pattern_cache$825 ($eq).
+Removed top 1 bits (of 4) from port B of cell ScratchpadSlavePort.$auto$fsm_map.cc:77:implement_pattern_cache$820 ($eq).
+Removed top 1 bits (of 3) from port A of cell ScratchpadSlavePort.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:113$728 ($eq).
+Removed top 1 bits (of 3) from port A of cell ScratchpadSlavePort.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:115$730 ($eq).
+Removed top 2 bits (of 3) from port A of cell ScratchpadSlavePort.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:117$732 ($eq).
+Removed top 1 bits (of 3) from port A of cell ScratchpadSlavePort.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:125$740 ($eq).
+Removed top 1 bits (of 3) from port A of cell ScratchpadSlavePort.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:127$742 ($eq).
+Removed top 2 bits (of 3) from port A of cell ScratchpadSlavePort.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:129$744 ($eq).
+Removed top 2 bits (of 3) from port B of cell ScratchpadSlavePort.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:133$748 ($eq).
+Removed top 2 bits (of 3) from mux cell ScratchpadSlavePort.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:137$752 ($mux).
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ScratchpadSlavePort..
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module ScratchpadSlavePort:
+  created 0 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ScratchpadSlavePort.
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ScratchpadSlavePort'.
+Computing hashes of 68 cells of `\ScratchpadSlavePort'.
+Finding duplicate cells in `\ScratchpadSlavePort'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ScratchpadSlavePort..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~26 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ScratchpadSlavePort.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ScratchpadSlavePort'.
+Computing hashes of 68 cells of `\ScratchpadSlavePort'.
+Finding duplicate cells in `\ScratchpadSlavePort'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ScratchpadSlavePort..
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ScratchpadSlavePort.
+
+3.15.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ScratchpadSlavePort..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ScratchpadSlavePort..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ScratchpadSlavePort..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ScratchpadSlavePort.
+<suppressed ~1 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ScratchpadSlavePort'.
+Computing hashes of 68 cells of `\ScratchpadSlavePort'.
+Finding duplicate cells in `\ScratchpadSlavePort'.
+Removed a total of 0 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ScratchpadSlavePort..
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ScratchpadSlavePort.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ScratchpadSlavePort'.
+Computing hashes of 68 cells of `\ScratchpadSlavePort'.
+Finding duplicate cells in `\ScratchpadSlavePort'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ScratchpadSlavePort..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ScratchpadSlavePort.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:121$736:
+      Old ports: A=3'000, B=3'100, Y=\_T_33
+      New ports: A=1'0, B=1'1, Y=\_T_33 [2]
+      New connections: \_T_33 [1:0] = 2'00
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:112$727:
+      Old ports: A=4'0000, B=4'1000, Y=\_T_22
+      New ports: A=1'0, B=1'1, Y=\_T_22 [3]
+      New connections: \_T_22 [2:0] = 3'000
+  Optimizing cells in module \ScratchpadSlavePort.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:122$737:
+      Old ports: A={ 1'0 \_T_33 }, B=4'1011, Y=\_T_35
+      New ports: A={ \_T_33 [2] 1'0 }, B=2'01, Y={ \_T_35 [2] \_T_35 [0] }
+      New connections: { \_T_35 [3] \_T_35 [1] } = { \_T_35 [0] \_T_35 [0] }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:114$729:
+      Old ports: A=\_T_22, B=4'1111, Y=\_T_24
+      New ports: A={ \_T_22 [3] 1'0 }, B=2'11, Y={ \_T_24 [3] \_T_24 [0] }
+      New connections: \_T_24 [2:1] = { \_T_24 [0] \_T_24 [0] }
+  Optimizing cells in module \ScratchpadSlavePort.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:123$738:
+      Old ports: A=\_T_35, B=4'1010, Y=\_T_37
+      New ports: A={ \_T_35 [2] \_T_35 [0] \_T_35 [0] }, B=3'010, Y=\_T_37 [2:0]
+      New connections: \_T_37 [3] = \_T_37 [1]
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/ScratchpadSlavePort.v:116$731:
+      Old ports: A=\_T_24, B=4'1110, Y=\_T_26
+      New ports: A={ \_T_24 [3] \_T_24 [0] \_T_24 [0] }, B=3'110, Y={ \_T_26 [3] \_T_26 [1:0] }
+      New connections: \_T_26 [2] = \_T_26 [1]
+  Optimizing cells in module \ScratchpadSlavePort.
+Performed a total of 6 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ScratchpadSlavePort'.
+Computing hashes of 68 cells of `\ScratchpadSlavePort'.
+Finding duplicate cells in `\ScratchpadSlavePort'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ScratchpadSlavePort..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ScratchpadSlavePort.
+<suppressed ~2 debug messages>
+
+3.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ScratchpadSlavePort..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~22 debug messages>
+
+3.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ScratchpadSlavePort.
+Performed a total of 0 changes.
+
+3.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ScratchpadSlavePort'.
+Computing hashes of 66 cells of `\ScratchpadSlavePort'.
+Finding duplicate cells in `\ScratchpadSlavePort'.
+Removed a total of 0 cells.
+
+3.20.14. Executing OPT_SHARE pass.
+
+3.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ScratchpadSlavePort..
+
+3.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ScratchpadSlavePort.
+
+3.20.18. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $dff.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $not.
+No more expansions possible.
+<suppressed ~143 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ScratchpadSlavePort.
+<suppressed ~78 debug messages>
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ScratchpadSlavePort'.
+Computing hashes of 333 cells of `\ScratchpadSlavePort'.
+Finding duplicate cells in `\ScratchpadSlavePort'.
+Computing hashes of 322 cells of `\ScratchpadSlavePort'.
+Finding duplicate cells in `\ScratchpadSlavePort'.
+Computing hashes of 321 cells of `\ScratchpadSlavePort'.
+Finding duplicate cells in `\ScratchpadSlavePort'.
+<suppressed ~36 debug messages>
+Removed a total of 12 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ScratchpadSlavePort..
+Removed 5 unused cells and 39 unused wires.
+<suppressed ~11 debug messages>
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\ScratchpadSlavePort' to `<abc-temp-dir>/input.blif'..
+
+3.23.1.1. Executed ABC.
+Extracted 192 gates and 349 wires to a netlist network with 155 inputs and 82 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:            ANDNOT cells:       24
+ABC RESULTS:               MUX cells:       78
+ABC RESULTS:              NAND cells:        6
+ABC RESULTS:               NOR cells:       12
+ABC RESULTS:               NOT cells:        5
+ABC RESULTS:                OR cells:       29
+ABC RESULTS:             ORNOT cells:       13
+ABC RESULTS:        internal signals:      112
+ABC RESULTS:           input signals:      155
+ABC RESULTS:          output signals:       82
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ScratchpadSlavePort.
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ScratchpadSlavePort'.
+Computing hashes of 293 cells of `\ScratchpadSlavePort'.
+Finding duplicate cells in `\ScratchpadSlavePort'.
+Computing hashes of 292 cells of `\ScratchpadSlavePort'.
+Finding duplicate cells in `\ScratchpadSlavePort'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ScratchpadSlavePort..
+Removed 0 unused cells and 315 unused wires.
+<suppressed ~26 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `ScratchpadSlavePort'. Setting top module to ScratchpadSlavePort.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \ScratchpadSlavePort
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \ScratchpadSlavePort
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== ScratchpadSlavePort ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      140 wires
+      494 wire bits
+       49 public wires
+      403 public wire bits
+       28 ports
+      253 port bits
+      292 cells
+       24   $_ANDNOT_
+        2   $_AND_
+       87   $_DFFE_PP_
+       37   $_DFF_P_
+       77   $_MUX_
+        6   $_NAND_
+       12   $_NOR_
+        5   $_NOT_
+       13   $_ORNOT_
+       29   $_OR_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module ScratchpadSlavePort...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\ScratchpadSlavePort':
+  mapped 124 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\ScratchpadSlavePort' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 255 gates and 505 wires to a netlist network with 250 inputs and 168 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.07 sec
+ABC: Memory =   11.38 MB. Time =     0.07 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:        1
+ABC RESULTS:           AND3_X1 cells:        1
+ABC RESULTS:          AOI21_X1 cells:        5
+ABC RESULTS:          AOI22_X1 cells:        1
+ABC RESULTS:            INV_X1 cells:        8
+ABC RESULTS:           MUX2_X1 cells:      157
+ABC RESULTS:          NAND2_X1 cells:        8
+ABC RESULTS:          NAND3_X1 cells:        4
+ABC RESULTS:          NAND4_X1 cells:        1
+ABC RESULTS:           NOR2_X1 cells:        6
+ABC RESULTS:           NOR3_X1 cells:        4
+ABC RESULTS:           NOR4_X1 cells:        1
+ABC RESULTS:          OAI21_X1 cells:        3
+ABC RESULTS:         OAI221_X1 cells:        1
+ABC RESULTS:          OAI22_X1 cells:        2
+ABC RESULTS:            OR2_X1 cells:        3
+ABC RESULTS:            OR3_X1 cells:        1
+ABC RESULTS:            OR4_X1 cells:        1
+ABC RESULTS:        internal signals:       87
+ABC RESULTS:           input signals:      250
+ABC RESULTS:          output signals:      168
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ScratchpadSlavePort..
+Removed 0 unused cells and 580 unused wires.
+<suppressed ~76 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\ScratchpadSlavePort'.
+
+11. Printing statistics.
+
+=== ScratchpadSlavePort ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      361        - wires
+      586        - wire bits
+      103        - public wires
+      328        - public wire bits
+       28        - ports
+      253        - port bits
+      334  903.336 cells
+        1    1.064   AND2_X1
+        1     1.33   AND3_X1
+        5     5.32   AOI21_X1
+        1     1.33   AOI22_X1
+      124  560.728   DFF_X1
+        8    4.256   INV_X1
+        2    1.064   LOGIC0_X1
+      157  292.334   MUX2_X1
+        8    6.384   NAND2_X1
+        4    4.256   NAND3_X1
+        1     1.33   NAND4_X1
+        6    4.788   NOR2_X1
+        4    4.256   NOR3_X1
+        1     1.33   NOR4_X1
+        3    3.192   OAI21_X1
+        1    1.596   OAI221_X1
+        2     2.66   OAI22_X1
+        3    3.192   OR2_X1
+        1     1.33   OR3_X1
+        1    1.596   OR4_X1
+
+   Chip area for module '\ScratchpadSlavePort': 903.336000
+     of which used for sequential elements: 560.728000 (62.07%)
+
+End of script. Logfile hash: 950b02d4bb, CPU: user 0.25s system 0.01s, MEM: 38.10 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 52% 2x abc (0 sec), 8% 2x stat (0 sec), ...

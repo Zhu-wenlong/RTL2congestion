@@ -1,0 +1,1154 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/megaboom/LoadReqSlot/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v' to AST representation.
+Generating RTLIL representation for module `\LoadReqSlot'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \LoadReqSlot
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \LoadReqSlot
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 7 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813 in module LoadReqSlot.
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~87 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+     1/80: $0\uop_debug_events_fetch_seq[31:0]
+     2/80: $0\uop_debug_wdata[63:0]
+     3/80: $0\uop_replay_if[0:0]
+     4/80: $0\uop_xcpt_if[0:0]
+     5/80: $0\uop_fp_single[0:0]
+     6/80: $0\uop_fp_val[0:0]
+     7/80: $0\uop_frs3_en[0:0]
+     8/80: $0\uop_lrs2_rtype[1:0]
+     9/80: $0\uop_lrs1_rtype[1:0]
+    10/80: $0\uop_dst_rtype[1:0]
+    11/80: $0\uop_ldst_val[0:0]
+    12/80: $0\uop_lrs3[5:0]
+    13/80: $0\uop_lrs2[5:0]
+    14/80: $0\uop_lrs1[5:0]
+    15/80: $0\uop_ldst[5:0]
+    16/80: $0\uop_flush_on_commit[0:0]
+    17/80: $0\uop_is_unique[0:0]
+    18/80: $0\uop_is_load[0:0]
+    19/80: $0\uop_is_amo[0:0]
+    20/80: $0\uop_is_store[0:0]
+    21/80: $0\uop_is_fencei[0:0]
+    22/80: $0\uop_is_fence[0:0]
+    23/80: $0\uop_mem_typ[2:0]
+    24/80: $0\uop_mem_cmd[3:0]
+    25/80: $0\uop_bypassable[0:0]
+    26/80: $0\uop_exc_cause[63:0]
+    27/80: $0\uop_exception[0:0]
+    28/80: $0\uop_stale_pdst[6:0]
+    29/80: $0\uop_prs3_busy[0:0]
+    30/80: $0\uop_prs2_busy[0:0]
+    31/80: $0\uop_prs1_busy[0:0]
+    32/80: $0\uop_pop3[6:0]
+    33/80: $0\uop_pop2[6:0]
+    34/80: $0\uop_pop1[6:0]
+    35/80: $0\uop_pdst[6:0]
+    36/80: $0\uop_brob_idx[4:0]
+    37/80: $0\uop_stq_idx[4:0]
+    38/80: $0\uop_ldq_idx[4:0]
+    39/80: $0\uop_rob_idx[6:0]
+    40/80: $0\uop_csr_addr[11:0]
+    41/80: $0\uop_imm_packed[19:0]
+    42/80: $0\uop_fetch_pc_lob[3:0]
+    43/80: $0\uop_stat_bpd_mispredicted[0:0]
+    44/80: $0\uop_stat_bpd_made_pred[0:0]
+    45/80: $0\uop_stat_btb_mispredicted[0:0]
+    46/80: $0\uop_stat_btb_made_pred[0:0]
+    47/80: $0\uop_stat_brjmp_mispredicted[0:0]
+    48/80: $0\uop_br_prediction_is_br_or_jalr[0:0]
+    49/80: $0\uop_br_prediction_btb_predicted[0:0]
+    50/80: $0\uop_br_prediction_btb_hit[0:0]
+    51/80: $0\uop_br_prediction_bpd_predict_taken[0:0]
+    52/80: $0\uop_br_prediction_bpd_predict_val[0:0]
+    53/80: $0\uop_br_tag[2:0]
+    54/80: $0\uop_br_mask[7:0]
+    55/80: $0\uop_is_call[0:0]
+    56/80: $0\uop_is_ret[0:0]
+    57/80: $0\uop_is_jal[0:0]
+    58/80: $0\uop_is_jump[0:0]
+    59/80: $0\uop_is_br_or_jmp[0:0]
+    60/80: $0\uop_allocate_brtag[0:0]
+    61/80: $0\uop_wakeup_delay[1:0]
+    62/80: $0\uop_ctrl_is_std[0:0]
+    63/80: $0\uop_ctrl_is_sta[0:0]
+    64/80: $0\uop_ctrl_is_load[0:0]
+    65/80: $0\uop_ctrl_csr_cmd[2:0]
+    66/80: $0\uop_ctrl_rf_wen[0:0]
+    67/80: $0\uop_ctrl_fcn_dw[0:0]
+    68/80: $0\uop_ctrl_op_fcn[3:0]
+    69/80: $0\uop_ctrl_imm_sel[2:0]
+    70/80: $0\uop_ctrl_op2_sel[2:0]
+    71/80: $0\uop_ctrl_op1_sel[1:0]
+    72/80: $0\uop_ctrl_br_type[3:0]
+    73/80: $0\uop_fu_code[7:0]
+    74/80: $0\uop_pc[39:0]
+    75/80: $0\uop_inst[31:0]
+    76/80: $0\uop_uopc[8:0]
+    77/80: $0\uop_iw_state[1:0]
+    78/80: $0\uop_valid[0:0]
+    79/80: $0\was_killed[0:0]
+    80/80: $0\valid[0:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\LoadReqSlot.\valid' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$995' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\was_killed' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$996' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_valid' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$997' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_iw_state' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$998' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_uopc' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$999' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_inst' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1000' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_pc' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1001' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_fu_code' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1002' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_ctrl_br_type' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1003' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_ctrl_op1_sel' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1004' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_ctrl_op2_sel' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1005' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_ctrl_imm_sel' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1006' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_ctrl_op_fcn' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1007' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_ctrl_fcn_dw' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1008' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_ctrl_rf_wen' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1009' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_ctrl_csr_cmd' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1010' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_ctrl_is_load' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1011' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_ctrl_is_sta' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1012' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_ctrl_is_std' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1013' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_wakeup_delay' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1014' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_allocate_brtag' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1015' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_is_br_or_jmp' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1016' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_is_jump' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1017' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_is_jal' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1018' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_is_ret' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1019' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_is_call' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1020' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_br_mask' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1021' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_br_tag' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1022' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_br_prediction_bpd_predict_val' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1023' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_br_prediction_bpd_predict_taken' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1024' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_br_prediction_btb_hit' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1025' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_br_prediction_btb_predicted' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1026' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_br_prediction_is_br_or_jalr' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1027' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_stat_brjmp_mispredicted' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1028' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_stat_btb_made_pred' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1029' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_stat_btb_mispredicted' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1030' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_stat_bpd_made_pred' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1031' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_stat_bpd_mispredicted' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1032' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_fetch_pc_lob' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1033' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_imm_packed' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1034' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_csr_addr' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1035' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_rob_idx' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1036' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_ldq_idx' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1037' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_stq_idx' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1038' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_brob_idx' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1039' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_pdst' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1040' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_pop1' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1041' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_pop2' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1042' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_pop3' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1043' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_prs1_busy' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1044' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_prs2_busy' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1045' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_prs3_busy' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1046' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_stale_pdst' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1047' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_exception' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1048' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_exc_cause' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1049' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_bypassable' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1050' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_mem_cmd' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1051' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_mem_typ' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1052' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_is_fence' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1053' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_is_fencei' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1054' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_is_store' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1055' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_is_amo' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1056' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_is_load' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1057' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_is_unique' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1058' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_flush_on_commit' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1059' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_ldst' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1060' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_lrs1' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1061' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_lrs2' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1062' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_lrs3' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1063' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_ldst_val' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1064' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_dst_rtype' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1065' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_lrs1_rtype' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1066' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_lrs2_rtype' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1067' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_frs3_en' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1068' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_fp_val' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1069' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_fp_single' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1070' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_xcpt_if' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1071' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_replay_if' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1072' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_debug_wdata' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1073' with positive edge clock.
+Creating register for signal `\LoadReqSlot.\uop_debug_events_fetch_seq' using process `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+  created $dff cell `$procdff$1074' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 87 empty switches in `\LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+Removing empty process `LoadReqSlot.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/LoadReqSlot.v:964$813'.
+Cleaned up 87 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LoadReqSlot.
+<suppressed ~4 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LoadReqSlot.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LoadReqSlot..
+Removed 85 unused cells and 438 unused wires.
+<suppressed ~251 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module LoadReqSlot...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LoadReqSlot.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LoadReqSlot'.
+Computing hashes of 188 cells of `\LoadReqSlot'.
+Finding duplicate cells in `\LoadReqSlot'.
+Removed a total of 0 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \LoadReqSlot..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~171 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \LoadReqSlot.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LoadReqSlot'.
+Computing hashes of 188 cells of `\LoadReqSlot'.
+Finding duplicate cells in `\LoadReqSlot'.
+Removed a total of 0 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LoadReqSlot..
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LoadReqSlot.
+
+3.7.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LoadReqSlot..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LoadReqSlot.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LoadReqSlot'.
+Computing hashes of 188 cells of `\LoadReqSlot'.
+Finding duplicate cells in `\LoadReqSlot'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \LoadReqSlot..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~171 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \LoadReqSlot.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LoadReqSlot'.
+Computing hashes of 188 cells of `\LoadReqSlot'.
+Finding duplicate cells in `\LoadReqSlot'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$1074 ($dff) from module LoadReqSlot (D = \io_in_uop_debug_events_fetch_seq, Q = \uop_debug_events_fetch_seq).
+Adding EN signal on $procdff$1073 ($dff) from module LoadReqSlot (D = \io_in_uop_debug_wdata, Q = \uop_debug_wdata).
+Adding EN signal on $procdff$1072 ($dff) from module LoadReqSlot (D = \io_in_uop_replay_if, Q = \uop_replay_if).
+Adding EN signal on $procdff$1071 ($dff) from module LoadReqSlot (D = \io_in_uop_xcpt_if, Q = \uop_xcpt_if).
+Adding EN signal on $procdff$1070 ($dff) from module LoadReqSlot (D = \io_in_uop_fp_single, Q = \uop_fp_single).
+Adding EN signal on $procdff$1069 ($dff) from module LoadReqSlot (D = \io_in_uop_fp_val, Q = \uop_fp_val).
+Adding EN signal on $procdff$1068 ($dff) from module LoadReqSlot (D = \io_in_uop_frs3_en, Q = \uop_frs3_en).
+Adding EN signal on $procdff$1067 ($dff) from module LoadReqSlot (D = \io_in_uop_lrs2_rtype, Q = \uop_lrs2_rtype).
+Adding EN signal on $procdff$1066 ($dff) from module LoadReqSlot (D = \io_in_uop_lrs1_rtype, Q = \uop_lrs1_rtype).
+Adding EN signal on $procdff$1065 ($dff) from module LoadReqSlot (D = \io_in_uop_dst_rtype, Q = \uop_dst_rtype).
+Adding EN signal on $procdff$1064 ($dff) from module LoadReqSlot (D = \io_in_uop_ldst_val, Q = \uop_ldst_val).
+Adding EN signal on $procdff$1063 ($dff) from module LoadReqSlot (D = \io_in_uop_lrs3, Q = \uop_lrs3).
+Adding EN signal on $procdff$1062 ($dff) from module LoadReqSlot (D = \io_in_uop_lrs2, Q = \uop_lrs2).
+Adding EN signal on $procdff$1061 ($dff) from module LoadReqSlot (D = \io_in_uop_lrs1, Q = \uop_lrs1).
+Adding EN signal on $procdff$1060 ($dff) from module LoadReqSlot (D = \io_in_uop_ldst, Q = \uop_ldst).
+Adding EN signal on $procdff$1059 ($dff) from module LoadReqSlot (D = \io_in_uop_flush_on_commit, Q = \uop_flush_on_commit).
+Adding EN signal on $procdff$1058 ($dff) from module LoadReqSlot (D = \io_in_uop_is_unique, Q = \uop_is_unique).
+Adding EN signal on $procdff$1057 ($dff) from module LoadReqSlot (D = \io_in_uop_is_load, Q = \uop_is_load).
+Adding EN signal on $procdff$1056 ($dff) from module LoadReqSlot (D = \io_in_uop_is_amo, Q = \uop_is_amo).
+Adding EN signal on $procdff$1055 ($dff) from module LoadReqSlot (D = \io_in_uop_is_store, Q = \uop_is_store).
+Adding EN signal on $procdff$1054 ($dff) from module LoadReqSlot (D = \io_in_uop_is_fencei, Q = \uop_is_fencei).
+Adding EN signal on $procdff$1053 ($dff) from module LoadReqSlot (D = \io_in_uop_is_fence, Q = \uop_is_fence).
+Adding EN signal on $procdff$1052 ($dff) from module LoadReqSlot (D = \io_in_uop_mem_typ, Q = \uop_mem_typ).
+Adding EN signal on $procdff$1051 ($dff) from module LoadReqSlot (D = \io_in_uop_mem_cmd, Q = \uop_mem_cmd).
+Adding EN signal on $procdff$1050 ($dff) from module LoadReqSlot (D = \io_in_uop_bypassable, Q = \uop_bypassable).
+Adding EN signal on $procdff$1049 ($dff) from module LoadReqSlot (D = \io_in_uop_exc_cause, Q = \uop_exc_cause).
+Adding EN signal on $procdff$1048 ($dff) from module LoadReqSlot (D = \io_in_uop_exception, Q = \uop_exception).
+Adding EN signal on $procdff$1047 ($dff) from module LoadReqSlot (D = \io_in_uop_stale_pdst, Q = \uop_stale_pdst).
+Adding EN signal on $procdff$1046 ($dff) from module LoadReqSlot (D = \io_in_uop_prs3_busy, Q = \uop_prs3_busy).
+Adding EN signal on $procdff$1045 ($dff) from module LoadReqSlot (D = \io_in_uop_prs2_busy, Q = \uop_prs2_busy).
+Adding EN signal on $procdff$1044 ($dff) from module LoadReqSlot (D = \io_in_uop_prs1_busy, Q = \uop_prs1_busy).
+Adding EN signal on $procdff$1043 ($dff) from module LoadReqSlot (D = \io_in_uop_pop3, Q = \uop_pop3).
+Adding EN signal on $procdff$1042 ($dff) from module LoadReqSlot (D = \io_in_uop_pop2, Q = \uop_pop2).
+Adding EN signal on $procdff$1041 ($dff) from module LoadReqSlot (D = \io_in_uop_pop1, Q = \uop_pop1).
+Adding EN signal on $procdff$1040 ($dff) from module LoadReqSlot (D = \io_in_uop_pdst, Q = \uop_pdst).
+Adding EN signal on $procdff$1039 ($dff) from module LoadReqSlot (D = \io_in_uop_brob_idx, Q = \uop_brob_idx).
+Adding EN signal on $procdff$1038 ($dff) from module LoadReqSlot (D = \io_in_uop_stq_idx, Q = \uop_stq_idx).
+Adding EN signal on $procdff$1037 ($dff) from module LoadReqSlot (D = \io_in_uop_ldq_idx, Q = \uop_ldq_idx).
+Adding EN signal on $procdff$1036 ($dff) from module LoadReqSlot (D = \io_in_uop_rob_idx, Q = \uop_rob_idx).
+Adding EN signal on $procdff$1035 ($dff) from module LoadReqSlot (D = \io_in_uop_csr_addr, Q = \uop_csr_addr).
+Adding EN signal on $procdff$1034 ($dff) from module LoadReqSlot (D = \io_in_uop_imm_packed, Q = \uop_imm_packed).
+Adding EN signal on $procdff$1033 ($dff) from module LoadReqSlot (D = \io_in_uop_fetch_pc_lob, Q = \uop_fetch_pc_lob).
+Adding EN signal on $procdff$1032 ($dff) from module LoadReqSlot (D = \io_in_uop_stat_bpd_mispredicted, Q = \uop_stat_bpd_mispredicted).
+Adding EN signal on $procdff$1031 ($dff) from module LoadReqSlot (D = \io_in_uop_stat_bpd_made_pred, Q = \uop_stat_bpd_made_pred).
+Adding EN signal on $procdff$1030 ($dff) from module LoadReqSlot (D = \io_in_uop_stat_btb_mispredicted, Q = \uop_stat_btb_mispredicted).
+Adding EN signal on $procdff$1029 ($dff) from module LoadReqSlot (D = \io_in_uop_stat_btb_made_pred, Q = \uop_stat_btb_made_pred).
+Adding EN signal on $procdff$1028 ($dff) from module LoadReqSlot (D = \io_in_uop_stat_brjmp_mispredicted, Q = \uop_stat_brjmp_mispredicted).
+Adding EN signal on $procdff$1027 ($dff) from module LoadReqSlot (D = \io_in_uop_br_prediction_is_br_or_jalr, Q = \uop_br_prediction_is_br_or_jalr).
+Adding EN signal on $procdff$1026 ($dff) from module LoadReqSlot (D = \io_in_uop_br_prediction_btb_predicted, Q = \uop_br_prediction_btb_predicted).
+Adding EN signal on $procdff$1025 ($dff) from module LoadReqSlot (D = \io_in_uop_br_prediction_btb_hit, Q = \uop_br_prediction_btb_hit).
+Adding EN signal on $procdff$1024 ($dff) from module LoadReqSlot (D = \io_in_uop_br_prediction_bpd_predict_taken, Q = \uop_br_prediction_bpd_predict_taken).
+Adding EN signal on $procdff$1023 ($dff) from module LoadReqSlot (D = \io_in_uop_br_prediction_bpd_predict_val, Q = \uop_br_prediction_bpd_predict_val).
+Adding EN signal on $procdff$1022 ($dff) from module LoadReqSlot (D = \io_in_uop_br_tag, Q = \uop_br_tag).
+Adding EN signal on $procdff$1021 ($dff) from module LoadReqSlot (D = $0\uop_br_mask[7:0], Q = \uop_br_mask).
+Adding EN signal on $procdff$1020 ($dff) from module LoadReqSlot (D = \io_in_uop_is_call, Q = \uop_is_call).
+Adding EN signal on $procdff$1019 ($dff) from module LoadReqSlot (D = \io_in_uop_is_ret, Q = \uop_is_ret).
+Adding EN signal on $procdff$1018 ($dff) from module LoadReqSlot (D = \io_in_uop_is_jal, Q = \uop_is_jal).
+Adding EN signal on $procdff$1017 ($dff) from module LoadReqSlot (D = \io_in_uop_is_jump, Q = \uop_is_jump).
+Adding EN signal on $procdff$1016 ($dff) from module LoadReqSlot (D = \io_in_uop_is_br_or_jmp, Q = \uop_is_br_or_jmp).
+Adding EN signal on $procdff$1015 ($dff) from module LoadReqSlot (D = \io_in_uop_allocate_brtag, Q = \uop_allocate_brtag).
+Adding EN signal on $procdff$1014 ($dff) from module LoadReqSlot (D = \io_in_uop_wakeup_delay, Q = \uop_wakeup_delay).
+Adding EN signal on $procdff$1013 ($dff) from module LoadReqSlot (D = \io_in_uop_ctrl_is_std, Q = \uop_ctrl_is_std).
+Adding EN signal on $procdff$1012 ($dff) from module LoadReqSlot (D = \io_in_uop_ctrl_is_sta, Q = \uop_ctrl_is_sta).
+Adding EN signal on $procdff$1011 ($dff) from module LoadReqSlot (D = \io_in_uop_ctrl_is_load, Q = \uop_ctrl_is_load).
+Adding EN signal on $procdff$1010 ($dff) from module LoadReqSlot (D = \io_in_uop_ctrl_csr_cmd, Q = \uop_ctrl_csr_cmd).
+Adding EN signal on $procdff$1009 ($dff) from module LoadReqSlot (D = \io_in_uop_ctrl_rf_wen, Q = \uop_ctrl_rf_wen).
+Adding EN signal on $procdff$1008 ($dff) from module LoadReqSlot (D = \io_in_uop_ctrl_fcn_dw, Q = \uop_ctrl_fcn_dw).
+Adding EN signal on $procdff$1007 ($dff) from module LoadReqSlot (D = \io_in_uop_ctrl_op_fcn, Q = \uop_ctrl_op_fcn).
+Adding EN signal on $procdff$1006 ($dff) from module LoadReqSlot (D = \io_in_uop_ctrl_imm_sel, Q = \uop_ctrl_imm_sel).
+Adding EN signal on $procdff$1005 ($dff) from module LoadReqSlot (D = \io_in_uop_ctrl_op2_sel, Q = \uop_ctrl_op2_sel).
+Adding EN signal on $procdff$1004 ($dff) from module LoadReqSlot (D = \io_in_uop_ctrl_op1_sel, Q = \uop_ctrl_op1_sel).
+Adding EN signal on $procdff$1003 ($dff) from module LoadReqSlot (D = \io_in_uop_ctrl_br_type, Q = \uop_ctrl_br_type).
+Adding EN signal on $procdff$1002 ($dff) from module LoadReqSlot (D = \io_in_uop_fu_code, Q = \uop_fu_code).
+Adding EN signal on $procdff$1001 ($dff) from module LoadReqSlot (D = \io_in_uop_pc, Q = \uop_pc).
+Adding EN signal on $procdff$1000 ($dff) from module LoadReqSlot (D = \io_in_uop_inst, Q = \uop_inst).
+Adding EN signal on $procdff$999 ($dff) from module LoadReqSlot (D = \io_in_uop_uopc, Q = \uop_uopc).
+Adding EN signal on $procdff$998 ($dff) from module LoadReqSlot (D = \io_in_uop_iw_state, Q = \uop_iw_state).
+Adding EN signal on $procdff$997 ($dff) from module LoadReqSlot (D = \io_in_uop_valid, Q = \uop_valid).
+Adding SRST signal on $procdff$996 ($dff) from module LoadReqSlot (D = $procmux$982_Y, Q = \was_killed, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$1155 ($sdff) from module LoadReqSlot (D = $procmux$982_Y, Q = \was_killed).
+Adding SRST signal on $procdff$995 ($dff) from module LoadReqSlot (D = $procmux$990_Y, Q = \valid, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$1159 ($sdff) from module LoadReqSlot (D = $procmux$990_Y, Q = \valid).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LoadReqSlot..
+Removed 79 unused cells and 79 unused wires.
+<suppressed ~80 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LoadReqSlot.
+<suppressed ~3 debug messages>
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \LoadReqSlot..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~15 debug messages>
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \LoadReqSlot.
+Performed a total of 0 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LoadReqSlot'.
+Computing hashes of 112 cells of `\LoadReqSlot'.
+Finding duplicate cells in `\LoadReqSlot'.
+Removed a total of 0 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LoadReqSlot..
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LoadReqSlot.
+
+3.9.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LoadReqSlot..
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module LoadReqSlot:
+  created 0 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LoadReqSlot.
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LoadReqSlot'.
+Computing hashes of 112 cells of `\LoadReqSlot'.
+Finding duplicate cells in `\LoadReqSlot'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \LoadReqSlot..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~15 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \LoadReqSlot.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LoadReqSlot'.
+Computing hashes of 112 cells of `\LoadReqSlot'.
+Finding duplicate cells in `\LoadReqSlot'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LoadReqSlot..
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LoadReqSlot.
+
+3.15.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LoadReqSlot..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LoadReqSlot..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LoadReqSlot..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LoadReqSlot.
+<suppressed ~8 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LoadReqSlot'.
+Computing hashes of 108 cells of `\LoadReqSlot'.
+Finding duplicate cells in `\LoadReqSlot'.
+Removed a total of 0 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LoadReqSlot..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LoadReqSlot.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LoadReqSlot'.
+Computing hashes of 108 cells of `\LoadReqSlot'.
+Finding duplicate cells in `\LoadReqSlot'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \LoadReqSlot..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~4 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \LoadReqSlot.
+Performed a total of 0 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LoadReqSlot'.
+Computing hashes of 108 cells of `\LoadReqSlot'.
+Finding duplicate cells in `\LoadReqSlot'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LoadReqSlot..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LoadReqSlot.
+
+3.20.10. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $sdffe.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $mux.
+No more expansions possible.
+<suppressed ~185 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LoadReqSlot.
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LoadReqSlot'.
+Computing hashes of 552 cells of `\LoadReqSlot'.
+Finding duplicate cells in `\LoadReqSlot'.
+Removed a total of 0 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LoadReqSlot..
+Removed 0 unused cells and 5 unused wires.
+<suppressed ~1 debug messages>
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\LoadReqSlot' to `<abc-temp-dir>/input.blif'..
+
+3.23.1.1. Executed ABC.
+Extracted 97 gates and 128 wires to a netlist network with 31 inputs and 14 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       15
+ABC RESULTS:            ANDNOT cells:       27
+ABC RESULTS:               MUX cells:       24
+ABC RESULTS:              NAND cells:        3
+ABC RESULTS:               NOR cells:        1
+ABC RESULTS:               NOT cells:        2
+ABC RESULTS:                OR cells:       16
+ABC RESULTS:        internal signals:       83
+ABC RESULTS:           input signals:       31
+ABC RESULTS:          output signals:       14
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module LoadReqSlot.
+<suppressed ~16 debug messages>
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\LoadReqSlot'.
+Computing hashes of 543 cells of `\LoadReqSlot'.
+Finding duplicate cells in `\LoadReqSlot'.
+Removed a total of 0 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LoadReqSlot..
+Removed 0 unused cells and 73 unused wires.
+<suppressed ~22 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `LoadReqSlot'. Setting top module to LoadReqSlot.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \LoadReqSlot
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \LoadReqSlot
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== LoadReqSlot ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      338 wires
+     1500 wire bits
+      259 public wires
+     1414 public wire bits
+      177 ports
+      957 port bits
+      543 cells
+       27   $_ANDNOT_
+       15   $_AND_
+      453   $_DFFE_PP_
+       24   $_MUX_
+        3   $_NAND_
+        1   $_NOR_
+        2   $_NOT_
+       16   $_OR_
+        2   $_SDFFE_PP0P_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module LoadReqSlot...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\LoadReqSlot':
+  mapped 455 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\LoadReqSlot' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 545 gates and 1468 wires to a netlist network with 922 inputs and 456 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.08 sec
+ABC: Memory =   11.38 MB. Time =     0.08 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:        8
+ABC RESULTS:           AND4_X1 cells:        2
+ABC RESULTS:         AOI211_X1 cells:        1
+ABC RESULTS:          AOI21_X1 cells:        2
+ABC RESULTS:         AOI221_X1 cells:        1
+ABC RESULTS:         AOI222_X1 cells:        1
+ABC RESULTS:          AOI22_X1 cells:        6
+ABC RESULTS:            INV_X1 cells:        2
+ABC RESULTS:           MUX2_X1 cells:      453
+ABC RESULTS:          NAND2_X1 cells:        4
+ABC RESULTS:          NAND3_X1 cells:        8
+ABC RESULTS:           NOR2_X1 cells:        1
+ABC RESULTS:          OAI21_X1 cells:        2
+ABC RESULTS:            OR2_X1 cells:        1
+ABC RESULTS:        internal signals:       90
+ABC RESULTS:           input signals:      922
+ABC RESULTS:          output signals:      456
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \LoadReqSlot..
+Removed 0 unused cells and 1922 unused wires.
+<suppressed ~457 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\LoadReqSlot'.
+
+11. Printing statistics.
+
+=== LoadReqSlot ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     1124        - wires
+     1904        - wire bits
+      178        - public wires
+      958        - public wire bits
+      177        - ports
+      957        - port bits
+      947  2944.62 cells
+        8    8.512   AND2_X1
+        2    3.192   AND4_X1
+        1     1.33   AOI211_X1
+        2    2.128   AOI21_X1
+        1    1.596   AOI221_X1
+        1    2.128   AOI222_X1
+        6     7.98   AOI22_X1
+      455  2057.51   DFF_X1
+        2    1.064   INV_X1
+      453  843.486   MUX2_X1
+        4    3.192   NAND2_X1
+        8    8.512   NAND3_X1
+        1    0.798   NOR2_X1
+        2    2.128   OAI21_X1
+        1    1.064   OR2_X1
+
+   Chip area for module '\LoadReqSlot': 2944.620000
+     of which used for sequential elements: 2057.510000 (69.87%)
+
+End of script. Logfile hash: 149722ec6f, CPU: user 0.39s system 0.02s, MEM: 40.57 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 44% 2x abc (0 sec), 9% 2x write_verilog (0 sec), ...

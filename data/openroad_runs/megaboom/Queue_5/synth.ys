@@ -1,0 +1,11 @@
+read_liberty -ignore_miss_func /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+read_verilog /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/Queue_5.v
+synth -top Queue_5 -flatten
+dfflibmap -liberty /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+abc -liberty /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+setundef -zero
+splitnets
+opt_clean -purge
+hilomap -hicell LOGIC1_X1 Z -locell LOGIC0_X1 Z
+write_verilog -noattr /workspace/nangate45_gpl_results_all/megaboom/Queue_5/synth.v
+stat -liberty /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib

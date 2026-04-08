@@ -1,0 +1,1361 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/coyote/BroadcastVoluntaryReleaseTracker/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v' to AST representation.
+Generating RTLIL representation for module `\BroadcastVoluntaryReleaseTracker'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \BroadcastVoluntaryReleaseTracker
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \BroadcastVoluntaryReleaseTracker
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:255$722'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:248$721'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:241$720'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:234$719'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:227$718'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:220$717'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:213$716'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:206$715'.
+Cleaned up 8 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 8 redundant assignments.
+Promoted 8 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~52 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:605$772'.
+     1/1: $0\io_inner_grant_bits_client_xact_id[0:0]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:598$771'.
+     1/1: $0\io_inner_grant_bits_client_xact_id[1:1]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:591$770'.
+     1/1: $0\io_inner_grant_bits_client_xact_id[2:2]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:584$769'.
+     1/1: $0\io_inner_grant_bits_client_xact_id[3:3]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:577$768'.
+     1/1: $0\io_inner_grant_bits_client_xact_id[4:4]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:570$767'.
+     1/1: $0\io_inner_grant_bits_client_xact_id[5:5]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:563$766'.
+     1/1: $0\io_inner_grant_bits_client_id[0:0]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:556$765'.
+     1/1: $0\io_inner_grant_bits_client_id[1:1]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:549$764'.
+     1/1: $0\io_outer_acquire_bits_addr_block[0:0]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:542$763'.
+     1/1: $0\io_outer_acquire_bits_addr_block[1:1]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:535$762'.
+     1/1: $0\io_outer_acquire_bits_addr_block[2:2]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:528$761'.
+     1/1: $0\io_outer_acquire_bits_addr_block[3:3]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:521$760'.
+     1/1: $0\io_outer_acquire_bits_addr_block[4:4]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:514$759'.
+     1/1: $0\io_outer_acquire_bits_addr_block[5:5]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:507$758'.
+     1/1: $0\io_outer_acquire_bits_addr_block[6:6]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:500$757'.
+     1/1: $0\io_outer_acquire_bits_addr_block[7:7]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:493$756'.
+     1/1: $0\io_outer_acquire_bits_addr_block[8:8]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:486$755'.
+     1/1: $0\io_outer_acquire_bits_addr_block[9:9]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:479$754'.
+     1/1: $0\io_outer_acquire_bits_addr_block[10:10]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:472$753'.
+     1/1: $0\io_outer_acquire_bits_addr_block[11:11]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:465$752'.
+     1/1: $0\io_outer_acquire_bits_addr_block[12:12]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:458$751'.
+     1/1: $0\io_outer_acquire_bits_addr_block[13:13]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:451$750'.
+     1/1: $0\io_outer_acquire_bits_addr_block[14:14]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:444$749'.
+     1/1: $0\io_outer_acquire_bits_addr_block[15:15]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:437$748'.
+     1/1: $0\io_outer_acquire_bits_addr_block[16:16]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:430$747'.
+     1/1: $0\io_outer_acquire_bits_addr_block[17:17]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:423$746'.
+     1/1: $0\io_outer_acquire_bits_addr_block[18:18]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:416$745'.
+     1/1: $0\io_outer_acquire_bits_addr_block[19:19]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:409$744'.
+     1/1: $0\io_outer_acquire_bits_addr_block[20:20]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:402$743'.
+     1/1: $0\io_outer_acquire_bits_addr_block[21:21]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:395$742'.
+     1/1: $0\io_outer_acquire_bits_addr_block[22:22]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:388$741'.
+     1/1: $0\io_outer_acquire_bits_addr_block[23:23]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:381$740'.
+     1/1: $0\io_outer_acquire_bits_addr_block[24:24]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:374$739'.
+     1/1: $0\io_outer_acquire_bits_addr_block[25:25]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:367$738'.
+     1/1: $0\xact_data_buffer_3[0:0]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:360$737'.
+     1/1: $0\xact_data_buffer_3[1:1]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:353$736'.
+     1/1: $0\xact_data_buffer_3[2:2]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:346$735'.
+     1/1: $0\xact_data_buffer_3[3:3]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:339$734'.
+     1/1: $0\xact_data_buffer_2[0:0]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:332$733'.
+     1/1: $0\xact_data_buffer_2[1:1]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:325$732'.
+     1/1: $0\xact_data_buffer_2[2:2]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:318$731'.
+     1/1: $0\xact_data_buffer_2[3:3]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:311$730'.
+     1/1: $0\xact_data_buffer_1[0:0]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:304$729'.
+     1/1: $0\xact_data_buffer_1[1:1]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:297$728'.
+     1/1: $0\xact_data_buffer_1[2:2]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:290$727'.
+     1/1: $0\xact_data_buffer_1[3:3]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:283$726'.
+     1/1: $0\xact_data_buffer_0[0:0]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:276$725'.
+     1/1: $0\xact_data_buffer_0[1:1]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:269$724'.
+     1/1: $0\xact_data_buffer_0[2:2]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:262$723'.
+     1/1: $0\xact_data_buffer_0[3:3]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:255$722'.
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:248$721'.
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:241$720'.
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:234$719'.
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:227$718'.
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:220$717'.
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:213$716'.
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:206$715'.
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:199$714'.
+     1/1: $0\pending_ignt[0:0]
+Creating decoders for process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:192$713'.
+     1/1: $0\state[0:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_inner_grant_bits_client_xact_id [0]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:605$772'.
+  created $dff cell `$procdff$1076' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_inner_grant_bits_client_xact_id [1]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:598$771'.
+  created $dff cell `$procdff$1077' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_inner_grant_bits_client_xact_id [2]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:591$770'.
+  created $dff cell `$procdff$1078' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_inner_grant_bits_client_xact_id [3]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:584$769'.
+  created $dff cell `$procdff$1079' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_inner_grant_bits_client_xact_id [4]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:577$768'.
+  created $dff cell `$procdff$1080' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_inner_grant_bits_client_xact_id [5]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:570$767'.
+  created $dff cell `$procdff$1081' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_inner_grant_bits_client_id [0]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:563$766'.
+  created $dff cell `$procdff$1082' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_inner_grant_bits_client_id [1]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:556$765'.
+  created $dff cell `$procdff$1083' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [0]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:549$764'.
+  created $dff cell `$procdff$1084' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [1]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:542$763'.
+  created $dff cell `$procdff$1085' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [2]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:535$762'.
+  created $dff cell `$procdff$1086' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [3]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:528$761'.
+  created $dff cell `$procdff$1087' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [4]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:521$760'.
+  created $dff cell `$procdff$1088' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [5]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:514$759'.
+  created $dff cell `$procdff$1089' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [6]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:507$758'.
+  created $dff cell `$procdff$1090' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [7]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:500$757'.
+  created $dff cell `$procdff$1091' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [8]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:493$756'.
+  created $dff cell `$procdff$1092' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [9]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:486$755'.
+  created $dff cell `$procdff$1093' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [10]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:479$754'.
+  created $dff cell `$procdff$1094' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [11]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:472$753'.
+  created $dff cell `$procdff$1095' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [12]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:465$752'.
+  created $dff cell `$procdff$1096' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [13]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:458$751'.
+  created $dff cell `$procdff$1097' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [14]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:451$750'.
+  created $dff cell `$procdff$1098' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [15]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:444$749'.
+  created $dff cell `$procdff$1099' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [16]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:437$748'.
+  created $dff cell `$procdff$1100' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [17]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:430$747'.
+  created $dff cell `$procdff$1101' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [18]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:423$746'.
+  created $dff cell `$procdff$1102' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [19]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:416$745'.
+  created $dff cell `$procdff$1103' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [20]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:409$744'.
+  created $dff cell `$procdff$1104' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [21]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:402$743'.
+  created $dff cell `$procdff$1105' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [22]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:395$742'.
+  created $dff cell `$procdff$1106' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [23]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:388$741'.
+  created $dff cell `$procdff$1107' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [24]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:381$740'.
+  created $dff cell `$procdff$1108' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\io_outer_acquire_bits_addr_block [25]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:374$739'.
+  created $dff cell `$procdff$1109' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\xact_data_buffer_3 [0]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:367$738'.
+  created $dff cell `$procdff$1110' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\xact_data_buffer_3 [1]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:360$737'.
+  created $dff cell `$procdff$1111' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\xact_data_buffer_3 [2]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:353$736'.
+  created $dff cell `$procdff$1112' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\xact_data_buffer_3 [3]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:346$735'.
+  created $dff cell `$procdff$1113' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\xact_data_buffer_2 [0]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:339$734'.
+  created $dff cell `$procdff$1114' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\xact_data_buffer_2 [1]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:332$733'.
+  created $dff cell `$procdff$1115' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\xact_data_buffer_2 [2]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:325$732'.
+  created $dff cell `$procdff$1116' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\xact_data_buffer_2 [3]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:318$731'.
+  created $dff cell `$procdff$1117' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\xact_data_buffer_1 [0]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:311$730'.
+  created $dff cell `$procdff$1118' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\xact_data_buffer_1 [1]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:304$729'.
+  created $dff cell `$procdff$1119' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\xact_data_buffer_1 [2]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:297$728'.
+  created $dff cell `$procdff$1120' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\xact_data_buffer_1 [3]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:290$727'.
+  created $dff cell `$procdff$1121' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\xact_data_buffer_0 [0]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:283$726'.
+  created $dff cell `$procdff$1122' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\xact_data_buffer_0 [1]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:276$725'.
+  created $dff cell `$procdff$1123' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\xact_data_buffer_0 [2]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:269$724'.
+  created $dff cell `$procdff$1124' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\xact_data_buffer_0 [3]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:262$723'.
+  created $dff cell `$procdff$1125' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\pending_irels [0]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:255$722'.
+  created $dff cell `$procdff$1126' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\pending_irels [1]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:248$721'.
+  created $dff cell `$procdff$1127' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\pending_irels [2]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:241$720'.
+  created $dff cell `$procdff$1128' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\pending_irels [3]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:234$719'.
+  created $dff cell `$procdff$1129' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\pending_writes [0]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:227$718'.
+  created $dff cell `$procdff$1130' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\pending_writes [1]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:220$717'.
+  created $dff cell `$procdff$1131' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\pending_writes [2]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:213$716'.
+  created $dff cell `$procdff$1132' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\pending_writes [3]' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:206$715'.
+  created $dff cell `$procdff$1133' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\pending_ignt' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:199$714'.
+  created $dff cell `$procdff$1134' with positive edge clock.
+Creating register for signal `\BroadcastVoluntaryReleaseTracker.\state' using process `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:192$713'.
+  created $dff cell `$procdff$1135' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:605$772'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:605$772'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:598$771'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:598$771'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:591$770'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:591$770'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:584$769'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:584$769'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:577$768'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:577$768'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:570$767'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:570$767'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:563$766'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:563$766'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:556$765'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:556$765'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:549$764'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:549$764'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:542$763'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:542$763'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:535$762'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:535$762'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:528$761'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:528$761'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:521$760'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:521$760'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:514$759'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:514$759'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:507$758'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:507$758'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:500$757'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:500$757'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:493$756'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:493$756'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:486$755'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:486$755'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:479$754'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:479$754'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:472$753'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:472$753'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:465$752'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:465$752'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:458$751'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:458$751'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:451$750'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:451$750'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:444$749'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:444$749'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:437$748'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:437$748'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:430$747'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:430$747'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:423$746'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:423$746'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:416$745'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:416$745'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:409$744'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:409$744'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:402$743'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:402$743'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:395$742'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:395$742'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:388$741'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:388$741'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:381$740'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:381$740'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:374$739'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:374$739'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:367$738'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:367$738'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:360$737'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:360$737'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:353$736'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:353$736'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:346$735'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:346$735'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:339$734'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:339$734'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:332$733'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:332$733'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:325$732'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:325$732'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:318$731'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:318$731'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:311$730'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:311$730'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:304$729'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:304$729'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:297$728'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:297$728'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:290$727'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:290$727'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:283$726'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:283$726'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:276$725'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:276$725'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:269$724'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:269$724'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:262$723'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:262$723'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:255$722'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:248$721'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:241$720'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:234$719'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:227$718'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:220$717'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:213$716'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:206$715'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:199$714'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:199$714'.
+Found and cleaned up 1 empty switch in `\BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:192$713'.
+Removing empty process `BroadcastVoluntaryReleaseTracker.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:192$713'.
+Cleaned up 52 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module BroadcastVoluntaryReleaseTracker.
+<suppressed ~21 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module BroadcastVoluntaryReleaseTracker.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \BroadcastVoluntaryReleaseTracker..
+Removed 11 unused cells and 314 unused wires.
+<suppressed ~26 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module BroadcastVoluntaryReleaseTracker...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module BroadcastVoluntaryReleaseTracker.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 294 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 271 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 260 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 254 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 251 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 245 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 241 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+<suppressed ~159 debug messages>
+Removed a total of 53 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \BroadcastVoluntaryReleaseTracker..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:660$817.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:656$814.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:652$812.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:648$809.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:644$806.
+Removed 5 multiplexer ports.
+<suppressed ~138 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \BroadcastVoluntaryReleaseTracker.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 236 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 235 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \BroadcastVoluntaryReleaseTracker..
+Removed 0 unused cells and 6 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module BroadcastVoluntaryReleaseTracker.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \BroadcastVoluntaryReleaseTracker..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~135 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \BroadcastVoluntaryReleaseTracker.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 235 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \BroadcastVoluntaryReleaseTracker..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module BroadcastVoluntaryReleaseTracker.
+
+3.7.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \BroadcastVoluntaryReleaseTracker..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module BroadcastVoluntaryReleaseTracker.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 235 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \BroadcastVoluntaryReleaseTracker..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~135 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \BroadcastVoluntaryReleaseTracker.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 235 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$1090 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [6], Q = \io_outer_acquire_bits_addr_block [6]).
+Adding EN signal on $procdff$1091 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [7], Q = \io_outer_acquire_bits_addr_block [7]).
+Adding EN signal on $procdff$1092 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [8], Q = \io_outer_acquire_bits_addr_block [8]).
+Adding EN signal on $procdff$1093 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [9], Q = \io_outer_acquire_bits_addr_block [9]).
+Adding EN signal on $procdff$1094 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [10], Q = \io_outer_acquire_bits_addr_block [10]).
+Adding EN signal on $procdff$1079 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_client_xact_id [3], Q = \io_inner_grant_bits_client_xact_id [3]).
+Adding EN signal on $procdff$1095 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [11], Q = \io_outer_acquire_bits_addr_block [11]).
+Adding EN signal on $procdff$1080 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_client_xact_id [4], Q = \io_inner_grant_bits_client_xact_id [4]).
+Adding EN signal on $procdff$1096 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [12], Q = \io_outer_acquire_bits_addr_block [12]).
+Adding EN signal on $procdff$1081 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_client_xact_id [5], Q = \io_inner_grant_bits_client_xact_id [5]).
+Adding SRST signal on $procdff$1131 ($dff) from module BroadcastVoluntaryReleaseTracker (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:677$835_Y [1], Q = \pending_writes [1], rval = 1'0).
+Adding SRST signal on $procdff$1130 ($dff) from module BroadcastVoluntaryReleaseTracker (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:677$835_Y [0], Q = \pending_writes [0], rval = 1'0).
+Adding EN signal on $procdff$1135 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \N18, Q = \state).
+Adding SRST signal on $auto$ff.cc:337:slice$1148 ($dffe) from module BroadcastVoluntaryReleaseTracker (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:663$820_Y, Q = \state, rval = 1'0).
+Adding SRST signal on $procdff$1129 ($dff) from module BroadcastVoluntaryReleaseTracker (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:681$839_Y [3], Q = \pending_irels [3], rval = 1'0).
+Adding EN signal on $procdff$1125 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_data [3], Q = \xact_data_buffer_0 [3]).
+Adding EN signal on $procdff$1124 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_data [2], Q = \xact_data_buffer_0 [2]).
+Adding SRST signal on $procdff$1128 ($dff) from module BroadcastVoluntaryReleaseTracker (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:681$839_Y [2], Q = \pending_irels [2], rval = 1'0).
+Adding SRST signal on $procdff$1127 ($dff) from module BroadcastVoluntaryReleaseTracker (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:681$839_Y [1], Q = \pending_irels [1], rval = 1'0).
+Adding SRST signal on $procdff$1126 ($dff) from module BroadcastVoluntaryReleaseTracker (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:681$839_Y [0], Q = \pending_irels [0], rval = 1'0).
+Adding EN signal on $procdff$1097 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [13], Q = \io_outer_acquire_bits_addr_block [13]).
+Adding EN signal on $procdff$1076 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_client_xact_id [0], Q = \io_inner_grant_bits_client_xact_id [0]).
+Adding EN signal on $procdff$1082 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_client_id [0], Q = \io_inner_grant_bits_client_id [0]).
+Adding EN signal on $procdff$1098 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [14], Q = \io_outer_acquire_bits_addr_block [14]).
+Adding EN signal on $procdff$1099 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [15], Q = \io_outer_acquire_bits_addr_block [15]).
+Adding EN signal on $procdff$1100 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [16], Q = \io_outer_acquire_bits_addr_block [16]).
+Adding EN signal on $procdff$1101 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [17], Q = \io_outer_acquire_bits_addr_block [17]).
+Adding SRST signal on $procdff$1132 ($dff) from module BroadcastVoluntaryReleaseTracker (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:677$835_Y [2], Q = \pending_writes [2], rval = 1'0).
+Adding SRST signal on $procdff$1133 ($dff) from module BroadcastVoluntaryReleaseTracker (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:677$835_Y [3], Q = \pending_writes [3], rval = 1'0).
+Adding EN signal on $procdff$1134 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \N23, Q = \pending_ignt).
+Adding SRST signal on $auto$ff.cc:337:slice$1175 ($dffe) from module BroadcastVoluntaryReleaseTracker (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:674$831_Y, Q = \pending_ignt, rval = 1'0).
+Adding EN signal on $procdff$1077 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_client_xact_id [1], Q = \io_inner_grant_bits_client_xact_id [1]).
+Adding EN signal on $procdff$1083 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_client_id [1], Q = \io_inner_grant_bits_client_id [1]).
+Adding EN signal on $procdff$1102 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [18], Q = \io_outer_acquire_bits_addr_block [18]).
+Adding EN signal on $procdff$1103 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [19], Q = \io_outer_acquire_bits_addr_block [19]).
+Adding EN signal on $procdff$1084 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [0], Q = \io_outer_acquire_bits_addr_block [0]).
+Adding EN signal on $procdff$1085 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [1], Q = \io_outer_acquire_bits_addr_block [1]).
+Adding EN signal on $procdff$1086 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [2], Q = \io_outer_acquire_bits_addr_block [2]).
+Adding EN signal on $procdff$1087 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [3], Q = \io_outer_acquire_bits_addr_block [3]).
+Adding EN signal on $procdff$1104 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [20], Q = \io_outer_acquire_bits_addr_block [20]).
+Adding EN signal on $procdff$1105 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [21], Q = \io_outer_acquire_bits_addr_block [21]).
+Adding EN signal on $procdff$1078 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_client_xact_id [2], Q = \io_inner_grant_bits_client_xact_id [2]).
+Adding EN signal on $procdff$1088 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [4], Q = \io_outer_acquire_bits_addr_block [4]).
+Adding EN signal on $procdff$1106 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [22], Q = \io_outer_acquire_bits_addr_block [22]).
+Adding EN signal on $procdff$1107 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [23], Q = \io_outer_acquire_bits_addr_block [23]).
+Adding EN signal on $procdff$1108 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [24], Q = \io_outer_acquire_bits_addr_block [24]).
+Adding EN signal on $procdff$1109 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [25], Q = \io_outer_acquire_bits_addr_block [25]).
+Adding EN signal on $procdff$1089 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_addr_block [5], Q = \io_outer_acquire_bits_addr_block [5]).
+Adding EN signal on $procdff$1110 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_data [0], Q = \xact_data_buffer_3 [0]).
+Adding EN signal on $procdff$1111 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_data [1], Q = \xact_data_buffer_3 [1]).
+Adding EN signal on $procdff$1123 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_data [1], Q = \xact_data_buffer_0 [1]).
+Adding EN signal on $procdff$1122 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_data [0], Q = \xact_data_buffer_0 [0]).
+Adding EN signal on $procdff$1121 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_data [3], Q = \xact_data_buffer_1 [3]).
+Adding EN signal on $procdff$1120 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_data [2], Q = \xact_data_buffer_1 [2]).
+Adding EN signal on $procdff$1119 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_data [1], Q = \xact_data_buffer_1 [1]).
+Adding EN signal on $procdff$1118 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_data [0], Q = \xact_data_buffer_1 [0]).
+Adding EN signal on $procdff$1117 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_data [3], Q = \xact_data_buffer_2 [3]).
+Adding EN signal on $procdff$1116 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_data [2], Q = \xact_data_buffer_2 [2]).
+Adding EN signal on $procdff$1115 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_data [1], Q = \xact_data_buffer_2 [1]).
+Adding EN signal on $procdff$1114 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_data [0], Q = \xact_data_buffer_2 [0]).
+Adding EN signal on $procdff$1113 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_data [3], Q = \xact_data_buffer_3 [3]).
+Adding EN signal on $procdff$1112 ($dff) from module BroadcastVoluntaryReleaseTracker (D = \io_inner_release_bits_data [2], Q = \xact_data_buffer_3 [2]).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \BroadcastVoluntaryReleaseTracker..
+Removed 58 unused cells and 64 unused wires.
+<suppressed ~69 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module BroadcastVoluntaryReleaseTracker.
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \BroadcastVoluntaryReleaseTracker..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \BroadcastVoluntaryReleaseTracker.
+Performed a total of 0 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 182 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 179 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+<suppressed ~9 debug messages>
+Removed a total of 3 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \BroadcastVoluntaryReleaseTracker..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module BroadcastVoluntaryReleaseTracker.
+
+3.9.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \BroadcastVoluntaryReleaseTracker..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+3.9.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \BroadcastVoluntaryReleaseTracker.
+Performed a total of 0 changes.
+
+3.9.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 179 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+Removed a total of 0 cells.
+
+3.9.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \BroadcastVoluntaryReleaseTracker..
+
+3.9.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module BroadcastVoluntaryReleaseTracker.
+
+3.9.23. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 3 bits (of 4) from port A of cell BroadcastVoluntaryReleaseTracker.$shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:186$708 ($shl).
+Removed top 3 bits (of 4) from port A of cell BroadcastVoluntaryReleaseTracker.$shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:190$712 ($shl).
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \BroadcastVoluntaryReleaseTracker..
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module BroadcastVoluntaryReleaseTracker:
+  creating $macc model for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:642$804 ($sub).
+  creating $macc model for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:638$800 ($sub).
+  creating $alu model for $macc $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:638$800.
+  creating $alu model for $macc $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:642$804.
+  creating $alu cell for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:642$804: $auto$alumacc.cc:512:replace_alu$1208
+  creating $alu cell for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/BroadcastVoluntaryReleaseTracker.v:638$800: $auto$alumacc.cc:512:replace_alu$1211
+  created 2 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module BroadcastVoluntaryReleaseTracker.
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 179 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \BroadcastVoluntaryReleaseTracker..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \BroadcastVoluntaryReleaseTracker.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 179 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \BroadcastVoluntaryReleaseTracker..
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module BroadcastVoluntaryReleaseTracker.
+
+3.15.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \BroadcastVoluntaryReleaseTracker..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \BroadcastVoluntaryReleaseTracker..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \BroadcastVoluntaryReleaseTracker..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module BroadcastVoluntaryReleaseTracker.
+<suppressed ~8 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 176 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+Removed a total of 0 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \BroadcastVoluntaryReleaseTracker..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module BroadcastVoluntaryReleaseTracker.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 176 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \BroadcastVoluntaryReleaseTracker..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~12 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \BroadcastVoluntaryReleaseTracker.
+Performed a total of 0 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 176 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \BroadcastVoluntaryReleaseTracker..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module BroadcastVoluntaryReleaseTracker.
+
+3.20.10. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using template $paramod$1d1e68f77481583066c6d429218f48ea9d5739b3\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $sdffce.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $reduce_or.
+Using template $paramod$constmap:574a95964644c704a7e64c257267b27c2c48aa52$paramod$77562a466236eb4a6d905351a0995599b75075cb\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using extmapper simplemap for cells of type $xor.
+No more expansions possible.
+<suppressed ~552 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module BroadcastVoluntaryReleaseTracker.
+<suppressed ~46 debug messages>
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 206 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 202 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \BroadcastVoluntaryReleaseTracker..
+Removed 0 unused cells and 104 unused wires.
+<suppressed ~1 debug messages>
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\BroadcastVoluntaryReleaseTracker' to `<abc-temp-dir>/input.blif'..
+
+3.23.1.1. Executed ABC.
+Extracted 142 gates and 180 wires to a netlist network with 37 inputs and 29 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        4
+ABC RESULTS:            ANDNOT cells:       45
+ABC RESULTS:               MUX cells:       20
+ABC RESULTS:              NAND cells:        7
+ABC RESULTS:               NOR cells:        1
+ABC RESULTS:               NOT cells:        9
+ABC RESULTS:                OR cells:       25
+ABC RESULTS:             ORNOT cells:        8
+ABC RESULTS:        internal signals:      114
+ABC RESULTS:           input signals:       37
+ABC RESULTS:          output signals:       29
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module BroadcastVoluntaryReleaseTracker.
+<suppressed ~4 debug messages>
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 179 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+Computing hashes of 176 cells of `\BroadcastVoluntaryReleaseTracker'.
+Finding duplicate cells in `\BroadcastVoluntaryReleaseTracker'.
+<suppressed ~9 debug messages>
+Removed a total of 3 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \BroadcastVoluntaryReleaseTracker..
+Removed 0 unused cells and 177 unused wires.
+<suppressed ~109 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `BroadcastVoluntaryReleaseTracker'. Setting top module to BroadcastVoluntaryReleaseTracker.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \BroadcastVoluntaryReleaseTracker
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \BroadcastVoluntaryReleaseTracker
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== BroadcastVoluntaryReleaseTracker ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      181 wires
+      377 wire bits
+       84 public wires
+      280 public wire bits
+       55 ports
+      224 port bits
+      176 cells
+       44   $_ANDNOT_
+        4   $_AND_
+       50   $_DFFE_PP_
+       20   $_MUX_
+        7   $_NAND_
+        1   $_NOR_
+        9   $_NOT_
+        8   $_ORNOT_
+       23   $_OR_
+        2   $_SDFFCE_PP0P_
+        8   $_SDFF_PP0_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module BroadcastVoluntaryReleaseTracker...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\BroadcastVoluntaryReleaseTracker':
+  mapped 60 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\BroadcastVoluntaryReleaseTracker' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 178 gates and 289 wires to a netlist network with 110 inputs and 70 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.08 sec
+ABC: Memory =   11.38 MB. Time =     0.08 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:        4
+ABC RESULTS:           AND3_X1 cells:        1
+ABC RESULTS:           AND4_X1 cells:        3
+ABC RESULTS:         AOI211_X1 cells:        4
+ABC RESULTS:          AOI21_X1 cells:        3
+ABC RESULTS:          AOI22_X1 cells:       12
+ABC RESULTS:            INV_X1 cells:       12
+ABC RESULTS:           MUX2_X1 cells:       50
+ABC RESULTS:          NAND2_X1 cells:        6
+ABC RESULTS:          NAND3_X1 cells:        5
+ABC RESULTS:          NAND4_X1 cells:        5
+ABC RESULTS:           NOR2_X1 cells:        3
+ABC RESULTS:           NOR4_X1 cells:        8
+ABC RESULTS:         OAI211_X1 cells:        1
+ABC RESULTS:          OAI21_X1 cells:        1
+ABC RESULTS:          OAI22_X1 cells:        1
+ABC RESULTS:          OAI33_X1 cells:        4
+ABC RESULTS:            OR2_X1 cells:        2
+ABC RESULTS:            OR4_X1 cells:        1
+ABC RESULTS:        internal signals:      109
+ABC RESULTS:           input signals:      110
+ABC RESULTS:          output signals:       70
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \BroadcastVoluntaryReleaseTracker..
+Removed 0 unused cells and 310 unused wires.
+<suppressed ~31 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\BroadcastVoluntaryReleaseTracker'.
+
+11. Printing statistics.
+
+=== BroadcastVoluntaryReleaseTracker ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      302        - wires
+      471        - wire bits
+       81        - public wires
+      250        - public wire bits
+       55        - ports
+      224        - port bits
+      231  474.278 cells
+        4    4.256   AND2_X1
+        1     1.33   AND3_X1
+        3    4.788   AND4_X1
+        4     5.32   AOI211_X1
+        3    3.192   AOI21_X1
+       12    15.96   AOI22_X1
+       60   271.32   DFF_X1
+       12    6.384   INV_X1
+       24   12.768   LOGIC0_X1
+       21   11.172   LOGIC1_X1
+       50     93.1   MUX2_X1
+        6    4.788   NAND2_X1
+        5     5.32   NAND3_X1
+        5     6.65   NAND4_X1
+        3    2.394   NOR2_X1
+        8    10.64   NOR4_X1
+        1     1.33   OAI211_X1
+        1    1.064   OAI21_X1
+        1     1.33   OAI22_X1
+        4    7.448   OAI33_X1
+        2    2.128   OR2_X1
+        1    1.596   OR4_X1
+
+   Chip area for module '\BroadcastVoluntaryReleaseTracker': 474.278000
+     of which used for sequential elements: 271.320000 (57.21%)
+
+End of script. Logfile hash: 8371bf75b0, CPU: user 0.28s system 0.02s, MEM: 38.77 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 46% 2x abc (0 sec), 9% 2x stat (0 sec), ...

@@ -1,0 +1,1851 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/megaboom/DivSqrtRecF64_mulAddZ31/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v' to AST representation.
+Generating RTLIL representation for module `\DivSqrtRecF64_mulAddZ31'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \DivSqrtRecF64_mulAddZ31
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \DivSqrtRecF64_mulAddZ31
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 32 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498 in module DivSqrtRecF64_mulAddZ31.
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 2 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~83 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+     1/51: $0\isZeroRemT_E[0:0]
+     2/51: $0\isNegRemT_E[0:0]
+     3/51: $0\extraT_E[0:0]
+     4/51: $0\sigT_E[52:0]
+     5/51: $0\E_E_div[0:0]
+     6/51: $0\u_C_sqrt[30:0]
+     7/51: $0\sigXN_C[57:0]
+     8/51: $0\sqrSigma1_C[32:0]
+     9/51: $0\sigX1_B[57:0]
+    10/51: $0\ESqrR1_B_sqrt[31:0]
+    11/51: $0\ER1_B_sqrt[16:0]
+    12/51: $0\nextMulAdd9B_A[8:0]
+    13/51: $0\partNegSigma0_A[20:0]
+    14/51: $0\fractR0_A[8:0]
+    15/51: $0\cycleNum_E[2:0]
+    16/51: $0\cycleNum_C[2:0]
+    17/51: $0\cycleNum_B[3:0]
+    18/51: $0\cycleNum_A[2:0]
+    19/51: $0\fractB_other_PC[50:0]
+    20/51: $0\fractA_0_PC[0:0]
+    21/51: $0\exp_PC[13:0]
+    22/51: $0\roundingMode_PC[1:0]
+    23/51: $0\fractB_51_PC[0:0]
+    24/51: $0\specialCodeB_PC[2:0]
+    25/51: $0\fractA_51_PC[0:0]
+    26/51: $0\specialCodeA_PC[2:0]
+    27/51: $0\sign_PC[0:0]
+    28/51: $0\sqrtOp_PC[0:0]
+    29/51: $0\valid_PC[0:0]
+    30/51: $0\fractB_other_PB[50:0]
+    31/51: $0\fractA_0_PB[0:0]
+    32/51: $0\exp_PB[13:0]
+    33/51: $0\roundingMode_PB[1:0]
+    34/51: $0\fractB_51_PB[0:0]
+    35/51: $0\specialCodeB_PB[2:0]
+    36/51: $0\fractA_51_PB[0:0]
+    37/51: $0\specialCodeA_PB[2:0]
+    38/51: $0\sign_PB[0:0]
+    39/51: $0\sqrtOp_PB[0:0]
+    40/51: $0\valid_PB[0:0]
+    41/51: $0\fractA_other_PA[50:0]
+    42/51: $0\fractB_other_PA[50:0]
+    43/51: $0\exp_PA[13:0]
+    44/51: $0\fractA_51_PA[0:0]
+    45/51: $0\specialCodeA_PA[2:0]
+    46/51: $0\roundingMode_PA[1:0]
+    47/51: $0\fractB_51_PA[0:0]
+    48/51: $0\specialCodeB_PA[2:0]
+    49/51: $0\sign_PA[0:0]
+    50/51: $0\sqrtOp_PA[0:0]
+    51/51: $0\valid_PA[0:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\valid_PA' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1697' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\sqrtOp_PA' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1698' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\sign_PA' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1699' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\specialCodeB_PA' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1700' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\fractB_51_PA' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1701' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\roundingMode_PA' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1702' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\specialCodeA_PA' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1703' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\fractA_51_PA' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1704' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\exp_PA' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1705' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\fractB_other_PA' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1706' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\fractA_other_PA' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1707' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\valid_PB' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1708' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\sqrtOp_PB' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1709' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\sign_PB' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1710' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\specialCodeA_PB' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1711' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\fractA_51_PB' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1712' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\specialCodeB_PB' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1713' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\fractB_51_PB' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1714' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\roundingMode_PB' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1715' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\exp_PB' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1716' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\fractA_0_PB' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1717' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\fractB_other_PB' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1718' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\valid_PC' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1719' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\sqrtOp_PC' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1720' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\sign_PC' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1721' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\specialCodeA_PC' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1722' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\fractA_51_PC' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1723' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\specialCodeB_PC' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1724' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\fractB_51_PC' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1725' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\roundingMode_PC' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1726' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\exp_PC' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1727' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\fractA_0_PC' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1728' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\fractB_other_PC' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1729' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\cycleNum_A' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1730' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\cycleNum_B' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1731' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\cycleNum_C' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1732' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\cycleNum_E' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1733' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\fractR0_A' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1734' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\hiSqrR0_A_sqrt' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1735' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\partNegSigma0_A' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1736' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\nextMulAdd9A_A' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1737' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\nextMulAdd9B_A' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1738' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\ER1_B_sqrt' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1739' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\ESqrR1_B_sqrt' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1740' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\sigX1_B' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1741' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\sqrSigma1_C' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1742' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\sigXN_C' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1743' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\u_C_sqrt' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1744' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\E_E_div' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1745' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\sigT_E' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1746' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\extraT_E' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1747' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\isNegRemT_E' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1748' with positive edge clock.
+Creating register for signal `\DivSqrtRecF64_mulAddZ31.\isZeroRemT_E' using process `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+  created $dff cell `$procdff$1749' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 83 empty switches in `\DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+Removing empty process `DivSqrtRecF64_mulAddZ31.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2543$1498'.
+Cleaned up 83 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DivSqrtRecF64_mulAddZ31.
+<suppressed ~134 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DivSqrtRecF64_mulAddZ31.
+<suppressed ~1 debug messages>
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DivSqrtRecF64_mulAddZ31..
+Removed 80 unused cells and 1063 unused wires.
+<suppressed ~218 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module DivSqrtRecF64_mulAddZ31...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DivSqrtRecF64_mulAddZ31.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 804 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+Removed a total of 0 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DivSqrtRecF64_mulAddZ31..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~388 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DivSqrtRecF64_mulAddZ31.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 804 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 801 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+<suppressed ~9 debug messages>
+Removed a total of 3 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DivSqrtRecF64_mulAddZ31..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DivSqrtRecF64_mulAddZ31.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DivSqrtRecF64_mulAddZ31..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~394 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DivSqrtRecF64_mulAddZ31.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 801 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DivSqrtRecF64_mulAddZ31..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DivSqrtRecF64_mulAddZ31.
+
+3.7.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DivSqrtRecF64_mulAddZ31..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DivSqrtRecF64_mulAddZ31.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 801 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DivSqrtRecF64_mulAddZ31..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~394 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DivSqrtRecF64_mulAddZ31.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 801 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$1706 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \io_b [50:0], Q = \fractB_other_PA).
+Adding EN signal on $procdff$1705 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1671_Y, Q = \exp_PA).
+Adding SRST signal on $auto$ff.cc:337:slice$1751 ($dffe) from module DivSqrtRecF64_mulAddZ31 (D = \_T_241 [13:12], Q = \exp_PA [13:12], rval = 2'00).
+Adding EN signal on $procdff$1704 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \io_a [51], Q = \fractA_51_PA).
+Adding EN signal on $procdff$1703 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \io_a [63:61], Q = \specialCodeA_PA).
+Adding EN signal on $procdff$1702 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \io_roundingMode, Q = \roundingMode_PA).
+Adding EN signal on $procdff$1701 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \io_b [51], Q = \fractB_51_PA).
+Adding EN signal on $procdff$1700 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \io_b [63:61], Q = \specialCodeB_PA).
+Adding EN signal on $procdff$1699 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1600_Y, Q = \sign_PA).
+Adding EN signal on $procdff$1698 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \io_sqrtOp, Q = \sqrtOp_PA).
+Adding SRST signal on $procdff$1697 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1692_Y, Q = \valid_PA, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$1761 ($sdff) from module DivSqrtRecF64_mulAddZ31 (D = \entering_PA, Q = \valid_PA).
+Adding EN signal on $procdff$1749 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \_T_1058, Q = \isZeroRemT_E).
+Adding EN signal on $procdff$1748 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1502_Y, Q = \isNegRemT_E).
+Adding EN signal on $procdff$1747 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \sigT_C1 [0], Q = \extraT_E).
+Adding EN signal on $procdff$1746 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \sigT_C1 [53:1], Q = \sigT_E).
+Adding EN signal on $procdff$1745 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \E_C1_div, Q = \E_E_div).
+Adding EN signal on $procdff$1744 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \io_mulAddResult_3 [103:73], Q = \u_C_sqrt).
+Adding EN signal on $procdff$1743 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \io_mulAddResult_3 [104:47], Q = \sigXN_C).
+Adding EN signal on $procdff$1742 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \io_mulAddResult_3 [79:47], Q = \sqrSigma1_C).
+Adding EN signal on $procdff$1741 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \io_mulAddResult_3 [104:47], Q = \sigX1_B).
+Adding EN signal on $procdff$1740 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \io_mulAddResult_3 [103:72], Q = \ESqrR1_B_sqrt).
+Adding EN signal on $procdff$1739 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \ER1_A1_sqrt, Q = \ER1_B_sqrt).
+Adding EN signal on $procdff$1738 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \_T_877, Q = \nextMulAdd9B_A).
+Adding EN signal on $procdff$1737 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \_T_856 [8:0], Q = \nextMulAdd9A_A).
+Adding EN signal on $procdff$1736 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \_T_833 [20:0], Q = \partNegSigma0_A).
+Adding SRST signal on $auto$ff.cc:337:slice$1776 ($dffe) from module DivSqrtRecF64_mulAddZ31 (D = { \_T_800 [2:0] \_T_793 [17:16] }, Q = \partNegSigma0_A [20:16], rval = 5'00000).
+Adding EN signal on $procdff$1735 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \sqrR0_A5_sqrt [19:10], Q = \hiSqrR0_A_sqrt).
+Adding EN signal on $procdff$1734 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \_T_829, Q = \fractR0_A).
+Adding SRST signal on $procdff$1708 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1661_Y, Q = \valid_PB, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$1781 ($sdff) from module DivSqrtRecF64_mulAddZ31 (D = \entering_PB, Q = \valid_PB).
+Adding SRST signal on $procdff$1733 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1536_Y, Q = \cycleNum_E, rval = 3'000).
+Adding EN signal on $auto$ff.cc:337:slice$1783 ($sdff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1534_Y, Q = \cycleNum_E).
+Adding SRST signal on $procdff$1732 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1547_Y, Q = \cycleNum_C, rval = 3'000).
+Adding EN signal on $auto$ff.cc:337:slice$1785 ($sdff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1545_Y, Q = \cycleNum_C).
+Adding SRST signal on $procdff$1731 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1558_Y, Q = \cycleNum_B, rval = 4'0000).
+Adding EN signal on $auto$ff.cc:337:slice$1787 ($sdff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1556_Y, Q = \cycleNum_B).
+Adding SRST signal on $procdff$1730 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1563_Y, Q = \cycleNum_A, rval = 3'000).
+Adding EN signal on $auto$ff.cc:337:slice$1789 ($sdff) from module DivSqrtRecF64_mulAddZ31 (D = \_T_410, Q = \cycleNum_A).
+Adding EN signal on $procdff$1729 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \fractB_other_PB, Q = \fractB_other_PC).
+Adding EN signal on $procdff$1728 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \fractA_0_PB, Q = \fractA_0_PC).
+Adding EN signal on $procdff$1727 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \exp_PB, Q = \exp_PC).
+Adding EN signal on $procdff$1726 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1575_Y, Q = \roundingMode_PC).
+Adding EN signal on $procdff$1725 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1580_Y, Q = \fractB_51_PC).
+Adding EN signal on $procdff$1724 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1585_Y, Q = \specialCodeB_PC).
+Adding EN signal on $procdff$1723 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1590_Y, Q = \fractA_51_PC).
+Adding EN signal on $procdff$1722 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1595_Y, Q = \specialCodeA_PC).
+Adding EN signal on $procdff$1721 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1603_Y, Q = \sign_PC).
+Adding EN signal on $procdff$1720 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1608_Y, Q = \sqrtOp_PC).
+Adding SRST signal on $procdff$1719 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1612_Y, Q = \valid_PC, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$1801 ($sdff) from module DivSqrtRecF64_mulAddZ31 (D = \entering_PC, Q = \valid_PC).
+Adding EN signal on $procdff$1718 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \fractB_other_PA, Q = \fractB_other_PB).
+Adding EN signal on $procdff$1717 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \fractA_other_PA [0], Q = \fractA_0_PB).
+Adding EN signal on $procdff$1716 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \exp_PA, Q = \exp_PB).
+Adding EN signal on $procdff$1715 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1624_Y, Q = \roundingMode_PB).
+Adding EN signal on $procdff$1714 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1629_Y, Q = \fractB_51_PB).
+Adding EN signal on $procdff$1713 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1634_Y, Q = \specialCodeB_PB).
+Adding EN signal on $procdff$1712 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1639_Y, Q = \fractA_51_PB).
+Adding EN signal on $procdff$1711 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1644_Y, Q = \specialCodeA_PB).
+Adding EN signal on $procdff$1710 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1652_Y, Q = \sign_PB).
+Adding EN signal on $procdff$1709 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = $procmux$1657_Y, Q = \sqrtOp_PB).
+Adding EN signal on $procdff$1707 ($dff) from module DivSqrtRecF64_mulAddZ31 (D = \io_a [50:0], Q = \fractA_other_PA).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DivSqrtRecF64_mulAddZ31..
+Removed 60 unused cells and 60 unused wires.
+<suppressed ~63 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DivSqrtRecF64_mulAddZ31.
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DivSqrtRecF64_mulAddZ31..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~290 debug messages>
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DivSqrtRecF64_mulAddZ31.
+Performed a total of 0 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 743 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+Removed a total of 0 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DivSqrtRecF64_mulAddZ31..
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DivSqrtRecF64_mulAddZ31.
+
+3.9.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 2 bits (of 14) from port A of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1366$784 ($add).
+Removed top 1 bits (of 15) from port Y of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1366$784 ($add).
+Removed top 12 bits (of 14) from port B of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1495$895 ($add).
+Removed top 1 bits (of 15) from port Y of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1495$895 ($add).
+Removed top 1 bits (of 3) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1524$917 ($or).
+Removed top 2 bits (of 3) from port B of cell DivSqrtRecF64_mulAddZ31.$sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1526$919 ($sub).
+Removed top 1 bits (of 4) from port Y of cell DivSqrtRecF64_mulAddZ31.$sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1526$919 ($sub).
+Removed top 1 bits (of 3) from port B of cell DivSqrtRecF64_mulAddZ31.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1535$927 ($eq).
+Removed top 1 bits (of 3) from port B of cell DivSqrtRecF64_mulAddZ31.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1536$928 ($eq).
+Removed top 2 bits (of 3) from port B of cell DivSqrtRecF64_mulAddZ31.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1537$929 ($eq).
+Removed top 3 bits (of 4) from port B of cell DivSqrtRecF64_mulAddZ31.$sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1547$939 ($sub).
+Removed top 1 bits (of 5) from port Y of cell DivSqrtRecF64_mulAddZ31.$sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1547$939 ($sub).
+Removed top 1 bits (of 4) from port B of cell DivSqrtRecF64_mulAddZ31.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1554$945 ($eq).
+Removed top 1 bits (of 4) from port B of cell DivSqrtRecF64_mulAddZ31.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1555$946 ($eq).
+Removed top 1 bits (of 4) from port B of cell DivSqrtRecF64_mulAddZ31.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1556$947 ($eq).
+Removed top 1 bits (of 4) from port B of cell DivSqrtRecF64_mulAddZ31.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1557$948 ($eq).
+Removed top 2 bits (of 4) from port B of cell DivSqrtRecF64_mulAddZ31.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1558$949 ($eq).
+Removed top 2 bits (of 4) from port B of cell DivSqrtRecF64_mulAddZ31.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1559$950 ($eq).
+Removed top 3 bits (of 4) from port B of cell DivSqrtRecF64_mulAddZ31.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1560$951 ($eq).
+Removed top 2 bits (of 3) from port B of cell DivSqrtRecF64_mulAddZ31.$sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1583$974 ($sub).
+Removed top 1 bits (of 4) from port Y of cell DivSqrtRecF64_mulAddZ31.$sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1583$974 ($sub).
+Removed top 1 bits (of 3) from port B of cell DivSqrtRecF64_mulAddZ31.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1590$980 ($eq).
+Removed top 1 bits (of 3) from port B of cell DivSqrtRecF64_mulAddZ31.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1591$981 ($eq).
+Removed top 2 bits (of 3) from port B of cell DivSqrtRecF64_mulAddZ31.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1592$982 ($eq).
+Removed top 2 bits (of 3) from port B of cell DivSqrtRecF64_mulAddZ31.$sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1602$992 ($sub).
+Removed top 1 bits (of 4) from port Y of cell DivSqrtRecF64_mulAddZ31.$sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1602$992 ($sub).
+Removed top 1 bits (of 3) from port B of cell DivSqrtRecF64_mulAddZ31.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1607$996 ($eq).
+Removed top 1 bits (of 3) from port B of cell DivSqrtRecF64_mulAddZ31.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1608$997 ($eq).
+Removed top 2 bits (of 3) from port B of cell DivSqrtRecF64_mulAddZ31.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1609$998 ($eq).
+Removed top 3 bits (of 52) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1612$1001 ($mux).
+Removed top 2 bits (of 3) from port B of cell DivSqrtRecF64_mulAddZ31.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1616$1004 ($eq).
+Removed top 1 bits (of 3) from port B of cell DivSqrtRecF64_mulAddZ31.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1618$1006 ($eq).
+Removed top 1 bits (of 3) from port B of cell DivSqrtRecF64_mulAddZ31.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1620$1008 ($eq).
+Removed top 1 bits (of 9) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1635$1023 ($mux).
+Removed top 1 bits (of 9) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1636$1024 ($or).
+Removed top 1 bits (of 9) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1637$1025 ($mux).
+Removed top 1 bits (of 9) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1638$1026 ($or).
+Removed top 1 bits (of 9) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1639$1027 ($mux).
+Removed top 1 bits (of 9) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1640$1028 ($or).
+Removed top 1 bits (of 9) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1641$1029 ($mux).
+Removed top 1 bits (of 9) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1642$1030 ($or).
+Removed top 1 bits (of 9) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1643$1031 ($mux).
+Removed top 1 bits (of 9) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1644$1032 ($or).
+Removed top 7 bits (of 12) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1645$1033 ($mux).
+Removed top 2 bits (of 12) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1646$1034 ($mux).
+Removed top 7 bits (of 12) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1647$1035 ($or).
+Removed top 2 bits (of 12) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1647$1035 ($or).
+Removed top 2 bits (of 12) from port Y of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1647$1035 ($or).
+Removed top 1 bits (of 12) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1648$1036 ($mux).
+Removed top 2 bits (of 12) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1649$1037 ($or).
+Removed top 1 bits (of 12) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1649$1037 ($or).
+Removed top 1 bits (of 12) from port Y of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1649$1037 ($or).
+Removed top 1 bits (of 12) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1651$1039 ($or).
+Removed top 1 bits (of 52) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1660$1048 ($mux).
+Removed top 1 bits (of 9) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1671$1058 ($mux).
+Removed top 1 bits (of 9) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1672$1059 ($or).
+Removed top 1 bits (of 9) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1675$1062 ($mux).
+Removed top 1 bits (of 9) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1676$1063 ($or).
+Removed top 4 bits (of 10) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1677$1064 ($mux).
+Removed top 1 bits (of 10) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1678$1065 ($mux).
+Removed top 4 bits (of 10) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1679$1066 ($or).
+Removed top 1 bits (of 10) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1679$1066 ($or).
+Removed top 1 bits (of 10) from port Y of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1679$1066 ($or).
+Removed top 1 bits (of 10) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1680$1067 ($mux).
+Removed top 1 bits (of 10) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1681$1068 ($or).
+Removed top 1 bits (of 10) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1681$1068 ($or).
+Removed top 1 bits (of 10) from port Y of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1681$1068 ($or).
+Removed top 1 bits (of 10) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1683$1070 ($or).
+Removed top 8 bits (of 13) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1694$1079 ($mux).
+Removed top 1 bits (of 13) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1695$1080 ($mux).
+Removed top 8 bits (of 13) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1696$1081 ($or).
+Removed top 1 bits (of 13) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1696$1081 ($or).
+Removed top 1 bits (of 13) from port Y of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1696$1081 ($or).
+Removed top 1 bits (of 13) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1698$1083 ($or).
+Removed top 1 bits (of 21) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1720$1097 ($or).
+Removed top 1 bits (of 20) from port A of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1724$1099 ($add).
+Removed top 1 bits (of 20) from port B of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1724$1099 ($add).
+Removed top 1 bits (of 21) from port Y of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1724$1099 ($add).
+Removed top 1 bits (of 21) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1728$1101 ($or).
+Removed top 10 bits (of 21) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1734$1105 ($or).
+Removed top 10 bits (of 21) from port B of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1738$1108 ($add).
+Removed top 1 bits (of 22) from port Y of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1738$1108 ($add).
+Removed top 4 bits (of 25) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1749$1116 ($or).
+Removed top 1 bits (of 25) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1754$1119 ($or).
+Removed top 1 bits (of 19) from port A of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1759$1121 ($add).
+Removed top 1 bits (of 19) from port B of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1759$1121 ($add).
+Removed top 1 bits (of 20) from port Y of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1759$1121 ($add).
+Removed top 6 bits (of 7) from port B of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1763$1122 ($add).
+Removed top 1 bits (of 8) from port Y of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1763$1122 ($add).
+Removed top 6 bits (of 15) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1772$1126 ($mux).
+Removed top 6 bits (of 26) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1776$1128 ($mux).
+Removed top 5 bits (of 14) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1780$1130 ($mux).
+Removed top 14 bits (of 23) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1785$1132 ($mux).
+Removed top 1 bits (of 16) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1789$1133 ($mux).
+Removed top 9 bits (of 25) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1801$1141 ($mux).
+Removed top 5 bits (of 14) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1811$1149 ($or).
+Removed top 5 bits (of 14) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1815$1151 ($or).
+Removed top 5 bits (of 14) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1818$1152 ($or).
+Removed top 5 bits (of 14) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1823$1155 ($or).
+Removed top 5 bits (of 14) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1825$1156 ($or).
+Removed top 5 bits (of 14) from port Y of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1825$1156 ($or).
+Removed top 5 bits (of 14) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1825$1156 ($or).
+Removed top 19 bits (of 53) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1859$1183 ($or).
+Removed top 7 bits (of 53) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1864$1186 ($or).
+Removed top 7 bits (of 53) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1870$1189 ($or).
+Removed top 7 bits (of 53) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1875$1192 ($or).
+Removed top 1 bits (of 54) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1879$1195 ($or).
+Removed top 1 bits (of 52) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1892$1205 ($or).
+Removed top 1 bits (of 53) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1897$1208 ($or).
+Removed top 7 bits (of 53) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1899$1209 ($or).
+Removed top 23 bits (of 53) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1903$1211 ($or).
+Removed top 20 bits (of 53) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1906$1213 ($or).
+Removed top 1 bits (of 54) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1908$1214 ($or).
+Removed top 1 bits (of 105) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1951$1251 ($or).
+Removed top 51 bits (of 105) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1963$1260 ($or).
+Removed top 49 bits (of 105) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1977$1267 ($or).
+Removed top 1 bits (of 54) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1996$1278 ($mux).
+Removed top 1 bits (of 54) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1997$1279 ($or).
+Removed top 2 bits (of 13) from port B of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2031$1304 ($add).
+Removed top 1 bits (of 14) from port Y of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2031$1304 ($add).
+Removed top 1 bits (of 14) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2035$1306 ($or).
+Removed top 1 bits (of 65) from port Y of cell DivSqrtRecF64_mulAddZ31.$sshr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2052$1308 ($sshr).
+Removed top 16 bits (of 32) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2061$1311 ($or).
+Removed top 8 bits (of 32) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2069$1315 ($or).
+Removed top 4 bits (of 32) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2077$1319 ($or).
+Removed top 2 bits (of 32) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2085$1323 ($or).
+Removed top 1 bits (of 32) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2093$1327 ($or).
+Removed top 8 bits (of 16) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2102$1330 ($or).
+Removed top 4 bits (of 16) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2110$1334 ($or).
+Removed top 2 bits (of 16) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2118$1338 ($or).
+Removed top 1 bits (of 16) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2126$1342 ($or).
+Removed top 1 bits (of 54) from port A of cell DivSqrtRecF64_mulAddZ31.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2161$1362 ($not).
+Removed top 1 bits (of 53) from port B of cell DivSqrtRecF64_mulAddZ31.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2170$1367 ($and).
+Removed top 1 bits (of 54) from port A of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2180$1373 ($add).
+Removed top 53 bits (of 54) from port B of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2180$1373 ($add).
+Removed top 1 bits (of 55) from port Y of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2180$1373 ($add).
+Removed top 1 bits (of 54) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2185$1376 ($or).
+Removed top 53 bits (of 54) from port B of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2186$1377 ($add).
+Removed top 1 bits (of 55) from port Y of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2186$1377 ($add).
+Removed top 2 bits (of 13) from port B of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2237$1424 ($add).
+Removed top 1 bits (of 14) from port Y of cell DivSqrtRecF64_mulAddZ31.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2237$1424 ($add).
+Removed top 1 bits (of 14) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2241$1426 ($or).
+Removed top 1 bits (of 3) from port A of cell DivSqrtRecF64_mulAddZ31.$le$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2246$1428 ($le).
+Removed top 3 bits (of 13) from port B of cell DivSqrtRecF64_mulAddZ31.$lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2249$1430 ($lt).
+Removed top 2 bits (of 13) from port B of cell DivSqrtRecF64_mulAddZ31.$le$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2251$1432 ($le).
+Removed top 1 bits (of 12) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2297$1478 ($mux).
+Removed top 1 bits (of 12) from port A of cell DivSqrtRecF64_mulAddZ31.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2298$1479 ($not).
+Removed top 2 bits (of 12) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2300$1481 ($mux).
+Removed top 2 bits (of 12) from port A of cell DivSqrtRecF64_mulAddZ31.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2301$1482 ($not).
+Removed top 2 bits (of 12) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2303$1484 ($mux).
+Removed top 2 bits (of 12) from port B of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2304$1485 ($or).
+Removed top 1 bits (of 3) from mux cell DivSqrtRecF64_mulAddZ31.$procmux$1543 ($mux).
+Removed top 2 bits (of 14) from mux cell DivSqrtRecF64_mulAddZ31.$procmux$1671 ($mux).
+Removed top 5 bits (of 14) from port Y of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1823$1155 ($or).
+Removed top 5 bits (of 14) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1823$1155 ($or).
+Removed top 5 bits (of 14) from port Y of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1818$1152 ($or).
+Removed top 5 bits (of 14) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1818$1152 ($or).
+Removed top 5 bits (of 14) from port Y of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1815$1151 ($or).
+Removed top 5 bits (of 14) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1815$1151 ($or).
+Removed top 5 bits (of 14) from port Y of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1811$1149 ($or).
+Removed top 5 bits (of 14) from port A of cell DivSqrtRecF64_mulAddZ31.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1811$1149 ($or).
+Removed top 5 bits (of 14) from mux cell DivSqrtRecF64_mulAddZ31.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1809$1148 ($mux).
+Removed top 5 bits (of 25) from port Y of cell DivSqrtRecF64_mulAddZ31.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1770$1125 ($not).
+Removed top 5 bits (of 25) from port A of cell DivSqrtRecF64_mulAddZ31.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1770$1125 ($not).
+Removed top 1 bits (of 16) from wire DivSqrtRecF64_mulAddZ31._T_1189.
+Removed top 2 bits (of 16) from wire DivSqrtRecF64_mulAddZ31._T_1179.
+Removed top 4 bits (of 16) from wire DivSqrtRecF64_mulAddZ31._T_1169.
+Removed top 1 bits (of 32) from wire DivSqrtRecF64_mulAddZ31._T_1146.
+Removed top 2 bits (of 32) from wire DivSqrtRecF64_mulAddZ31._T_1136.
+Removed top 4 bits (of 32) from wire DivSqrtRecF64_mulAddZ31._T_1126.
+Removed top 8 bits (of 32) from wire DivSqrtRecF64_mulAddZ31._T_1116.
+Removed top 1 bits (of 65) from wire DivSqrtRecF64_mulAddZ31._T_1098.
+Removed top 1 bits (of 3) from wire DivSqrtRecF64_mulAddZ31.$procmux$1543_Y.
+Removed top 1 bits (of 54) from wire DivSqrtRecF64_mulAddZ31._T_1035.
+Removed top 1 bits (of 52) from wire DivSqrtRecF64_mulAddZ31._T_921.
+Removed top 5 bits (of 14) from wire DivSqrtRecF64_mulAddZ31._T_856.
+Removed top 5 bits (of 14) from wire DivSqrtRecF64_mulAddZ31._T_855.
+Removed top 1 bits (of 9) from wire DivSqrtRecF64_mulAddZ31._T_852.
+Removed top 5 bits (of 14) from wire DivSqrtRecF64_mulAddZ31._T_850.
+Removed top 5 bits (of 14) from wire DivSqrtRecF64_mulAddZ31._T_848.
+Removed top 5 bits (of 14) from wire DivSqrtRecF64_mulAddZ31._T_844.
+Removed top 5 bits (of 14) from wire DivSqrtRecF64_mulAddZ31._T_843.
+Removed top 5 bits (of 21) from wire DivSqrtRecF64_mulAddZ31._T_834.
+Removed top 9 bits (of 25) from wire DivSqrtRecF64_mulAddZ31._T_833.
+Removed top 6 bits (of 16) from wire DivSqrtRecF64_mulAddZ31._T_830.
+Removed top 1 bits (of 17) from wire DivSqrtRecF64_mulAddZ31._T_827.
+Removed top 5 bits (of 23) from wire DivSqrtRecF64_mulAddZ31._T_819.
+Removed top 5 bits (of 14) from wire DivSqrtRecF64_mulAddZ31._T_813.
+Removed top 6 bits (of 26) from wire DivSqrtRecF64_mulAddZ31.sqrR0_A5_sqrt.
+Removed top 5 bits (of 15) from wire DivSqrtRecF64_mulAddZ31._T_805.
+Removed top 5 bits (of 25) from wire DivSqrtRecF64_mulAddZ31._T_804.
+Removed top 1 bits (of 13) from wire DivSqrtRecF64_mulAddZ31._T_712.
+Removed top 1 bits (of 13) from wire DivSqrtRecF64_mulAddZ31._T_711.
+Removed top 8 bits (of 13) from wire DivSqrtRecF64_mulAddZ31._T_707.
+Removed top 1 bits (of 10) from wire DivSqrtRecF64_mulAddZ31._T_679.
+Removed top 1 bits (of 10) from wire DivSqrtRecF64_mulAddZ31._T_678.
+Removed top 1 bits (of 10) from wire DivSqrtRecF64_mulAddZ31._T_674.
+Removed top 1 bits (of 10) from wire DivSqrtRecF64_mulAddZ31._T_673.
+Removed top 4 bits (of 10) from wire DivSqrtRecF64_mulAddZ31._T_669.
+Removed top 1 bits (of 9) from wire DivSqrtRecF64_mulAddZ31._T_665.
+Removed top 1 bits (of 9) from wire DivSqrtRecF64_mulAddZ31._T_657.
+Removed top 1 bits (of 52) from wire DivSqrtRecF64_mulAddZ31.zFractB_A7_sqrt.
+Removed top 1 bits (of 12) from wire DivSqrtRecF64_mulAddZ31._T_606.
+Removed top 1 bits (of 12) from wire DivSqrtRecF64_mulAddZ31._T_605.
+Removed top 2 bits (of 12) from wire DivSqrtRecF64_mulAddZ31._T_601.
+Removed top 2 bits (of 12) from wire DivSqrtRecF64_mulAddZ31._T_600.
+Removed top 7 bits (of 12) from wire DivSqrtRecF64_mulAddZ31._T_596.
+Removed top 1 bits (of 9) from wire DivSqrtRecF64_mulAddZ31._T_592.
+Removed top 1 bits (of 9) from wire DivSqrtRecF64_mulAddZ31._T_588.
+Removed top 1 bits (of 9) from wire DivSqrtRecF64_mulAddZ31._T_584.
+Removed top 1 bits (of 9) from wire DivSqrtRecF64_mulAddZ31._T_580.
+Removed top 1 bits (of 9) from wire DivSqrtRecF64_mulAddZ31._T_576.
+Removed top 3 bits (of 52) from wire DivSqrtRecF64_mulAddZ31.zFractB_A4_div.
+Removed top 1 bits (of 53) from wire DivSqrtRecF64_mulAddZ31.sigB_PC.
+Removed top 1 bits (of 53) from wire DivSqrtRecF64_mulAddZ31.sigB_PA.
+Removed top 1 bits (of 53) from wire DivSqrtRecF64_mulAddZ31.sigA_PA.
+Removed top 2 bits (of 12) from wire DivSqrtRecF64_mulAddZ31._T_1443.
+Removed top 2 bits (of 12) from wire DivSqrtRecF64_mulAddZ31._T_1438.
+Removed top 1 bits (of 12) from wire DivSqrtRecF64_mulAddZ31._T_1432.
+Removed top 2 bits (of 14) from wire DivSqrtRecF64_mulAddZ31.$procmux$1671_Y.
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DivSqrtRecF64_mulAddZ31..
+Removed 0 unused cells and 56 unused wires.
+<suppressed ~1 debug messages>
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module DivSqrtRecF64_mulAddZ31:
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2237$1424 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2186$1377 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2180$1373 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2031$1304 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1763$1122 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1759$1121 ($add).
+  creating $macc model for $mul$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1755$1120 ($mul).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1738$1108 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1724$1099 ($add).
+  creating $macc model for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1602$992 ($sub).
+  creating $macc model for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1583$974 ($sub).
+  creating $macc model for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1547$939 ($sub).
+  creating $macc model for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1526$919 ($sub).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1495$895 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1366$784 ($add).
+  merging $macc model for $mul$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1755$1120 into $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1759$1121.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1495$895.
+  creating $alu model for $macc $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1526$919.
+  creating $alu model for $macc $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1547$939.
+  creating $alu model for $macc $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1583$974.
+  creating $alu model for $macc $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1602$992.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1724$1099.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1738$1108.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1366$784.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1763$1122.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2031$1304.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2180$1373.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2186$1377.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2237$1424.
+  creating $macc cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1759$1121: $auto$alumacc.cc:382:replace_macc$1870
+  creating $alu model for $le$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2251$1432 ($le): new $alu
+  creating $alu model for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2249$1430 ($lt): new $alu
+  creating $alu model for $le$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2246$1428 ($le): new $alu
+  creating $alu model for $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1609$998 ($eq): merged with $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1602$992.
+  creating $alu model for $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1592$982 ($eq): merged with $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1583$974.
+  creating $alu model for $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1560$951 ($eq): merged with $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1547$939.
+  creating $alu model for $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1537$929 ($eq): merged with $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1526$919.
+  creating $alu cell for $le$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2246$1428: $auto$alumacc.cc:512:replace_alu$1874
+  creating $alu cell for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2249$1430: $auto$alumacc.cc:512:replace_alu$1883
+  creating $alu cell for $le$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2251$1432: $auto$alumacc.cc:512:replace_alu$1888
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2237$1424: $auto$alumacc.cc:512:replace_alu$1897
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2186$1377: $auto$alumacc.cc:512:replace_alu$1900
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2180$1373: $auto$alumacc.cc:512:replace_alu$1903
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2031$1304: $auto$alumacc.cc:512:replace_alu$1906
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1763$1122: $auto$alumacc.cc:512:replace_alu$1909
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1366$784: $auto$alumacc.cc:512:replace_alu$1912
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1738$1108: $auto$alumacc.cc:512:replace_alu$1915
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1724$1099: $auto$alumacc.cc:512:replace_alu$1918
+  creating $alu cell for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1602$992, $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1609$998: $auto$alumacc.cc:512:replace_alu$1921
+  creating $alu cell for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1583$974, $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1592$982: $auto$alumacc.cc:512:replace_alu$1926
+  creating $alu cell for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1547$939, $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1560$951: $auto$alumacc.cc:512:replace_alu$1931
+  creating $alu cell for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1526$919, $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1537$929: $auto$alumacc.cc:512:replace_alu$1936
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1495$895: $auto$alumacc.cc:512:replace_alu$1941
+  created 16 $alu and 1 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+Found 2 cells in module DivSqrtRecF64_mulAddZ31 that may be considered for resource sharing.
+  Analyzing resource sharing options for $mul$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1755$1120 ($mul):
+    Found cell that is never activated: $mul$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1755$1120
+    Cell is never active. Sharing is pointless, we simply remove it.
+  Analyzing resource sharing options for $sshr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2052$1308 ($sshr):
+    Found 2 activation_patterns using ctrl signal \_T_1078 [12:6].
+    No candidates found.
+Removing 1 cells in module DivSqrtRecF64_mulAddZ31:
+  Removing cell $mul$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1755$1120 ($mul).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DivSqrtRecF64_mulAddZ31.
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 749 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DivSqrtRecF64_mulAddZ31..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~290 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DivSqrtRecF64_mulAddZ31.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 749 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DivSqrtRecF64_mulAddZ31..
+Removed 0 unused cells and 7 unused wires.
+<suppressed ~1 debug messages>
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DivSqrtRecF64_mulAddZ31.
+
+3.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DivSqrtRecF64_mulAddZ31..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~290 debug messages>
+
+3.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DivSqrtRecF64_mulAddZ31.
+Performed a total of 0 changes.
+
+3.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 749 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+Removed a total of 0 cells.
+
+3.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DivSqrtRecF64_mulAddZ31..
+
+3.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DivSqrtRecF64_mulAddZ31.
+
+3.15.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DivSqrtRecF64_mulAddZ31..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DivSqrtRecF64_mulAddZ31..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DivSqrtRecF64_mulAddZ31..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DivSqrtRecF64_mulAddZ31.
+<suppressed ~273 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 752 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 751 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DivSqrtRecF64_mulAddZ31..
+Removed 3 unused cells and 101 unused wires.
+<suppressed ~4 debug messages>
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DivSqrtRecF64_mulAddZ31.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 748 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DivSqrtRecF64_mulAddZ31..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~290 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DivSqrtRecF64_mulAddZ31.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2315$1496:
+      Old ports: A=52'0000000000000000000000000000000000000000000000000000, B=52'1111111111111111111111111111111111111111111111111111, Y=\_T_1466
+      New ports: A=1'0, B=1'1, Y=\_T_1466 [0]
+      New connections: \_T_1466 [51:1] = { \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] \_T_1466 [0] }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2313$1494:
+      Old ports: A=52'0000000000000000000000000000000000000000000000000000, B=52'1000000000000000000000000000000000000000000000000000, Y=\_T_1461
+      New ports: A=1'0, B=1'1, Y=\_T_1461 [51]
+      New connections: \_T_1461 [50:0] = 51'000000000000000000000000000000000000000000000000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2309$1490:
+      Old ports: A=12'000000000000, B=12'111000000000, Y=\_T_1455
+      New ports: A=1'0, B=1'1, Y=\_T_1455 [9]
+      New connections: { \_T_1455 [11:10] \_T_1455 [8:0] } = { \_T_1455 [9] \_T_1455 [9] 9'000000000 }
+    Consolidated identical input bits for $mux cell $procmux$1554:
+      Old ports: A=4'0110, B=4'1010, Y=$procmux$1554_Y
+      New ports: A=2'01, B=2'10, Y=$procmux$1554_Y [3:2]
+      New connections: $procmux$1554_Y [1:0] = 2'10
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1975$1266:
+      Old ports: A=56'00000000000000000000000000000000000000000000000000000000, B={ \_T_1009 [1] \_T_1004 [0] 54'000000000000000000000000000000000000000000000000000000 }, Y=\_T_1012
+      New ports: A=2'00, B={ \_T_1009 [1] \_T_1004 [0] }, Y=\_T_1012 [55:54]
+      New connections: \_T_1012 [53:0] = 54'000000000000000000000000000000000000000000000000000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1961$1259:
+      Old ports: A=54'000000000000000000000000000000000000000000000000000000, B={ \fractA_0_PC 53'00000000000000000000000000000000000000000000000000000 }, Y=\_T_993
+      New ports: A=1'0, B=\fractA_0_PC, Y=\_T_993 [53]
+      New connections: \_T_993 [52:0] = 53'00000000000000000000000000000000000000000000000000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1955$1254:
+      Old ports: A=105'000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, B={ \sigXN_C 47'00000000000000000000000000000000000000000000000 }, Y=\_T_986
+      New ports: A=58'0000000000000000000000000000000000000000000000000000000000, B=\sigXN_C, Y=\_T_986 [104:47]
+      New connections: \_T_986 [46:0] = 47'00000000000000000000000000000000000000000000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1949$1250:
+      Old ports: A=104'00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, B={ \sigX1_B 46'0000000000000000000000000000000000000000000000 }, Y=\_T_981
+      New ports: A=58'0000000000000000000000000000000000000000000000000000000000, B=\sigX1_B, Y=\_T_981 [103:46]
+      New connections: \_T_981 [45:0] = 46'0000000000000000000000000000000000000000000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1946$1248:
+      Old ports: A=105'000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000, B={ \sigX1_B 47'00000000000000000000000000000000000000000000000 }, Y=\_T_978
+      New ports: A=58'0000000000000000000000000000000000000000000000000000000000, B=\sigX1_B, Y=\_T_978 [104:47]
+      New connections: \_T_978 [46:0] = 47'00000000000000000000000000000000000000000000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1895$1207:
+      Old ports: A=53'00000000000000000000000000000000000000000000000000000, B={ \ER1_B_sqrt 36'000000000000000000000000000000000000 }, Y=\_T_930
+      New ports: A=17'00000000000000000, B=\ER1_B_sqrt, Y=\_T_930 [52:36]
+      New connections: \_T_930 [35:0] = 36'000000000000000000000000000000000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1890$1204:
+      Old ports: A=51'000000000000000000000000000000000000000000000000000, B={ \ESqrR1_B_sqrt 19'0000000000000000000 }, Y=\_T_926
+      New ports: A=0, B=\ESqrR1_B_sqrt, Y=\_T_926 [50:19]
+      New connections: \_T_926 [18:0] = 19'0000000000000000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1887$1202:
+      Old ports: A=52'0000000000000000000000000000000000000000000000000000, B={ 1'1 \fractR1_A1 36'000000000000000000000000000000000000 }, Y=\_T_923
+      New ports: A=16'0000000000000000, B={ 1'1 \fractR1_A1 }, Y=\_T_923 [51:36]
+      New connections: \_T_923 [35:0] = 36'000000000000000000000000000000000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1873$1191:
+      Old ports: A=46'0000000000000000000000000000000000000000000000, B={ \u_C_sqrt 15'000000000000000 }, Y=\_T_909
+      New ports: A=31'0000000000000000000000000000000, B=\u_C_sqrt, Y=\_T_909 [45:15]
+      New connections: \_T_909 [14:0] = 15'000000000000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1868$1188:
+      Old ports: A=46'0000000000000000000000000000000000000000000000, B={ \sigXN_C [57:25] 13'0000000000000 }, Y=\_T_905
+      New ports: A=33'000000000000000000000000000000000, B=\sigXN_C [57:25], Y=\_T_905 [45:13]
+      New connections: \_T_905 [12:0] = 13'0000000000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1851$1177:
+      Old ports: A=53'00000000000000000000000000000000000000000000000000000, B={ \ER1_A1_sqrt 36'000000000000000000000000000000000000 }, Y=\_T_887
+      New ports: A=17'00000000000000000, B=\ER1_A1_sqrt, Y=\_T_887 [52:36]
+      New connections: \_T_887 [35:0] = 36'000000000000000000000000000000000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2307$1488:
+      Old ports: A=12'000000000000, B=12'110000000000, Y=\_T_1451
+      New ports: A=1'0, B=1'1, Y=\_T_1451 [10]
+      New connections: { \_T_1451 [11] \_T_1451 [9:0] } = { \_T_1451 [10] 10'0000000000 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2305$1486:
+      Old ports: A=12'000000000000, B=12'101111111111, Y=\_T_1447
+      New ports: A=1'0, B=1'1, Y=\_T_1447 [0]
+      New connections: \_T_1447 [11:1] = { \_T_1447 [0] 1'0 \_T_1447 [0] \_T_1447 [0] \_T_1447 [0] \_T_1447 [0] \_T_1447 [0] \_T_1447 [0] \_T_1447 [0] \_T_1447 [0] \_T_1447 [0] }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1752$1118:
+      Old ports: A=24'000000000000000000000000, B={ \fractR0_A 15'000000000000000 }, Y=\_T_788
+      New ports: A=9'000000000, B=\fractR0_A, Y=\_T_788 [23:15]
+      New connections: \_T_788 [14:0] = 15'000000000000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1747$1115:
+      Old ports: A=25'0000000000000000000000000, B={ \fractR0_A 16'0000000000000000 }, Y=\_T_784
+      New ports: A=9'000000000, B=\fractR0_A, Y=\_T_784 [24:16]
+      New connections: \_T_784 [15:0] = 16'0000000000000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1732$1104:
+      Old ports: A=11'00000000000, B=11'10000000000, Y=\_T_766
+      New ports: A=1'0, B=1'1, Y=\_T_766 [10]
+      New connections: \_T_766 [9:0] = 10'0000000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1726$1100:
+      Old ports: A=20'00000000000000000000, B={ \_T_756 [19:18] \fractR0_A [7:0] 10'0000000000 }, Y=\_T_758
+      New ports: A=10'0000000000, B={ \_T_756 [19:18] \fractR0_A [7:0] }, Y=\_T_758 [19:10]
+      New connections: \_T_758 [9:0] = 10'0000000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1716$1096:
+      Old ports: A=8'00000000, B=8'11111111, Y=\_T_749
+      New ports: A=1'0, B=1'1, Y=\_T_749 [0]
+      New connections: \_T_749 [7:1] = { \_T_749 [0] \_T_749 [0] \_T_749 [0] \_T_749 [0] \_T_749 [0] \_T_749 [0] \_T_749 [0] }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1712$1094:
+      Old ports: A=6'000000, B=6'111111, Y=\_T_742
+      New ports: A=1'0, B=1'1, Y=\_T_742 [0]
+      New connections: \_T_742 [5:1] = { \_T_742 [0] \_T_742 [0] \_T_742 [0] \_T_742 [0] \_T_742 [0] }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1710$1093:
+      Old ports: A=10'0000000000, B=10'1111111111, Y=\_T_737
+      New ports: A=1'0, B=1'1, Y=\_T_737 [0]
+      New connections: \_T_737 [9:1] = { \_T_737 [0] \_T_737 [0] \_T_737 [0] \_T_737 [0] \_T_737 [0] \_T_737 [0] \_T_737 [0] \_T_737 [0] \_T_737 [0] }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1699$1084:
+      Old ports: A=13'0000000000000, B=13'1101100010111, Y=\_T_721
+      New ports: A=1'0, B=1'1, Y=\_T_721 [0]
+      New connections: \_T_721 [12:1] = { \_T_721 [0] \_T_721 [0] 1'0 \_T_721 [0] \_T_721 [0] 3'000 \_T_721 [0] 1'0 \_T_721 [0] \_T_721 [0] }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1697$1082:
+      Old ports: A=13'0000000000000, B=13'1001011010011, Y=\_T_716
+      New ports: A=1'0, B=1'1, Y=\_T_716 [0]
+      New connections: \_T_716 [12:1] = { \_T_716 [0] 2'00 \_T_716 [0] 1'0 \_T_716 [0] \_T_716 [0] 1'0 \_T_716 [0] 2'00 \_T_716 [0] }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1695$1080:
+      Old ports: A=12'000000000000, B=12'101111001010, Y=\_T_711
+      New ports: A=1'0, B=1'1, Y=\_T_711 [1]
+      New connections: { \_T_711 [11:2] \_T_711 [0] } = { \_T_711 [1] 1'0 \_T_711 [1] \_T_711 [1] \_T_711 [1] \_T_711 [1] 2'00 \_T_711 [1] 2'00 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1694$1079:
+      Old ports: A=5'00000, B=5'11010, Y=\_T_707
+      New ports: A=1'0, B=1'1, Y=\_T_707 [1]
+      New connections: { \_T_707 [4:2] \_T_707 [0] } = { \_T_707 [1] \_T_707 [1] 2'00 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1682$1069:
+      Old ports: A=10'0000000000, B=10'1001111110, Y=\_T_683
+      New ports: A=1'0, B=1'1, Y=\_T_683 [1]
+      New connections: { \_T_683 [9:2] \_T_683 [0] } = { \_T_683 [1] 2'00 \_T_683 [1] \_T_683 [1] \_T_683 [1] \_T_683 [1] \_T_683 [1] 1'0 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1680$1067:
+      Old ports: A=9'000000000, B=9'101001101, Y=\_T_678
+      New ports: A=1'0, B=1'1, Y=\_T_678 [0]
+      New connections: \_T_678 [8:1] = { \_T_678 [0] 1'0 \_T_678 [0] 2'00 \_T_678 [0] \_T_678 [0] 1'0 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1678$1065:
+      Old ports: A=9'000000000, B=9'111011111, Y=\_T_673
+      New ports: A=1'0, B=1'1, Y=\_T_673 [0]
+      New connections: \_T_673 [8:1] = { \_T_673 [0] \_T_673 [0] \_T_673 [0] 1'0 \_T_673 [0] \_T_673 [0] \_T_673 [0] \_T_673 [0] }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1677$1064:
+      Old ports: A=6'000000, B=6'101111, Y=\_T_669
+      New ports: A=1'0, B=1'1, Y=\_T_669 [0]
+      New connections: \_T_669 [5:1] = { \_T_669 [0] 1'0 \_T_669 [0] \_T_669 [0] \_T_669 [0] }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1675$1062:
+      Old ports: A=8'00000000, B=8'10001001, Y=\_T_665
+      New ports: A=1'0, B=1'1, Y=\_T_665 [0]
+      New connections: \_T_665 [7:1] = { \_T_665 [0] 3'000 \_T_665 [0] 2'00 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1673$1060:
+      Old ports: A=9'000000000, B=9'101000011, Y=\_T_661
+      New ports: A=1'0, B=1'1, Y=\_T_661 [0]
+      New connections: \_T_661 [8:1] = { \_T_661 [0] 1'0 \_T_661 [0] 4'0000 \_T_661 [0] }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1671$1058:
+      Old ports: A=8'00000000, B=8'11000001, Y=\_T_657
+      New ports: A=1'0, B=1'1, Y=\_T_657 [0]
+      New connections: \_T_657 [7:1] = { \_T_657 [0] \_T_657 [0] 5'00000 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1670$1057:
+      Old ports: A=9'000000000, B=9'111001000, Y=\_T_654
+      New ports: A=1'0, B=1'1, Y=\_T_654 [3]
+      New connections: { \_T_654 [8:4] \_T_654 [2:0] } = { \_T_654 [3] \_T_654 [3] \_T_654 [3] 5'00000 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1658$1046:
+      Old ports: A=12'000000000000, B=12'111011110100, Y=\_T_630
+      New ports: A=1'0, B=1'1, Y=\_T_630 [2]
+      New connections: { \_T_630 [11:3] \_T_630 [1:0] } = { \_T_630 [2] \_T_630 [2] \_T_630 [2] 1'0 \_T_630 [2] \_T_630 [2] \_T_630 [2] \_T_630 [2] 3'000 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1656$1044:
+      Old ports: A=12'000000000000, B=12'110110111101, Y=\_T_625
+      New ports: A=1'0, B=1'1, Y=\_T_625 [0]
+      New connections: \_T_625 [11:1] = { \_T_625 [0] \_T_625 [0] 1'0 \_T_625 [0] \_T_625 [0] 1'0 \_T_625 [0] \_T_625 [0] \_T_625 [0] \_T_625 [0] 1'0 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1654$1042:
+      Old ports: A=12'000000000000, B=12'110001010110, Y=\_T_620
+      New ports: A=1'0, B=1'1, Y=\_T_620 [1]
+      New connections: { \_T_620 [11:2] \_T_620 [0] } = { \_T_620 [1] \_T_620 [1] 3'000 \_T_620 [1] 1'0 \_T_620 [1] 1'0 \_T_620 [1] 1'0 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1652$1040:
+      Old ports: A=12'000000000000, B=12'101010110100, Y=\_T_615
+      New ports: A=1'0, B=1'1, Y=\_T_615 [2]
+      New connections: { \_T_615 [11:3] \_T_615 [1:0] } = { \_T_615 [2] 1'0 \_T_615 [2] 1'0 \_T_615 [2] 1'0 \_T_615 [2] \_T_615 [2] 3'000 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1650$1038:
+      Old ports: A=12'000000000000, B=12'100011000110, Y=\_T_610
+      New ports: A=1'0, B=1'1, Y=\_T_610 [1]
+      New connections: { \_T_610 [11:2] \_T_610 [0] } = { \_T_610 [1] 3'000 \_T_610 [1] \_T_610 [1] 3'000 \_T_610 [1] 1'0 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1648$1036:
+      Old ports: A=11'00000000000, B=11'11001110101, Y=\_T_605
+      New ports: A=1'0, B=1'1, Y=\_T_605 [0]
+      New connections: \_T_605 [10:1] = { \_T_605 [0] \_T_605 [0] 2'00 \_T_605 [0] \_T_605 [0] \_T_605 [0] 1'0 \_T_605 [0] 1'0 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1646$1034:
+      Old ports: A=10'0000000000, B=10'1110100010, Y=\_T_600
+      New ports: A=1'0, B=1'1, Y=\_T_600 [1]
+      New connections: { \_T_600 [9:2] \_T_600 [0] } = { \_T_600 [1] \_T_600 [1] \_T_600 [1] 1'0 \_T_600 [1] 4'0000 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1645$1033:
+      Old ports: A=5'00000, B=5'11100, Y=\_T_596
+      New ports: A=1'0, B=1'1, Y=\_T_596 [2]
+      New connections: { \_T_596 [4:3] \_T_596 [1:0] } = { \_T_596 [2] \_T_596 [2] 2'00 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1643$1031:
+      Old ports: A=8'00000000, B=8'10001001, Y=\_T_592
+      New ports: A=1'0, B=1'1, Y=\_T_592 [0]
+      New connections: \_T_592 [7:1] = { \_T_592 [0] 3'000 \_T_592 [0] 2'00 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1641$1029:
+      Old ports: A=8'00000000, B=8'10011100, Y=\_T_588
+      New ports: A=1'0, B=1'1, Y=\_T_588 [2]
+      New connections: { \_T_588 [7:3] \_T_588 [1:0] } = { \_T_588 [2] 2'00 \_T_588 [2] \_T_588 [2] 2'00 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1639$1027:
+      Old ports: A=8'00000000, B=8'10110100, Y=\_T_584
+      New ports: A=1'0, B=1'1, Y=\_T_584 [2]
+      New connections: { \_T_584 [7:3] \_T_584 [1:0] } = { \_T_584 [2] 1'0 \_T_584 [2] \_T_584 [2] 3'000 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1637$1025:
+      Old ports: A=8'00000000, B=8'11010010, Y=\_T_580
+      New ports: A=1'0, B=1'1, Y=\_T_580 [1]
+      New connections: { \_T_580 [7:2] \_T_580 [0] } = { \_T_580 [1] \_T_580 [1] 1'0 \_T_580 [1] 3'000 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1635$1023:
+      Old ports: A=8'00000000, B=8'11111000, Y=\_T_576
+      New ports: A=1'0, B=1'1, Y=\_T_576 [3]
+      New connections: { \_T_576 [7:4] \_T_576 [2:0] } = { \_T_576 [3] \_T_576 [3] \_T_576 [3] \_T_576 [3] 3'000 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1633$1021:
+      Old ports: A=9'000000000, B=9'100101010, Y=\_T_572
+      New ports: A=1'0, B=1'1, Y=\_T_572 [1]
+      New connections: { \_T_572 [8:2] \_T_572 [0] } = { \_T_572 [1] 2'00 \_T_572 [1] 1'0 \_T_572 [1] 2'00 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1631$1019:
+      Old ports: A=9'000000000, B=9'101101100, Y=\_T_568
+      New ports: A=1'0, B=1'1, Y=\_T_568 [2]
+      New connections: { \_T_568 [8:3] \_T_568 [1:0] } = { \_T_568 [2] 1'0 \_T_568 [2] \_T_568 [2] 1'0 \_T_568 [2] 2'00 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1630$1018:
+      Old ports: A=9'000000000, B=9'111000111, Y=\_T_565
+      New ports: A=1'0, B=1'1, Y=\_T_565 [0]
+      New connections: \_T_565 [8:1] = { \_T_565 [0] \_T_565 [0] \_T_565 [0] 3'000 \_T_565 [0] \_T_565 [0] }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2303$1484:
+      Old ports: A=10'0000000000, B=10'1111001110, Y=\_T_1443
+      New ports: A=1'0, B=1'1, Y=\_T_1443 [1]
+      New connections: { \_T_1443 [9:2] \_T_1443 [0] } = { \_T_1443 [1] \_T_1443 [1] \_T_1443 [1] \_T_1443 [1] 2'00 \_T_1443 [1] \_T_1443 [1] 1'0 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2300$1481:
+      Old ports: A=10'0000000000, B=10'1000000000, Y=\_T_1438
+      New ports: A=1'0, B=1'1, Y=\_T_1438 [9]
+      New connections: \_T_1438 [8:0] = 9'000000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2297$1478:
+      Old ports: A=11'00000000000, B=11'10000000000, Y=\_T_1432
+      New ports: A=1'0, B=1'1, Y=\_T_1432 [10]
+      New connections: \_T_1432 [9:0] = 10'0000000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1522$916:
+      Old ports: A=3'000, B=3'110, Y=\_T_401
+      New ports: A=1'0, B=1'1, Y=\_T_401 [1]
+      New connections: { \_T_401 [2] \_T_401 [0] } = { \_T_401 [1] 1'0 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1521$915:
+      Old ports: A=2'00, B=2'11, Y=\_T_398
+      New ports: A=1'0, B=1'1, Y=\_T_398 [0]
+      New connections: \_T_398 [1] = \_T_398 [0]
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2294$1475:
+      Old ports: A=12'000000000000, B=12'110000110001, Y=\_T_1426
+      New ports: A=1'0, B=1'1, Y=\_T_1426 [0]
+      New connections: \_T_1426 [11:1] = { \_T_1426 [0] \_T_1426 [0] 4'0000 \_T_1426 [0] \_T_1426 [0] 3'000 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:2291$1472:
+      Old ports: A=12'000000000000, B=12'111000000000, Y=\_T_1420
+      New ports: A=1'0, B=1'1, Y=\_T_1420 [9]
+      New connections: { \_T_1420 [11:10] \_T_1420 [8:0] } = { \_T_1420 [9] \_T_1420 [9] 9'000000000 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1361$782:
+      Old ports: A=3'000, B=3'111, Y=\_T_237
+      New ports: A=1'0, B=1'1, Y=\_T_237 [0]
+      New connections: \_T_237 [2:1] = { \_T_237 [0] \_T_237 [0] }
+  Optimizing cells in module \DivSqrtRecF64_mulAddZ31.
+Performed a total of 60 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 748 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 729 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+<suppressed ~57 debug messages>
+Removed a total of 19 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+    Found cells that share an operand and can be merged by moving the $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1506$900 in front of them:
+        $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1504$898
+        $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/DivSqrtRecF64_mulAddZ31.v:1505$899
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DivSqrtRecF64_mulAddZ31..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~2 debug messages>
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DivSqrtRecF64_mulAddZ31.
+<suppressed ~382 debug messages>
+
+3.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DivSqrtRecF64_mulAddZ31..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~199 debug messages>
+
+3.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DivSqrtRecF64_mulAddZ31.
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:244:merge_operators$2102:
+      Old ports: A=2'11, B=2'10, Y=$auto$rtlil.cc:3474:Mux$2103
+      New ports: A=1'1, B=1'0, Y=$auto$rtlil.cc:3474:Mux$2103 [0]
+      New connections: $auto$rtlil.cc:3474:Mux$2103 [1] = 1'1
+  Optimizing cells in module \DivSqrtRecF64_mulAddZ31.
+Performed a total of 1 changes.
+
+3.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 701 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 699 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+3.20.14. Executing OPT_SHARE pass.
+
+3.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DivSqrtRecF64_mulAddZ31..
+Removed 0 unused cells and 131 unused wires.
+<suppressed ~1 debug messages>
+
+3.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DivSqrtRecF64_mulAddZ31.
+<suppressed ~1 debug messages>
+
+3.20.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DivSqrtRecF64_mulAddZ31..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~197 debug messages>
+
+3.20.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DivSqrtRecF64_mulAddZ31.
+Performed a total of 0 changes.
+
+3.20.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 699 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 698 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.20.22. Executing OPT_SHARE pass.
+
+3.20.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DivSqrtRecF64_mulAddZ31..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.20.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DivSqrtRecF64_mulAddZ31.
+
+3.20.26. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.27. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \DivSqrtRecF64_mulAddZ31..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~197 debug messages>
+
+3.20.28. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \DivSqrtRecF64_mulAddZ31.
+Performed a total of 0 changes.
+
+3.20.29. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 698 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+Removed a total of 0 cells.
+
+3.20.30. Executing OPT_SHARE pass.
+
+3.20.31. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.32. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DivSqrtRecF64_mulAddZ31..
+
+3.20.33. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DivSqrtRecF64_mulAddZ31.
+
+3.20.34. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod$215440792383f7884e57d9c95f84e9552d0bf4ac\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$b8c0a997bce700f23568a5ada79cc6781d1f5ca0\_90_alu for cells of type $alu.
+Using template $paramod$8742280fdebca84e1c87f2a86ed84f62d558f4cc\_90_alu for cells of type $alu.
+Using template $paramod$1d1e68f77481583066c6d429218f48ea9d5739b3\_90_alu for cells of type $alu.
+Using template $paramod$2f5fb04daf2da94d981bf9455fa4454c6ec8b705\_90_alu for cells of type $alu.
+Using template $paramod$46d3f1a4a915912bab1067a0beb0fb376719baeb\_90_alu for cells of type $alu.
+Using template $paramod$103b4016182df467cceab67bcf3e18e6361ec0fd\_90_alu for cells of type $alu.
+Using template $paramod$3ef7d3dd227da7627a99c5e5a6a4deb817573e39\_90_alu for cells of type $alu.
+Using template $paramod$07cf3ba9ff55d8f9fb71b95f5ea719c823d8261f\_90_alu for cells of type $alu.
+Using template $paramod$4f6944efa43705ebc83620d5a607f0aea58af367\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_or.
+Using template $paramod$c38dbca652d950ebaedad5d479cd844e06a44cc3\_90_alu for cells of type $alu.
+Using template $paramod$b2cd65b42e0277574bcf6ce63cb040566ad68684\_90_alu for cells of type $alu.
+Using template $paramod$adbaf76fa5a3091a329503792521395f8ff4d1a4\_90_alu for cells of type $alu.
+Using extmapper maccmap for cells of type $macc_v2.
+  add \mulAdd9A_A * \mulAdd9B_A (9x9 bits, unsigned)
+  add { \mulAdd9C_A [17:15] \_T_781 [14:0] } (18 bits, unsigned)
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $sdffe.
+Using extmapper simplemap for cells of type $sdffce.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using template $paramod$constmap:071734082e3dd7d92248b0bdc2cb6dc64dac48ef$paramod$0b219b4dc3c6def2711e34e2502b00b23ea2b343\_90_shift_ops_shr_shl_sshl_sshr for cells of type $sshr.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010011 for cells of type $fa.
+Using template $paramod$4e6ee5eb737cf7428f8e246e911ae1dac9ae2979\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001100 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001101 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001101 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000110110 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000110110 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000111 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000111 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001110 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001110 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001011 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010011 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~4864 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DivSqrtRecF64_mulAddZ31.
+<suppressed ~3600 debug messages>
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 6792 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 6540 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 6521 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 6520 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+<suppressed ~816 debug messages>
+Removed a total of 272 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DivSqrtRecF64_mulAddZ31..
+Removed 429 unused cells and 1407 unused wires.
+<suppressed ~447 debug messages>
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\DivSqrtRecF64_mulAddZ31' to `<abc-temp-dir>/input.blif'..
+
+3.23.1.1. Executed ABC.
+Extracted 5447 gates and 6167 wires to a netlist network with 718 inputs and 459 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:      398
+ABC RESULTS:            ANDNOT cells:     1578
+ABC RESULTS:               MUX cells:      197
+ABC RESULTS:              NAND cells:      130
+ABC RESULTS:               NOR cells:      446
+ABC RESULTS:               NOT cells:      190
+ABC RESULTS:                OR cells:     1572
+ABC RESULTS:             ORNOT cells:      204
+ABC RESULTS:              XNOR cells:       71
+ABC RESULTS:               XOR cells:      293
+ABC RESULTS:        internal signals:     4990
+ABC RESULTS:           input signals:      718
+ABC RESULTS:          output signals:      459
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module DivSqrtRecF64_mulAddZ31.
+<suppressed ~225 debug messages>
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 5723 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+Computing hashes of 5719 cells of `\DivSqrtRecF64_mulAddZ31'.
+Finding duplicate cells in `\DivSqrtRecF64_mulAddZ31'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DivSqrtRecF64_mulAddZ31..
+Removed 3 unused cells and 1988 unused wires.
+<suppressed ~448 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `DivSqrtRecF64_mulAddZ31'. Setting top module to DivSqrtRecF64_mulAddZ31.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \DivSqrtRecF64_mulAddZ31
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \DivSqrtRecF64_mulAddZ31
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== DivSqrtRecF64_mulAddZ31 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     5283 wires
+    17571 wire bits
+      616 public wires
+    12904 public wire bits
+       20 ports
+      534 port bits
+     5716 cells
+     1576   $_ANDNOT_
+      396   $_AND_
+       53   $_DFFE_PN_
+      568   $_DFFE_PP_
+      197   $_MUX_
+      130   $_NAND_
+      446   $_NOR_
+      187   $_NOT_
+      204   $_ORNOT_
+     1572   $_OR_
+        5   $_SDFFCE_PN0P_
+        2   $_SDFFCE_PP0P_
+       16   $_SDFFE_PP0P_
+       71   $_XNOR_
+      293   $_XOR_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module DivSqrtRecF64_mulAddZ31...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\DivSqrtRecF64_mulAddZ31':
+  mapped 644 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\DivSqrtRecF64_mulAddZ31' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 5739 gates and 6668 wires to a netlist network with 928 inputs and 891 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.08 sec
+ABC: Memory =   11.38 MB. Time =     0.08 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:       91
+ABC RESULTS:           AND3_X1 cells:       30
+ABC RESULTS:           AND4_X1 cells:       16
+ABC RESULTS:         AOI211_X1 cells:       53
+ABC RESULTS:          AOI21_X1 cells:      247
+ABC RESULTS:         AOI221_X1 cells:       97
+ABC RESULTS:         AOI222_X1 cells:       82
+ABC RESULTS:          AOI22_X1 cells:      120
+ABC RESULTS:            INV_X1 cells:      350
+ABC RESULTS:           MUX2_X1 cells:      533
+ABC RESULTS:          NAND2_X1 cells:      409
+ABC RESULTS:          NAND3_X1 cells:      113
+ABC RESULTS:          NAND4_X1 cells:       56
+ABC RESULTS:           NOR2_X1 cells:      321
+ABC RESULTS:           NOR3_X1 cells:       74
+ABC RESULTS:           NOR4_X1 cells:       55
+ABC RESULTS:         OAI211_X1 cells:       81
+ABC RESULTS:          OAI21_X1 cells:      317
+ABC RESULTS:         OAI221_X1 cells:       56
+ABC RESULTS:         OAI222_X1 cells:       21
+ABC RESULTS:          OAI22_X1 cells:      102
+ABC RESULTS:          OAI33_X1 cells:        9
+ABC RESULTS:            OR2_X1 cells:       64
+ABC RESULTS:            OR3_X1 cells:       30
+ABC RESULTS:            OR4_X1 cells:        9
+ABC RESULTS:          XNOR2_X1 cells:      192
+ABC RESULTS:           XOR2_X1 cells:      105
+ABC RESULTS:        internal signals:     4849
+ABC RESULTS:           input signals:      928
+ABC RESULTS:          output signals:      891
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \DivSqrtRecF64_mulAddZ31..
+Removed 0 unused cells and 18279 unused wires.
+<suppressed ~11727 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\DivSqrtRecF64_mulAddZ31'.
+
+11. Printing statistics.
+
+=== DivSqrtRecF64_mulAddZ31 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     4740        - wires
+     5254        - wire bits
+      664        - public wires
+     1178        - public wire bits
+       20        - ports
+      534        - port bits
+     4323 7.36E+03 cells
+       91   96.824   AND2_X1
+       30     39.9   AND3_X1
+       16   25.536   AND4_X1
+       53    70.49   AOI211_X1
+      247  262.808   AOI21_X1
+       97  154.812   AOI221_X1
+       82  174.496   AOI222_X1
+      120    159.6   AOI22_X1
+      644 2.91E+03   DFF_X1
+      350    186.2   INV_X1
+       46   24.472   LOGIC0_X1
+      533  992.446   MUX2_X1
+      409  326.382   NAND2_X1
+      113  120.232   NAND3_X1
+       56    74.48   NAND4_X1
+      321  256.158   NOR2_X1
+       74   78.736   NOR3_X1
+       55    73.15   NOR4_X1
+       81   107.73   OAI211_X1
+      317  337.288   OAI21_X1
+       56   89.376   OAI221_X1
+       21   44.688   OAI222_X1
+      102   135.66   OAI22_X1
+        9   16.758   OAI33_X1
+       64   68.096   OR2_X1
+       30     39.9   OR3_X1
+        9   14.364   OR4_X1
+      192  306.432   XNOR2_X1
+      105   167.58   XOR2_X1
+
+   Chip area for module '\DivSqrtRecF64_mulAddZ31': 7356.762000
+     of which used for sequential elements: 2912.168000 (39.58%)
+
+End of script. Logfile hash: 4c1d335bc0, CPU: user 1.97s system 0.03s, MEM: 56.30 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 44% 2x abc (1 sec), 15% 31x opt_clean (0 sec), ...

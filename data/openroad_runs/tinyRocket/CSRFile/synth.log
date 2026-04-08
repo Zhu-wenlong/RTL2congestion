@@ -1,0 +1,2101 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/tinyRocket/CSRFile/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v' to AST representation.
+Generating RTLIL representation for module `\CSRFile'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \CSRFile
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \CSRFile
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2056$1381'.
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 7 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:3089$1380 in module CSRFile.
+Marked 65 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365 in module CSRFile.
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 3 redundant assignments.
+Promoted 8 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~238 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:3089$1380'.
+     1/3: $0\_T_91[5:0]
+     2/3: $0\_T_93[57:0]
+     3/3: $0\reg_wfi[0:0]
+Creating decoders for process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+     1/67: $0\_T_83[5:0]
+     2/67: $0\reg_mstatus_spp[0:0]
+     3/67: $0\_T_1481[0:0]
+     4/67: $0\reg_misa[31:0]
+     5/67: $0\_T_85[57:0]
+     6/67: $0\reg_mtvec[31:0]
+     7/67: $0\reg_mscratch[31:0]
+     8/67: $0\reg_mtval[31:0]
+     9/67: $0\reg_mcause[31:0]
+    10/67: $0\reg_mepc[31:0]
+    11/67: $0\reg_mie[31:0]
+    12/67: $0\reg_pmp_7_cfg_r[0:0]
+    13/67: $0\reg_pmp_7_cfg_w[0:0]
+    14/67: $0\reg_pmp_7_cfg_x[0:0]
+    15/67: $0\reg_pmp_7_cfg_a[1:0]
+    16/67: $0\reg_pmp_7_cfg_l[0:0]
+    17/67: $0\reg_pmp_6_cfg_r[0:0]
+    18/67: $0\reg_pmp_6_cfg_w[0:0]
+    19/67: $0\reg_pmp_6_cfg_x[0:0]
+    20/67: $0\reg_pmp_6_cfg_a[1:0]
+    21/67: $0\reg_pmp_6_cfg_l[0:0]
+    22/67: $0\reg_pmp_5_cfg_r[0:0]
+    23/67: $0\reg_pmp_5_cfg_w[0:0]
+    24/67: $0\reg_pmp_5_cfg_x[0:0]
+    25/67: $0\reg_pmp_5_cfg_a[1:0]
+    26/67: $0\reg_pmp_5_cfg_l[0:0]
+    27/67: $0\reg_pmp_4_cfg_r[0:0]
+    28/67: $0\reg_pmp_4_cfg_w[0:0]
+    29/67: $0\reg_pmp_4_cfg_x[0:0]
+    30/67: $0\reg_pmp_4_cfg_a[1:0]
+    31/67: $0\reg_pmp_4_cfg_l[0:0]
+    32/67: $0\reg_pmp_3_cfg_r[0:0]
+    33/67: $0\reg_pmp_3_cfg_w[0:0]
+    34/67: $0\reg_pmp_3_cfg_x[0:0]
+    35/67: $0\reg_pmp_3_cfg_a[1:0]
+    36/67: $0\reg_pmp_3_cfg_l[0:0]
+    37/67: $0\reg_pmp_2_cfg_r[0:0]
+    38/67: $0\reg_pmp_2_cfg_w[0:0]
+    39/67: $0\reg_pmp_2_cfg_x[0:0]
+    40/67: $0\reg_pmp_2_cfg_a[1:0]
+    41/67: $0\reg_pmp_2_cfg_l[0:0]
+    42/67: $0\reg_pmp_1_cfg_r[0:0]
+    43/67: $0\reg_pmp_1_cfg_w[0:0]
+    44/67: $0\reg_pmp_1_cfg_x[0:0]
+    45/67: $0\reg_pmp_1_cfg_a[1:0]
+    46/67: $0\reg_pmp_1_cfg_l[0:0]
+    47/67: $0\reg_pmp_0_cfg_r[0:0]
+    48/67: $0\reg_pmp_0_cfg_w[0:0]
+    49/67: $0\reg_pmp_0_cfg_x[0:0]
+    50/67: $0\reg_pmp_0_cfg_a[1:0]
+    51/67: $0\reg_pmp_0_cfg_l[0:0]
+    52/67: $0\reg_bp_0_address[31:0]
+    53/67: $0\reg_bp_0_control_r[0:0]
+    54/67: $0\reg_bp_0_control_w[0:0]
+    55/67: $0\reg_bp_0_control_x[0:0]
+    56/67: $0\reg_bp_0_control_tmatch[1:0]
+    57/67: $0\reg_bp_0_control_action[0:0]
+    58/67: $0\reg_bp_0_control_dmode[0:0]
+    59/67: $0\reg_singleStepped[0:0]
+    60/67: $0\reg_dscratch[31:0]
+    61/67: $0\reg_dpc[31:0]
+    62/67: $0\reg_debug[0:0]
+    63/67: $0\reg_dcsr_step[0:0]
+    64/67: $0\reg_dcsr_cause[2:0]
+    65/67: $0\reg_dcsr_ebreakm[0:0]
+    66/67: $0\reg_mstatus_mie[0:0]
+    67/67: $0\reg_mstatus_mpie[0:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\CSRFile.\reg_wfi' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:3089$1380'.
+  created $dff cell `$procdff$1930' with positive edge clock.
+Creating register for signal `\CSRFile.\_T_91' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:3089$1380'.
+  created $dff cell `$procdff$1931' with positive edge clock.
+Creating register for signal `\CSRFile.\_T_93' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:3089$1380'.
+  created $dff cell `$procdff$1932' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_mstatus_spp' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1933' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_mstatus_mpie' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1934' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_mstatus_mie' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1935' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_dcsr_ebreakm' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1936' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_dcsr_cause' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1937' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_dcsr_step' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1938' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_debug' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1939' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_dpc' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1940' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_dscratch' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1941' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_singleStepped' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1942' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_bp_0_control_dmode' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1943' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_bp_0_control_action' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1944' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_bp_0_control_tmatch' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1945' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_bp_0_control_x' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1946' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_bp_0_control_w' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1947' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_bp_0_control_r' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1948' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_bp_0_address' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1949' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_0_cfg_l' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1950' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_0_cfg_a' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1951' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_0_cfg_x' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1952' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_0_cfg_w' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1953' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_0_cfg_r' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1954' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_0_addr' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1955' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_1_cfg_l' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1956' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_1_cfg_a' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1957' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_1_cfg_x' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1958' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_1_cfg_w' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1959' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_1_cfg_r' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1960' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_1_addr' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1961' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_2_cfg_l' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1962' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_2_cfg_a' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1963' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_2_cfg_x' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1964' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_2_cfg_w' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1965' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_2_cfg_r' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1966' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_2_addr' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1967' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_3_cfg_l' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1968' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_3_cfg_a' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1969' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_3_cfg_x' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1970' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_3_cfg_w' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1971' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_3_cfg_r' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1972' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_3_addr' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1973' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_4_cfg_l' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1974' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_4_cfg_a' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1975' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_4_cfg_x' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1976' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_4_cfg_w' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1977' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_4_cfg_r' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1978' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_4_addr' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1979' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_5_cfg_l' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1980' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_5_cfg_a' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1981' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_5_cfg_x' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1982' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_5_cfg_w' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1983' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_5_cfg_r' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1984' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_5_addr' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1985' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_6_cfg_l' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1986' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_6_cfg_a' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1987' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_6_cfg_x' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1988' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_6_cfg_w' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1989' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_6_cfg_r' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1990' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_6_addr' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1991' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_7_cfg_l' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1992' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_7_cfg_a' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1993' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_7_cfg_x' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1994' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_7_cfg_w' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1995' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_7_cfg_r' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1996' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_pmp_7_addr' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1997' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_mie' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1998' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_mepc' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$1999' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_mcause' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$2000' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_mtval' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$2001' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_mscratch' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$2002' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_mtvec' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$2003' with positive edge clock.
+Creating register for signal `\CSRFile.\_T_83' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$2004' with positive edge clock.
+Creating register for signal `\CSRFile.\_T_85' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$2005' with positive edge clock.
+Creating register for signal `\CSRFile.\reg_misa' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$2006' with positive edge clock.
+Creating register for signal `\CSRFile.\_T_1481' using process `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+  created $dff cell `$procdff$2007' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 10 empty switches in `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:3089$1380'.
+Removing empty process `CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:3089$1380'.
+Found and cleaned up 228 empty switches in `\CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+Removing empty process `CSRFile.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:2382$1365'.
+Cleaned up 238 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+<suppressed ~107 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+Removed 26 unused cells and 1078 unused wires.
+<suppressed ~117 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module CSRFile...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSRFile'.
+Computing hashes of 919 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Computing hashes of 918 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \CSRFile..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port B of cell $procmux$1816: \reg_debug -> 1'1
+      Replacing known input bits on port B of cell $procmux$1809: \reg_debug -> 1'1
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~436 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \CSRFile.
+  Optimizing cells in module \CSRFile.
+Performed a total of 2 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSRFile'.
+Computing hashes of 916 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Computing hashes of 902 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Computing hashes of 890 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Computing hashes of 886 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Computing hashes of 883 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+<suppressed ~99 debug messages>
+Removed a total of 33 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+Removed 0 unused cells and 35 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \CSRFile..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~470 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \CSRFile.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSRFile'.
+Computing hashes of 883 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+
+3.7.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+Not marking CSRFile.reg_dcsr_cause as FSM state register:
+    Users of register don't seem to benefit from recoding.
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSRFile'.
+Computing hashes of 883 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \CSRFile..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~470 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \CSRFile.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSRFile'.
+Computing hashes of 883 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$2007 ($dff) from module CSRFile (D = $procmux$1415_Y, Q = \_T_1481, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2008 ($sdff) from module CSRFile (D = 1'1, Q = \_T_1481).
+Adding SRST signal on $procdff$2006 ($dff) from module CSRFile (D = $procmux$1424_Y, Q = \reg_misa, rval = 1082134789).
+Adding EN signal on $auto$ff.cc:337:slice$2010 ($sdff) from module CSRFile (D = \_T_3379, Q = \reg_misa).
+Adding SRST signal on $procdff$2005 ($dff) from module CSRFile (D = $procmux$1440_Y, Q = \_T_85, rval = 58'0000000000000000000000000000000000000000000000000000000000).
+Adding EN signal on $auto$ff.cc:337:slice$2014 ($sdff) from module CSRFile (D = $procmux$1440_Y [57:26], Q = \_T_85 [57:26]).
+Adding EN signal on $auto$ff.cc:337:slice$2014 ($sdff) from module CSRFile (D = $procmux$1440_Y [25:0], Q = \_T_85 [25:0]).
+Adding SRST signal on $procdff$2004 ($dff) from module CSRFile (D = \_GEN_284 [5:0], Q = \_T_83, rval = 6'000000).
+Adding EN signal on $auto$ff.cc:337:slice$2021 ($sdff) from module CSRFile (D = \_GEN_284 [5:0], Q = \_T_83).
+Adding SRST signal on $procdff$2003 ($dff) from module CSRFile (D = $procmux$1447_Y, Q = \reg_mtvec, rval = 0).
+Adding EN signal on $auto$ff.cc:337:slice$2025 ($sdff) from module CSRFile (D = \wdata, Q = \reg_mtvec).
+Adding EN signal on $procdff$2002 ($dff) from module CSRFile (D = \wdata, Q = \reg_mscratch).
+Adding EN signal on $procdff$1998 ($dff) from module CSRFile (D = { 20'00000000000000000000 \wdata [11] 3'000 \wdata [7] 3'000 \wdata [3] 3'000 }, Q = \reg_mie).
+Adding EN signal on $procdff$1997 ($dff) from module CSRFile (D = \wdata [29:0], Q = \reg_pmp_7_addr).
+Adding EN signal on $procdff$1996 ($dff) from module CSRFile (D = \wdata [24], Q = \reg_pmp_7_cfg_r).
+Adding EN signal on $procdff$1995 ($dff) from module CSRFile (D = \_T_3675, Q = \reg_pmp_7_cfg_w).
+Adding EN signal on $procdff$1994 ($dff) from module CSRFile (D = \wdata [26], Q = \reg_pmp_7_cfg_x).
+Adding SRST signal on $procdff$1993 ($dff) from module CSRFile (D = $procmux$1528_Y, Q = \reg_pmp_7_cfg_a, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$2047 ($sdff) from module CSRFile (D = \wdata [28:27], Q = \reg_pmp_7_cfg_a).
+Adding SRST signal on $procdff$1992 ($dff) from module CSRFile (D = $procmux$1535_Y, Q = \reg_pmp_7_cfg_l, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2051 ($sdff) from module CSRFile (D = \wdata [31], Q = \reg_pmp_7_cfg_l).
+Adding EN signal on $procdff$1991 ($dff) from module CSRFile (D = \wdata [29:0], Q = \reg_pmp_6_addr).
+Adding EN signal on $procdff$1990 ($dff) from module CSRFile (D = \wdata [16], Q = \reg_pmp_6_cfg_r).
+Adding EN signal on $procdff$1989 ($dff) from module CSRFile (D = \_T_3655, Q = \reg_pmp_6_cfg_w).
+Adding EN signal on $procdff$1988 ($dff) from module CSRFile (D = \wdata [18], Q = \reg_pmp_6_cfg_x).
+Adding SRST signal on $procdff$1987 ($dff) from module CSRFile (D = $procmux$1554_Y, Q = \reg_pmp_6_cfg_a, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$2067 ($sdff) from module CSRFile (D = \wdata [20:19], Q = \reg_pmp_6_cfg_a).
+Adding SRST signal on $procdff$1986 ($dff) from module CSRFile (D = $procmux$1561_Y, Q = \reg_pmp_6_cfg_l, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2071 ($sdff) from module CSRFile (D = \wdata [23], Q = \reg_pmp_6_cfg_l).
+Adding EN signal on $procdff$1985 ($dff) from module CSRFile (D = \wdata [29:0], Q = \reg_pmp_5_addr).
+Adding EN signal on $procdff$1984 ($dff) from module CSRFile (D = \wdata [8], Q = \reg_pmp_5_cfg_r).
+Adding EN signal on $procdff$1983 ($dff) from module CSRFile (D = \_T_3635, Q = \reg_pmp_5_cfg_w).
+Adding EN signal on $procdff$1982 ($dff) from module CSRFile (D = \wdata [10], Q = \reg_pmp_5_cfg_x).
+Adding SRST signal on $procdff$1981 ($dff) from module CSRFile (D = $procmux$1580_Y, Q = \reg_pmp_5_cfg_a, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$2087 ($sdff) from module CSRFile (D = \wdata [12:11], Q = \reg_pmp_5_cfg_a).
+Adding SRST signal on $procdff$1980 ($dff) from module CSRFile (D = $procmux$1587_Y, Q = \reg_pmp_5_cfg_l, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2091 ($sdff) from module CSRFile (D = \wdata [15], Q = \reg_pmp_5_cfg_l).
+Adding EN signal on $procdff$1966 ($dff) from module CSRFile (D = \wdata [16], Q = \reg_pmp_2_cfg_r).
+Adding EN signal on $procdff$1964 ($dff) from module CSRFile (D = \wdata [18], Q = \reg_pmp_2_cfg_x).
+Adding EN signal on $procdff$1979 ($dff) from module CSRFile (D = \wdata [29:0], Q = \reg_pmp_4_addr).
+Adding SRST signal on $procdff$1932 ($dff) from module CSRFile (D = $procmux$1396_Y, Q = \_T_93, rval = 58'0000000000000000000000000000000000000000000000000000000000).
+Adding EN signal on $auto$ff.cc:337:slice$2104 ($sdff) from module CSRFile (D = $procmux$1396_Y [57:26], Q = \_T_93 [57:26]).
+Adding EN signal on $auto$ff.cc:337:slice$2104 ($sdff) from module CSRFile (D = $procmux$1396_Y [25:0], Q = \_T_93 [25:0]).
+Adding SRST signal on $procdff$1969 ($dff) from module CSRFile (D = $procmux$1632_Y, Q = \reg_pmp_3_cfg_a, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$2111 ($sdff) from module CSRFile (D = \wdata [28:27], Q = \reg_pmp_3_cfg_a).
+Adding SRST signal on $procdff$1968 ($dff) from module CSRFile (D = $procmux$1639_Y, Q = \reg_pmp_3_cfg_l, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2115 ($sdff) from module CSRFile (D = \wdata [31], Q = \reg_pmp_3_cfg_l).
+Adding SRST signal on $procdff$1938 ($dff) from module CSRFile (D = $procmux$1832_Y, Q = \reg_dcsr_step, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2119 ($sdff) from module CSRFile (D = \wdata [2], Q = \reg_dcsr_step).
+Adding SRST signal on $procdff$1963 ($dff) from module CSRFile (D = $procmux$1658_Y, Q = \reg_pmp_2_cfg_a, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$2123 ($sdff) from module CSRFile (D = \wdata [20:19], Q = \reg_pmp_2_cfg_a).
+Adding SRST signal on $procdff$1962 ($dff) from module CSRFile (D = $procmux$1665_Y, Q = \reg_pmp_2_cfg_l, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2127 ($sdff) from module CSRFile (D = \wdata [23], Q = \reg_pmp_2_cfg_l).
+Adding EN signal on $procdff$1961 ($dff) from module CSRFile (D = \wdata [29:0], Q = \reg_pmp_1_addr).
+Adding EN signal on $procdff$1960 ($dff) from module CSRFile (D = \wdata [8], Q = \reg_pmp_1_cfg_r).
+Adding EN signal on $procdff$1959 ($dff) from module CSRFile (D = \_T_3635, Q = \reg_pmp_1_cfg_w).
+Adding EN signal on $procdff$1958 ($dff) from module CSRFile (D = \wdata [10], Q = \reg_pmp_1_cfg_x).
+Adding SRST signal on $procdff$1957 ($dff) from module CSRFile (D = $procmux$1684_Y, Q = \reg_pmp_1_cfg_a, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$2143 ($sdff) from module CSRFile (D = \wdata [12:11], Q = \reg_pmp_1_cfg_a).
+Adding SRST signal on $procdff$1956 ($dff) from module CSRFile (D = $procmux$1691_Y, Q = \reg_pmp_1_cfg_l, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2147 ($sdff) from module CSRFile (D = \wdata [15], Q = \reg_pmp_1_cfg_l).
+Adding EN signal on $procdff$1955 ($dff) from module CSRFile (D = \wdata [29:0], Q = \reg_pmp_0_addr).
+Adding EN signal on $procdff$1954 ($dff) from module CSRFile (D = \wdata [0], Q = \reg_pmp_0_cfg_r).
+Adding EN signal on $procdff$1953 ($dff) from module CSRFile (D = \_T_3615, Q = \reg_pmp_0_cfg_w).
+Adding EN signal on $procdff$1978 ($dff) from module CSRFile (D = \wdata [0], Q = \reg_pmp_4_cfg_r).
+Adding EN signal on $procdff$1977 ($dff) from module CSRFile (D = \_T_3615, Q = \reg_pmp_4_cfg_w).
+Adding EN signal on $procdff$1976 ($dff) from module CSRFile (D = \wdata [2], Q = \reg_pmp_4_cfg_x).
+Adding SRST signal on $procdff$1975 ($dff) from module CSRFile (D = $procmux$1606_Y, Q = \reg_pmp_4_cfg_a, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$2169 ($sdff) from module CSRFile (D = \wdata [4:3], Q = \reg_pmp_4_cfg_a).
+Adding SRST signal on $procdff$1974 ($dff) from module CSRFile (D = $procmux$1613_Y, Q = \reg_pmp_4_cfg_l, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2173 ($sdff) from module CSRFile (D = \wdata [7], Q = \reg_pmp_4_cfg_l).
+Adding EN signal on $procdff$1973 ($dff) from module CSRFile (D = \wdata [29:0], Q = \reg_pmp_3_addr).
+Adding EN signal on $procdff$1972 ($dff) from module CSRFile (D = \wdata [24], Q = \reg_pmp_3_cfg_r).
+Adding EN signal on $procdff$1971 ($dff) from module CSRFile (D = \_T_3675, Q = \reg_pmp_3_cfg_w).
+Adding EN signal on $procdff$1965 ($dff) from module CSRFile (D = \_T_3655, Q = \reg_pmp_2_cfg_w).
+Adding EN signal on $procdff$1970 ($dff) from module CSRFile (D = \wdata [26], Q = \reg_pmp_3_cfg_x).
+Adding EN signal on $procdff$1967 ($dff) from module CSRFile (D = \wdata [29:0], Q = \reg_pmp_2_addr).
+Adding EN signal on $procdff$1952 ($dff) from module CSRFile (D = \wdata [2], Q = \reg_pmp_0_cfg_x).
+Adding SRST signal on $procdff$1951 ($dff) from module CSRFile (D = $procmux$1710_Y, Q = \reg_pmp_0_cfg_a, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$2198 ($sdff) from module CSRFile (D = \wdata [4:3], Q = \reg_pmp_0_cfg_a).
+Adding SRST signal on $procdff$1950 ($dff) from module CSRFile (D = $procmux$1717_Y, Q = \reg_pmp_0_cfg_l, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2202 ($sdff) from module CSRFile (D = \wdata [7], Q = \reg_pmp_0_cfg_l).
+Adding EN signal on $procdff$1949 ($dff) from module CSRFile (D = \wdata, Q = \reg_bp_0_address).
+Adding SRST signal on $procdff$1948 ($dff) from module CSRFile (D = $procmux$1732_Y, Q = \reg_bp_0_control_r, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2209 ($sdff) from module CSRFile (D = \wdata [0], Q = \reg_bp_0_control_r).
+Adding SRST signal on $procdff$1947 ($dff) from module CSRFile (D = $procmux$1741_Y, Q = \reg_bp_0_control_w, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2213 ($sdff) from module CSRFile (D = \wdata [1], Q = \reg_bp_0_control_w).
+Adding SRST signal on $procdff$1946 ($dff) from module CSRFile (D = $procmux$1750_Y, Q = \reg_bp_0_control_x, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2217 ($sdff) from module CSRFile (D = \wdata [2], Q = \reg_bp_0_control_x).
+Adding EN signal on $procdff$1945 ($dff) from module CSRFile (D = \wdata [8:7], Q = \reg_bp_0_control_tmatch).
+Adding SRST signal on $procdff$1944 ($dff) from module CSRFile (D = $procmux$1768_Y, Q = \reg_bp_0_control_action, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2224 ($sdff) from module CSRFile (D = $procmux$1762_Y, Q = \reg_bp_0_control_action).
+Adding SRST signal on $procdff$1943 ($dff) from module CSRFile (D = $procmux$1777_Y, Q = \reg_bp_0_control_dmode, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2228 ($sdff) from module CSRFile (D = \_T_3520, Q = \reg_bp_0_control_dmode).
+Adding SRST signal on $procdff$1942 ($dff) from module CSRFile (D = $procmux$1782_Y, Q = \reg_singleStepped, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2232 ($sdff) from module CSRFile (D = 1'1, Q = \reg_singleStepped).
+Adding EN signal on $procdff$1941 ($dff) from module CSRFile (D = \wdata, Q = \reg_dscratch).
+Adding SRST signal on $procdff$1939 ($dff) from module CSRFile (D = $procmux$1825_Y, Q = \reg_debug, rval = 1'0).
+Adding EN signal on $procdff$1933 ($dff) from module CSRFile (D = 1'0, Q = \reg_mstatus_spp).
+Adding SRST signal on $procdff$1935 ($dff) from module CSRFile (D = $procmux$1888_Y, Q = \reg_mstatus_mie, rval = 1'0).
+Adding SRST signal on $procdff$1936 ($dff) from module CSRFile (D = $procmux$1851_Y, Q = \reg_dcsr_ebreakm, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2240 ($sdff) from module CSRFile (D = \wdata [15], Q = \reg_dcsr_ebreakm).
+Adding SRST signal on $procdff$1934 ($dff) from module CSRFile (D = $procmux$1925_Y, Q = \reg_mstatus_mpie, rval = 1'0).
+Adding SRST signal on $procdff$1937 ($dff) from module CSRFile (D = $procmux$1844_Y, Q = \reg_dcsr_cause, rval = 3'000).
+Adding EN signal on $auto$ff.cc:337:slice$2245 ($sdff) from module CSRFile (D = $procmux$1838_Y, Q = \reg_dcsr_cause).
+Adding SRST signal on $procdff$1930 ($dff) from module CSRFile (D = $procmux$1401_Y, Q = \reg_wfi, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$2251 ($sdff) from module CSRFile (D = 1'1, Q = \reg_wfi).
+Adding SRST signal on $procdff$1931 ($dff) from module CSRFile (D = \_GEN_282 [5:0], Q = \_T_91, rval = 6'000000).
+Adding EN signal on $auto$ff.cc:337:slice$2255 ($sdff) from module CSRFile (D = \_GEN_282 [5:0], Q = \_T_91).
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$2238 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 1 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 2 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 4 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 5 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 6 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 8 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 9 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 10 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 12 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 13 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 14 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 15 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 16 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 17 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 18 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 19 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 20 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 21 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 22 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 23 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 24 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 25 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 26 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 27 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 28 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 29 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 30 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+Setting constant 0-bit at position 31 on $auto$ff.cc:337:slice$2032 ($dffe) from module CSRFile.
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+Removed 176 unused cells and 176 unused wires.
+<suppressed ~193 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \CSRFile..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~229 debug messages>
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \CSRFile.
+Performed a total of 0 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSRFile'.
+Computing hashes of 779 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Computing hashes of 738 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+<suppressed ~123 debug messages>
+Removed a total of 41 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+Removed 0 unused cells and 41 unused wires.
+<suppressed ~1 debug messages>
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+
+3.9.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \CSRFile..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~229 debug messages>
+
+3.9.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \CSRFile.
+Performed a total of 0 changes.
+
+3.9.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSRFile'.
+Computing hashes of 738 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Removed a total of 0 cells.
+
+3.9.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+
+3.9.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+
+3.9.23. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 5 bits (of 6) from port B of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1108$707 ($add).
+Removed top 57 bits (of 58) from port B of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1110$708 ($add).
+Removed top 5 bits (of 6) from port B of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1114$710 ($add).
+Removed top 57 bits (of 58) from port B of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1116$711 ($add).
+Removed top 20 bits (of 32) from port A of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1121$713 ($and).
+Removed top 20 bits (of 32) from port B of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1121$713 ($and).
+Removed top 20 bits (of 32) from port Y of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1121$713 ($and).
+Removed top 20 bits (of 32) from port A of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1123$714 ($not).
+Removed top 16 bits (of 32) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1125$716 ($mux).
+Removed top 1 bits (of 4) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1175$741 ($mux).
+Removed top 30 bits (of 31) from port B of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1207$770 ($add).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1209$772 ($and).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1209$772 ($and).
+Removed top 1 bits (of 31) from port B of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1209$772 ($and).
+Removed top 30 bits (of 31) from port B of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1213$773 ($add).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1215$775 ($and).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1215$775 ($and).
+Removed top 1 bits (of 31) from port B of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1215$775 ($and).
+Removed top 30 bits (of 31) from port B of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1219$776 ($add).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1221$778 ($and).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1221$778 ($and).
+Removed top 1 bits (of 31) from port B of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1221$778 ($and).
+Removed top 30 bits (of 31) from port B of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1225$779 ($add).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1227$781 ($and).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1227$781 ($and).
+Removed top 1 bits (of 31) from port B of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1227$781 ($and).
+Removed top 30 bits (of 31) from port B of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1231$782 ($add).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1233$784 ($and).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1233$784 ($and).
+Removed top 1 bits (of 31) from port B of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1233$784 ($and).
+Removed top 30 bits (of 31) from port B of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1237$785 ($add).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1239$787 ($and).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1239$787 ($and).
+Removed top 1 bits (of 31) from port B of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1239$787 ($and).
+Removed top 30 bits (of 31) from port B of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1243$788 ($add).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1245$790 ($and).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1245$790 ($and).
+Removed top 1 bits (of 31) from port B of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1245$790 ($and).
+Removed top 30 bits (of 31) from port B of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1249$791 ($add).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1251$793 ($and).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1251$793 ($and).
+Removed top 1 bits (of 31) from port B of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1251$793 ($and).
+Removed top 25 bits (of 32) from port A of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1261$795 ($not).
+Removed top 30 bits (of 32) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1269$799 ($or).
+Removed top 30 bits (of 32) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1273$802 ($or).
+Removed top 1 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1285$804 ($eq).
+Removed top 1 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1286$805 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1287$806 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1288$807 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1289$808 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1290$809 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1291$810 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1292$811 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1293$812 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1294$813 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1295$814 ($eq).
+Removed top 1 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1296$815 ($eq).
+Removed top 1 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1297$816 ($eq).
+Removed top 1 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1298$817 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1303$822 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1304$823 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1305$824 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1306$825 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1307$826 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1308$827 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1309$828 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1310$829 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1311$830 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1312$831 ($eq).
+Removed top 1 bits (of 2) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1328$844 ($eq).
+Removed top 1 bits (of 2) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1334$850 ($eq).
+Removed top 1 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1343$858 ($eq).
+Removed top 1 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1344$859 ($eq).
+Removed top 1 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1345$860 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1346$861 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1347$862 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1348$863 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1349$864 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1350$865 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1351$866 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1352$867 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1353$868 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1354$869 ($eq).
+Removed top 1 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1356$871 ($eq).
+Removed top 1 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1357$872 ($eq).
+Removed top 1 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1358$873 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1361$876 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1364$879 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1367$882 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1370$885 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1373$888 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1376$891 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1379$894 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1382$897 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1385$900 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1388$903 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1391$906 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1394$909 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1397$912 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1400$915 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1403$918 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1406$921 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1409$924 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1412$927 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1415$930 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1418$933 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1421$936 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1424$939 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1427$942 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1430$945 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1433$948 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1436$951 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1439$954 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1442$957 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1445$960 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1450$965 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1451$966 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1452$967 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1453$968 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1454$969 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1455$970 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1456$971 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1457$972 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1458$973 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1459$974 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1460$975 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1461$976 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1462$977 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1463$978 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1464$979 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1465$980 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1466$981 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1467$982 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1468$983 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1469$984 ($eq).
+Removed top 1 bits (of 12) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1470$985 ($eq).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1612$1126 ($ge).
+Removed top 2 bits (of 12) from port B of cell CSRFile.$le$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1613$1127 ($le).
+Removed top 3 bits (of 12) from port B of cell CSRFile.$ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1615$1129 ($ge).
+Removed top 3 bits (of 12) from port B of cell CSRFile.$le$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1616$1130 ($le).
+Removed top 4 bits (of 8) from port B of cell CSRFile.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1623$1135 ($eq).
+Removed top 8 bits (of 12) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1637$1145 ($mux).
+Removed top 8 bits (of 12) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1638$1146 ($mux).
+Removed top 25 bits (of 32) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1650$1150 ($mux).
+Removed top 2 bits (of 32) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1683$1181 ($mux).
+Removed top 19 bits (of 32) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1686$1184 ($mux).
+Removed top 4 bits (of 16) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1688$1186 ($mux).
+Removed top 20 bits (of 32) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1689$1187 ($mux).
+Removed top 1 bits (of 32) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1694$1192 ($mux).
+Removed top 31 bits (of 32) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1711$1209 ($mux).
+Removed top 2 bits (of 32) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1712$1210 ($mux).
+Removed top 2 bits (of 32) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1713$1211 ($or).
+Removed top 19 bits (of 32) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1715$1213 ($or).
+Removed top 20 bits (of 32) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1718$1215 ($or).
+Removed top 20 bits (of 32) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1719$1216 ($or).
+Removed top 1 bits (of 32) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1724$1221 ($or).
+Removed top 32 bits (of 64) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1728$1224 ($or).
+Removed top 32 bits (of 64) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1731$1226 ($or).
+Removed top 32 bits (of 64) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1733$1227 ($or).
+Removed top 32 bits (of 64) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1735$1228 ($or).
+Removed top 32 bits (of 64) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1737$1229 ($or).
+Removed top 34 bits (of 64) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1739$1230 ($or).
+Removed top 34 bits (of 64) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1741$1231 ($or).
+Removed top 34 bits (of 64) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1743$1232 ($or).
+Removed top 34 bits (of 64) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1745$1233 ($or).
+Removed top 34 bits (of 64) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1747$1234 ($or).
+Removed top 34 bits (of 64) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1749$1235 ($or).
+Removed top 34 bits (of 64) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1751$1236 ($or).
+Removed top 34 bits (of 64) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1753$1237 ($or).
+Removed top 63 bits (of 64) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1755$1238 ($or).
+Removed top 34 bits (of 64) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1757$1239 ($or).
+Removed top 32 bits (of 64) from port Y of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1757$1239 ($or).
+Removed top 32 bits (of 64) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1757$1239 ($or).
+Removed top 28 bits (of 32) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1775$1249 ($or).
+Removed top 19 bits (of 32) from port Y of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1776$1250 ($not).
+Removed top 19 bits (of 32) from port A of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1776$1250 ($not).
+Removed top 19 bits (of 32) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1779$1253 ($or).
+Removed top 2 bits (of 32) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1806$1264 ($mux).
+Removed top 2 bits (of 32) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1807$1265 ($or).
+Removed top 4 bits (of 32) from port Y of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1808$1266 ($and).
+Removed top 4 bits (of 32) from port A of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1808$1266 ($and).
+Removed top 4 bits (of 32) from port B of cell CSRFile.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1808$1266 ($and).
+Removed top 58 bits (of 64) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1918$1341 ($mux).
+Removed top 58 bits (of 64) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1919$1342 ($mux).
+Removed top 28 bits (of 32) from port B of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1971$1362 ($add).
+Removed top 16 bits (of 32) from port Y of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1124$715 ($not).
+Removed top 16 bits (of 32) from port A of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1124$715 ($not).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1208$771 ($not).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1208$771 ($not).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1214$774 ($not).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1214$774 ($not).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1220$777 ($not).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1220$777 ($not).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1226$780 ($not).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1226$780 ($not).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1232$783 ($not).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1232$783 ($not).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1238$786 ($not).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1238$786 ($not).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1244$789 ($not).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1244$789 ($not).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1250$792 ($not).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1250$792 ($not).
+Removed top 32 bits (of 64) from port Y of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1755$1238 ($or).
+Removed top 32 bits (of 64) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1755$1238 ($or).
+Removed top 19 bits (of 32) from port Y of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1775$1249 ($or).
+Removed top 19 bits (of 32) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1775$1249 ($or).
+Removed top 58 bits (of 64) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1791$1259 ($mux).
+Removed top 58 bits (of 64) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1799$1261 ($mux).
+Removed top 4 bits (of 32) from port Y of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1807$1265 ($or).
+Removed top 2 bits (of 30) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1807$1265 ($or).
+Removed top 4 bits (of 32) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1807$1265 ($or).
+Removed top 16 bits (of 32) from port Y of cell CSRFile.$not$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1123$714 ($not).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1207$770 ($add).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1207$770 ($add).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1213$773 ($add).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1213$773 ($add).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1219$776 ($add).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1219$776 ($add).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1225$779 ($add).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1225$779 ($add).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1231$782 ($add).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1231$782 ($add).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1237$785 ($add).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1237$785 ($add).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1243$788 ($add).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1243$788 ($add).
+Removed top 1 bits (of 31) from port Y of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1249$791 ($add).
+Removed top 1 bits (of 31) from port A of cell CSRFile.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1249$791 ($add).
+Removed top 32 bits (of 64) from port Y of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1753$1237 ($or).
+Removed top 32 bits (of 64) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1753$1237 ($or).
+Removed top 58 bits (of 64) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1787$1258 ($mux).
+Removed top 58 bits (of 64) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1795$1260 ($mux).
+Removed top 2 bits (of 30) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1806$1264 ($mux).
+Removed top 32 bits (of 64) from port Y of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1751$1236 ($or).
+Removed top 32 bits (of 64) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1751$1236 ($or).
+Removed top 32 bits (of 64) from port Y of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1749$1235 ($or).
+Removed top 32 bits (of 64) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1749$1235 ($or).
+Removed top 32 bits (of 64) from port Y of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1747$1234 ($or).
+Removed top 32 bits (of 64) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1747$1234 ($or).
+Removed top 32 bits (of 64) from port Y of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1745$1233 ($or).
+Removed top 32 bits (of 64) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1745$1233 ($or).
+Removed top 32 bits (of 64) from port Y of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1743$1232 ($or).
+Removed top 32 bits (of 64) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1743$1232 ($or).
+Removed top 32 bits (of 64) from port Y of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1741$1231 ($or).
+Removed top 32 bits (of 64) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1741$1231 ($or).
+Removed top 32 bits (of 64) from port Y of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1739$1230 ($or).
+Removed top 32 bits (of 64) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1739$1230 ($or).
+Removed top 32 bits (of 64) from port Y of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1737$1229 ($or).
+Removed top 32 bits (of 64) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1737$1229 ($or).
+Removed top 32 bits (of 64) from port Y of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1735$1228 ($or).
+Removed top 32 bits (of 64) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1735$1228 ($or).
+Removed top 32 bits (of 64) from port Y of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1733$1227 ($or).
+Removed top 32 bits (of 64) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1733$1227 ($or).
+Removed top 32 bits (of 64) from port Y of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1731$1226 ($or).
+Removed top 32 bits (of 64) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1731$1226 ($or).
+Removed top 32 bits (of 64) from port Y of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1729$1225 ($or).
+Removed top 32 bits (of 64) from port A of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1729$1225 ($or).
+Removed top 32 bits (of 64) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1729$1225 ($or).
+Removed top 32 bits (of 64) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1698$1196 ($mux).
+Removed top 32 bits (of 64) from port Y of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1728$1224 ($or).
+Removed top 32 bits (of 64) from port B of cell CSRFile.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1728$1224 ($or).
+Removed top 32 bits (of 64) from mux cell CSRFile.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1697$1195 ($mux).
+Removed top 4 bits (of 32) from wire CSRFile._T_3502.
+Removed top 4 bits (of 32) from wire CSRFile._T_3497.
+Removed top 4 bits (of 32) from wire CSRFile._T_3496.
+Removed top 58 bits (of 64) from wire CSRFile._GEN_136.
+Removed top 58 bits (of 64) from wire CSRFile._GEN_134.
+Removed top 58 bits (of 64) from wire CSRFile._GEN_132.
+Removed top 58 bits (of 64) from wire CSRFile._GEN_130.
+Removed top 20 bits (of 32) from wire CSRFile._T_3421.
+Removed top 19 bits (of 32) from wire CSRFile._T_3376.
+Removed top 19 bits (of 32) from wire CSRFile._T_3375.
+Removed top 19 bits (of 32) from wire CSRFile._T_3374.
+Removed top 34 bits (of 64) from wire CSRFile._GEN_439.
+Removed top 32 bits (of 64) from wire CSRFile._T_1740.
+Removed top 63 bits (of 64) from wire CSRFile._GEN_438.
+Removed top 32 bits (of 64) from wire CSRFile._T_1730.
+Removed top 32 bits (of 64) from wire CSRFile._T_1729.
+Removed top 32 bits (of 64) from wire CSRFile._T_1728.
+Removed top 32 bits (of 64) from wire CSRFile._T_1727.
+Removed top 32 bits (of 64) from wire CSRFile._T_1726.
+Removed top 32 bits (of 64) from wire CSRFile._T_1725.
+Removed top 32 bits (of 64) from wire CSRFile._T_1724.
+Removed top 32 bits (of 64) from wire CSRFile._T_1723.
+Removed top 32 bits (of 64) from wire CSRFile._T_1720.
+Removed top 32 bits (of 64) from wire CSRFile._T_1719.
+Removed top 32 bits (of 64) from wire CSRFile._T_1718.
+Removed top 32 bits (of 64) from wire CSRFile._T_1717.
+Removed top 32 bits (of 64) from wire CSRFile._T_1629.
+Removed top 32 bits (of 64) from wire CSRFile._T_1628.
+Removed top 20 bits (of 32) from wire CSRFile._GEN_424.
+Removed top 2 bits (of 32) from wire CSRFile._T_1612.
+Removed top 31 bits (of 32) from wire CSRFile._T_1610.
+Removed top 32 bits (of 64) from wire CSRFile._T_1499.
+Removed top 32 bits (of 64) from wire CSRFile._T_1498.
+Removed top 1 bits (of 32) from wire CSRFile._T_1495.
+Removed top 20 bits (of 32) from wire CSRFile._T_1489.
+Removed top 4 bits (of 16) from wire CSRFile._T_1488.
+Removed top 19 bits (of 32) from wire CSRFile._T_1486.
+Removed top 2 bits (of 32) from wire CSRFile._T_1483.
+Removed top 8 bits (of 12) from wire CSRFile.debugTVec.
+Removed top 8 bits (of 12) from wire CSRFile._T_1108.
+Removed top 2 bits (of 32) from wire CSRFile._T_712.
+Removed top 2 bits (of 32) from wire CSRFile._T_709.
+Removed top 2 bits (of 32) from wire CSRFile._T_706.
+Removed top 3 bits (of 32) from wire CSRFile._T_703.
+Removed top 2 bits (of 32) from wire CSRFile._T_700.
+Removed top 16 bits (of 32) from wire CSRFile._T_421.
+Removed top 4 bits (of 32) from wire CSRFile._T_403.
+Removed top 4 bits (of 7) from wire CSRFile._T_395.
+Removed top 24 bits (of 32) from wire CSRFile.read_mstatus.
+Removed top 11 bits (of 19) from wire CSRFile._T_364.
+Removed top 3 bits (of 7) from wire CSRFile._T_356.
+Removed top 1 bits (of 31) from wire CSRFile._T_349.
+Removed top 1 bits (of 31) from wire CSRFile._T_348.
+Removed top 1 bits (of 31) from wire CSRFile._T_347.
+Removed top 1 bits (of 31) from wire CSRFile._T_340.
+Removed top 1 bits (of 31) from wire CSRFile._T_339.
+Removed top 1 bits (of 31) from wire CSRFile._T_338.
+Removed top 1 bits (of 31) from wire CSRFile._T_331.
+Removed top 1 bits (of 31) from wire CSRFile._T_330.
+Removed top 1 bits (of 31) from wire CSRFile._T_329.
+Removed top 1 bits (of 31) from wire CSRFile._T_322.
+Removed top 1 bits (of 31) from wire CSRFile._T_321.
+Removed top 1 bits (of 31) from wire CSRFile._T_320.
+Removed top 1 bits (of 31) from wire CSRFile._T_313.
+Removed top 1 bits (of 31) from wire CSRFile._T_312.
+Removed top 1 bits (of 31) from wire CSRFile._T_311.
+Removed top 1 bits (of 31) from wire CSRFile._T_304.
+Removed top 1 bits (of 31) from wire CSRFile._T_303.
+Removed top 1 bits (of 31) from wire CSRFile._T_302.
+Removed top 1 bits (of 31) from wire CSRFile._T_295.
+Removed top 1 bits (of 31) from wire CSRFile._T_294.
+Removed top 1 bits (of 31) from wire CSRFile._T_293.
+Removed top 1 bits (of 31) from wire CSRFile._T_286.
+Removed top 1 bits (of 31) from wire CSRFile._T_285.
+Removed top 1 bits (of 31) from wire CSRFile._T_284.
+Removed top 1 bits (of 4) from wire CSRFile._T_249.
+Removed top 16 bits (of 32) from wire CSRFile.m_interrupts.
+Removed top 16 bits (of 32) from wire CSRFile._T_118.
+Removed top 16 bits (of 32) from wire CSRFile._T_116.
+Removed top 20 bits (of 32) from wire CSRFile.pending_interrupts.
+Removed top 20 bits (of 32) from wire CSRFile._GEN_417.
+Removed top 4 bits (of 16) from wire CSRFile.read_mip.
+Removed top 4 bits (of 16) from wire CSRFile._T_112.
+Removed top 20 bits (of 32) from wire CSRFile.reg_mie.
+Removed top 58 bits (of 64) from wire CSRFile._GEN_282.
+Removed top 58 bits (of 64) from wire CSRFile._GEN_284.
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+Removed 0 unused cells and 86 unused wires.
+<suppressed ~1 debug messages>
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module CSRFile:
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1971$1362 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1249$791 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1243$788 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1237$785 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1231$782 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1225$779 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1219$776 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1213$773 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1207$770 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1116$711 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1114$710 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1110$708 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1108$707 ($add).
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1108$707.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1110$708.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1114$710.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1116$711.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1207$770.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1213$773.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1219$776.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1225$779.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1231$782.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1237$785.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1243$788.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1249$791.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1971$1362.
+  creating $alu model for $gt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1928$1351 ($gt): new $alu
+  creating $alu model for $le$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1616$1130 ($le): new $alu
+  creating $alu model for $ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1615$1129 ($ge): new $alu
+  creating $alu model for $le$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1613$1127 ($le): new $alu
+  creating $alu model for $ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1612$1126 ($ge): new $alu
+  creating $alu model for $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1353$868 ($eq): merged with $le$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1613$1127.
+  creating $alu model for $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1351$866 ($eq): merged with $ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1612$1126.
+  creating $alu cell for $ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1612$1126, $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1351$866: $auto$alumacc.cc:512:replace_alu$2351
+  creating $alu cell for $le$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1613$1127, $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1353$868: $auto$alumacc.cc:512:replace_alu$2364
+  creating $alu cell for $ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1615$1129: $auto$alumacc.cc:512:replace_alu$2373
+  creating $alu cell for $le$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1616$1130: $auto$alumacc.cc:512:replace_alu$2386
+  creating $alu cell for $gt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1928$1351: $auto$alumacc.cc:512:replace_alu$2395
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1971$1362: $auto$alumacc.cc:512:replace_alu$2406
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1249$791: $auto$alumacc.cc:512:replace_alu$2409
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1243$788: $auto$alumacc.cc:512:replace_alu$2412
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1237$785: $auto$alumacc.cc:512:replace_alu$2415
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1231$782: $auto$alumacc.cc:512:replace_alu$2418
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1225$779: $auto$alumacc.cc:512:replace_alu$2421
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1219$776: $auto$alumacc.cc:512:replace_alu$2424
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1213$773: $auto$alumacc.cc:512:replace_alu$2427
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1207$770: $auto$alumacc.cc:512:replace_alu$2430
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1116$711: $auto$alumacc.cc:512:replace_alu$2433
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1114$710: $auto$alumacc.cc:512:replace_alu$2436
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1110$708: $auto$alumacc.cc:512:replace_alu$2439
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1108$707: $auto$alumacc.cc:512:replace_alu$2442
+  created 18 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+<suppressed ~5 debug messages>
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSRFile'.
+Computing hashes of 753 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Computing hashes of 752 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \CSRFile..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~229 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \CSRFile.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSRFile'.
+Computing hashes of 752 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+Removed 1 unused cells and 14 unused wires.
+<suppressed ~3 debug messages>
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+
+3.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \CSRFile..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~229 debug messages>
+
+3.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \CSRFile.
+Performed a total of 0 changes.
+
+3.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSRFile'.
+Computing hashes of 750 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Removed a total of 0 cells.
+
+3.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+
+3.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+
+3.15.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+<suppressed ~306 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSRFile'.
+Computing hashes of 758 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Computing hashes of 752 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+<suppressed ~18 debug messages>
+Removed a total of 6 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+Removed 0 unused cells and 95 unused wires.
+<suppressed ~1 debug messages>
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSRFile'.
+Computing hashes of 752 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \CSRFile..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~213 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \CSRFile.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1806$1264:
+      Old ports: A=28'0000000000000000000000000000, B={ \reg_bp_0_control_dmode 14'00010000000000 \reg_bp_0_control_action 3'000 \reg_bp_0_control_tmatch 4'1000 \reg_bp_0_control_x \reg_bp_0_control_w \reg_bp_0_control_r }, Y=\_T_3496
+      New ports: A=8'00000000, B={ \reg_bp_0_control_dmode \reg_bp_0_control_action \reg_bp_0_control_tmatch 1'1 \reg_bp_0_control_x \reg_bp_0_control_w \reg_bp_0_control_r }, Y={ \_T_3496 [27] \_T_3496 [12] \_T_3496 [8:6] \_T_3496 [2:0] }
+      New connections: { \_T_3496 [26:13] \_T_3496 [11:9] \_T_3496 [5:3] } = { 3'000 \_T_3496 [6] 16'0000000000000000 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1712$1210:
+      Old ports: A=30'000000000000000000000000000000, B=30'100000000110000001000000000100, Y=\_GEN_439
+      New ports: A=1'0, B=1'1, Y=\_GEN_439 [2]
+      New connections: { \_GEN_439 [29:3] \_GEN_439 [1:0] } = { \_GEN_439 [2] 8'00000000 \_GEN_439 [2] \_GEN_439 [2] 6'000000 \_GEN_439 [2] 11'00000000000 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1702$1200:
+      Old ports: A=0, B={ \reg_pmp_7_cfg_l 2'00 \reg_pmp_7_cfg_a \reg_pmp_7_cfg_x \reg_pmp_7_cfg_w \reg_pmp_7_cfg_r \reg_pmp_6_cfg_l 2'00 \reg_pmp_6_cfg_a \reg_pmp_6_cfg_x \reg_pmp_6_cfg_w \reg_pmp_6_cfg_r \reg_pmp_5_cfg_l 2'00 \reg_pmp_5_cfg_a \reg_pmp_5_cfg_x \reg_pmp_5_cfg_w \reg_pmp_5_cfg_r \reg_pmp_4_cfg_l 2'00 \reg_pmp_4_cfg_a \reg_pmp_4_cfg_x \reg_pmp_4_cfg_w \reg_pmp_4_cfg_r }, Y=\_T_1590
+      New ports: A=24'000000000000000000000000, B={ \reg_pmp_7_cfg_l \reg_pmp_7_cfg_a \reg_pmp_7_cfg_x \reg_pmp_7_cfg_w \reg_pmp_7_cfg_r \reg_pmp_6_cfg_l \reg_pmp_6_cfg_a \reg_pmp_6_cfg_x \reg_pmp_6_cfg_w \reg_pmp_6_cfg_r \reg_pmp_5_cfg_l \reg_pmp_5_cfg_a \reg_pmp_5_cfg_x \reg_pmp_5_cfg_w \reg_pmp_5_cfg_r \reg_pmp_4_cfg_l \reg_pmp_4_cfg_a \reg_pmp_4_cfg_x \reg_pmp_4_cfg_w \reg_pmp_4_cfg_r }, Y={ \_T_1590 [31] \_T_1590 [28:23] \_T_1590 [20:15] \_T_1590 [12:7] \_T_1590 [4:0] }
+      New connections: { \_T_1590 [30:29] \_T_1590 [22:21] \_T_1590 [14:13] \_T_1590 [6:5] } = 8'00000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1701$1199:
+      Old ports: A=0, B={ \reg_pmp_3_cfg_l 2'00 \reg_pmp_3_cfg_a \reg_pmp_3_cfg_x \reg_pmp_3_cfg_w \reg_pmp_3_cfg_r \reg_pmp_2_cfg_l 2'00 \reg_pmp_2_cfg_a \reg_pmp_2_cfg_x \reg_pmp_2_cfg_w \reg_pmp_2_cfg_r \reg_pmp_1_cfg_l 2'00 \reg_pmp_1_cfg_a \reg_pmp_1_cfg_x \reg_pmp_1_cfg_w \reg_pmp_1_cfg_r \reg_pmp_0_cfg_l 2'00 \reg_pmp_0_cfg_a \reg_pmp_0_cfg_x \reg_pmp_0_cfg_w \reg_pmp_0_cfg_r }, Y=\_T_1589
+      New ports: A=24'000000000000000000000000, B={ \reg_pmp_3_cfg_l \reg_pmp_3_cfg_a \reg_pmp_3_cfg_x \reg_pmp_3_cfg_w \reg_pmp_3_cfg_r \reg_pmp_2_cfg_l \reg_pmp_2_cfg_a \reg_pmp_2_cfg_x \reg_pmp_2_cfg_w \reg_pmp_2_cfg_r \reg_pmp_1_cfg_l \reg_pmp_1_cfg_a \reg_pmp_1_cfg_x \reg_pmp_1_cfg_w \reg_pmp_1_cfg_r \reg_pmp_0_cfg_l \reg_pmp_0_cfg_a \reg_pmp_0_cfg_x \reg_pmp_0_cfg_w \reg_pmp_0_cfg_r }, Y={ \_T_1589 [31] \_T_1589 [28:23] \_T_1589 [20:15] \_T_1589 [12:7] \_T_1589 [4:0] }
+      New connections: { \_T_1589 [30:29] \_T_1589 [22:21] \_T_1589 [14:13] \_T_1589 [6:5] } = 8'00000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1694$1192:
+      Old ports: A=31'0000000000000000000000000000000, B={ 15'100000000000000 \reg_dcsr_ebreakm 6'000000 \reg_dcsr_cause 3'000 \reg_dcsr_step 2'11 }, Y=\_T_1495
+      New ports: A=6'000000, B={ \reg_dcsr_ebreakm \reg_dcsr_cause \reg_dcsr_step 1'1 }, Y={ \_T_1495 [15] \_T_1495 [8:6] \_T_1495 [2] \_T_1495 [0] }
+      New connections: { \_T_1495 [30:16] \_T_1495 [14:9] \_T_1495 [5:3] \_T_1495 [1] } = { \_T_1495 [0] 23'00000000000000000000000 \_T_1495 [0] }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1689$1187:
+      Old ports: A=12'000000000000, B={ \reg_mie [11] 3'000 \reg_mie [7] 3'000 \reg_mie [3] 3'000 }, Y=\_T_1489
+      New ports: A=3'000, B={ \reg_mie [11] \reg_mie [7] \reg_mie [3] }, Y={ \_T_1489 [11] \_T_1489 [7] \_T_1489 [3] }
+      New connections: { \_T_1489 [10:8] \_T_1489 [6:4] \_T_1489 [2:0] } = 9'000000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1688$1186:
+      Old ports: A=12'000000000000, B={ \io_interrupts_meip 3'000 \io_interrupts_mtip 3'000 \io_interrupts_msip 3'000 }, Y=\_GEN_424
+      New ports: A=3'000, B={ \io_interrupts_meip \io_interrupts_mtip \io_interrupts_msip }, Y={ \_GEN_424 [11] \_GEN_424 [7] \_GEN_424 [3] }
+      New connections: { \_GEN_424 [10:8] \_GEN_424 [6:4] \_GEN_424 [2:0] } = 9'000000000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1686$1184:
+      Old ports: A=13'0000000000000, B={ 5'11000 \reg_mstatus_mpie 3'000 \reg_mstatus_mie 3'000 }, Y=\_T_1486
+      New ports: A=3'000, B={ 1'1 \reg_mstatus_mpie \reg_mstatus_mie }, Y={ \_T_1486 [11] \_T_1486 [7] \_T_1486 [3] }
+      New connections: { \_T_1486 [12] \_T_1486 [10:8] \_T_1486 [6:4] \_T_1486 [2:0] } = { \_T_1486 [11] 9'000000000 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1683$1181:
+      Old ports: A=30'000000000000000000000000000000, B={ 2'10 \reg_bp_0_control_dmode 14'00010000000000 \reg_bp_0_control_action 3'000 \reg_bp_0_control_tmatch 4'1000 \reg_bp_0_control_x \reg_bp_0_control_w \reg_bp_0_control_r }, Y=\_T_1483
+      New ports: A=8'00000000, B={ \reg_bp_0_control_dmode \reg_bp_0_control_action \reg_bp_0_control_tmatch 1'1 \reg_bp_0_control_x \reg_bp_0_control_w \reg_bp_0_control_r }, Y={ \_T_1483 [27] \_T_1483 [12] \_T_1483 [8:6] \_T_1483 [2:0] }
+      New connections: { \_T_1483 [29:28] \_T_1483 [26:13] \_T_1483 [11:9] \_T_1483 [5:3] } = { \_T_1483 [6] 4'0000 \_T_1483 [6] 16'0000000000000000 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1650$1150:
+      Old ports: A={ \read_mtvec [6:2] 2'00 }, B={ \cause [4:0] 2'00 }, Y=\notDebugTVec [6:0]
+      New ports: A=\read_mtvec [6:2], B=\cause [4:0], Y=\notDebugTVec [6:2]
+      New connections: \notDebugTVec [1:0] = 2'00
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1637$1145:
+      Old ports: A=4'1000, B=4'0000, Y=\_T_1108
+      New ports: A=1'1, B=1'0, Y=\_T_1108 [3]
+      New connections: \_T_1108 [2:0] = 3'000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1267$798:
+      Old ports: A=2'11, B=2'01, Y=\_T_406
+      New ports: A=1'1, B=1'0, Y=\_T_406 [1]
+      New connections: \_T_406 [0] = 1'1
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1259$794:
+      Old ports: A=7'0000010, B=7'1111110, Y=\_T_381
+      New ports: A=1'0, B=1'1, Y=\_T_381 [2]
+      New connections: { \_T_381 [6:3] \_T_381 [1:0] } = { \_T_381 [2] \_T_381 [2] \_T_381 [2] \_T_381 [2] 2'10 }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1175$741:
+      Old ports: A=3'100, B=3'000, Y=\_T_249
+      New ports: A=1'1, B=1'0, Y=\_T_249 [2]
+      New connections: \_T_249 [1:0] = 2'00
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1125$716:
+      Old ports: A=16'0000000000000000, B={ 4'0000 \_T_118 [11] 3'000 \_T_118 [7] 3'000 \_T_118 [3] 3'000 }, Y=\m_interrupts
+      New ports: A=3'000, B={ \_T_118 [11] \_T_118 [7] \_T_118 [3] }, Y={ \m_interrupts [11] \m_interrupts [7] \m_interrupts [3] }
+      New connections: { \m_interrupts [15:12] \m_interrupts [10:8] \m_interrupts [6:4] \m_interrupts [2:0] } = 13'0000000000000
+  Optimizing cells in module \CSRFile.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1638$1146:
+      Old ports: A=4'0000, B=\_T_1108, Y=\debugTVec
+      New ports: A=1'0, B=\_T_1108 [3], Y=\debugTVec [3]
+      New connections: \debugTVec [2:0] = 3'000
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1176$742:
+      Old ports: A={ 1'0 \_T_249 }, B=4'1000, Y=\_T_250
+      New ports: A={ 1'0 \_T_249 [2] }, B=2'10, Y=\_T_250 [3:2]
+      New connections: \_T_250 [1:0] = 2'00
+  Optimizing cells in module \CSRFile.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1651$1151:
+      Old ports: A={ \reg_mtvec [31:7] \notDebugTVec [6:0] }, B={ 28'0000000000000000000010000000 \debugTVec }, Y=\tvec
+      New ports: A={ \reg_mtvec [31:7] \notDebugTVec [6:2] }, B={ 28'0000000000000000000010000000 \debugTVec [3] 1'0 }, Y=\tvec [31:2]
+      New connections: \tvec [1:0] = 2'00
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1177$743:
+      Old ports: A=\_T_250, B=4'0101, Y=\_T_251
+      New ports: A={ \_T_250 [3:2] 1'0 }, B=3'011, Y={ \_T_251 [3:2] \_T_251 [0] }
+      New connections: \_T_251 [1] = 1'0
+  Optimizing cells in module \CSRFile.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1178$744:
+      Old ports: A=\_T_251, B=4'0001, Y=\_T_252
+      New ports: A={ \_T_251 [3:2] \_T_251 [0] }, B=3'001, Y={ \_T_252 [3:2] \_T_252 [0] }
+      New connections: \_T_252 [1] = 1'0
+  Optimizing cells in module \CSRFile.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1179$745:
+      Old ports: A=\_T_252, B=4'1001, Y=\_T_253
+      New ports: A={ \_T_252 [3:2] \_T_252 [0] }, B=3'101, Y={ \_T_253 [3:2] \_T_253 [0] }
+      New connections: \_T_253 [1] = 1'0
+  Optimizing cells in module \CSRFile.
+Performed a total of 21 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSRFile'.
+Computing hashes of 752 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+<suppressed ~113 debug messages>
+
+3.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \CSRFile..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~196 debug messages>
+
+3.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \CSRFile.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1695$1193:
+      Old ports: A=0, B=\_T_426, Y=\_T_1496
+      New ports: A=31'0000000000000000000000000000000, B=$auto$opt_expr.cc:205:group_cell_inputs$2663, Y=\_T_1496 [31:1]
+      New connections: \_T_1496 [0] = 1'0
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1691$1189:
+      Old ports: A=0, B=\_T_408, Y=\_T_1491
+      New ports: A=31'0000000000000000000000000000000, B=$auto$opt_expr.cc:205:group_cell_inputs$2654, Y=\_T_1491 [31:1]
+      New connections: \_T_1491 [0] = 1'0
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1687$1185:
+      Old ports: A=0, B={ \reg_mtvec [31:7] \read_mtvec [6:0] }, Y=\_T_1487
+      New ports: A=31'0000000000000000000000000000000, B={ \reg_mtvec [31:7] $auto$opt_expr.cc:205:group_cell_inputs$2658 \reg_mtvec [0] }, Y={ \_T_1487 [31:2] \_T_1487 [0] }
+      New connections: \_T_1487 [1] = 1'0
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1682$1180:
+      Old ports: A=\_T_408, B=\_T_426, Y=\_GEN_95
+      New ports: A=$auto$opt_expr.cc:205:group_cell_inputs$2654, B=$auto$opt_expr.cc:205:group_cell_inputs$2663, Y=\_GEN_95 [31:1]
+      New connections: \_GEN_95 [0] = 1'0
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1180$746:
+      Old ports: A=4'0100, B=4'0111, Y=\_T_254
+      New ports: A=1'0, B=1'1, Y=\_T_254 [0]
+      New connections: \_T_254 [3:1] = { 2'01 \_T_254 [0] }
+  Optimizing cells in module \CSRFile.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1968$1360:
+      Old ports: A={ \tvec [31:2] 2'00 }, B=\_GEN_95, Y=\io_evec
+      New ports: A={ \tvec [31:2] 1'0 }, B=\_GEN_95 [31:1], Y=\io_evec [31:1]
+      New connections: \io_evec [0] = 1'0
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1181$747:
+      Old ports: A=\_T_254, B=4'0011, Y=\_T_255
+      New ports: A={ 1'1 \_T_254 [0] }, B=2'01, Y={ \_T_255 [2] \_T_255 [0] }
+      New connections: { \_T_255 [3] \_T_255 [1] } = { 1'0 \_T_255 [0] }
+  Optimizing cells in module \CSRFile.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/tinyRocket/CSRFile.v:1182$748:
+      Old ports: A=\_T_255, B=4'1011, Y=\_T_256
+      New ports: A={ 1'0 \_T_255 [2] \_T_255 [0] }, B=3'101, Y={ \_T_256 [3:2] \_T_256 [0] }
+      New connections: \_T_256 [1] = \_T_256 [0]
+  Optimizing cells in module \CSRFile.
+Performed a total of 8 changes.
+
+3.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSRFile'.
+Computing hashes of 731 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Removed a total of 0 cells.
+
+3.20.14. Executing OPT_SHARE pass.
+
+3.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+Removed 0 unused cells and 31 unused wires.
+<suppressed ~1 debug messages>
+
+3.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+<suppressed ~16 debug messages>
+
+3.20.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \CSRFile..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~195 debug messages>
+
+3.20.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \CSRFile.
+Performed a total of 0 changes.
+
+3.20.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSRFile'.
+Computing hashes of 730 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Removed a total of 0 cells.
+
+3.20.22. Executing OPT_SHARE pass.
+
+3.20.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+Removed 0 unused cells and 6 unused wires.
+<suppressed ~1 debug messages>
+
+3.20.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+
+3.20.26. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.27. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \CSRFile..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~195 debug messages>
+
+3.20.28. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \CSRFile.
+Performed a total of 0 changes.
+
+3.20.29. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSRFile'.
+Computing hashes of 730 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Removed a total of 0 cells.
+
+3.20.30. Executing OPT_SHARE pass.
+
+3.20.31. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.32. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+
+3.20.33. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+
+3.20.34. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod$f28fc3f2e267d7716249e826e8c90c34ca9542c1\_90_alu for cells of type $alu.
+Using template $paramod$d06521316f2d4ec23dc5ed1f6d615addba806876\_90_alu for cells of type $alu.
+Using template $paramod$44a13d10af618e7fbe7b9aad2f6151ffcee1e2fa\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$b2cd65b42e0277574bcf6ce63cb040566ad68684\_90_alu for cells of type $alu.
+Using template $paramod$68eb2ee261b49d479fb9d9ec0659e1d20891082b\_90_alu for cells of type $alu.
+Using template $paramod$9156dc21c2b570fa3660be2e901b5ab03907aeb1\_90_alu for cells of type $alu.
+Using template $paramod$ed40eaed6d7865a5f6e873e7da3aa6067d71cfbb\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $sdffe.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $dff.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000011110 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011110 for cells of type $lcu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000111010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000111010 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000111 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000111 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000110 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000110 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001100 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~3535 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+<suppressed ~6749 debug messages>
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSRFile'.
+Computing hashes of 8954 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Computing hashes of 7672 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Computing hashes of 6992 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Computing hashes of 6588 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Computing hashes of 6566 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Computing hashes of 6561 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Computing hashes of 6558 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Computing hashes of 6553 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Computing hashes of 6552 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+<suppressed ~7206 debug messages>
+Removed a total of 2402 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+Removed 616 unused cells and 3288 unused wires.
+<suppressed ~625 debug messages>
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\CSRFile' to `<abc-temp-dir>/input.blif'..
+Replacing 116 occurrences of constant undef bits with constant zero bits
+
+3.23.1.1. Executed ABC.
+Extracted 5214 gates and 6100 wires to a netlist network with 883 inputs and 637 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:      223
+ABC RESULTS:            ANDNOT cells:     1929
+ABC RESULTS:               MUX cells:      991
+ABC RESULTS:              NAND cells:      184
+ABC RESULTS:               NOR cells:      139
+ABC RESULTS:               NOT cells:      282
+ABC RESULTS:                OR cells:      600
+ABC RESULTS:             ORNOT cells:      198
+ABC RESULTS:              XNOR cells:        2
+ABC RESULTS:               XOR cells:      126
+ABC RESULTS:        internal signals:     4580
+ABC RESULTS:           input signals:      883
+ABC RESULTS:          output signals:      637
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+<suppressed ~98 debug messages>
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSRFile'.
+Computing hashes of 5396 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Computing hashes of 5393 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+<suppressed ~9 debug messages>
+Removed a total of 3 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+Handling D = Q on $auto$ff.cc:337:slice$4110 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4080 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4082 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4083 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4084 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4085 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4086 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4087 ($_SDFFE_PP1P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4088 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4089 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4090 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4092 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4093 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4094 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4095 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4096 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4097 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4098 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4099 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4100 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4101 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4102 ($_SDFFE_PP1P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4103 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4104 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4105 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4106 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4107 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4108 ($_SDFFE_PP0P_) from module CSRFile (conecting SRST instead).
+Handling D = Q on $auto$ff.cc:337:slice$4109 ($_SDFFE_PP1P_) from module CSRFile (conecting SRST instead).
+Setting constant 1-bit at position 0 on $auto$ff.cc:337:slice$4109 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4108 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4107 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4106 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4105 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4104 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4103 ($_DFFE_PP_) from module CSRFile.
+Setting constant 1-bit at position 0 on $auto$ff.cc:337:slice$4102 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4101 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4100 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4099 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4098 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4097 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4096 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4095 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4094 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4093 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4092 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4090 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4089 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4088 ($_DFFE_PP_) from module CSRFile.
+Setting constant 1-bit at position 0 on $auto$ff.cc:337:slice$4087 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4086 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4085 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4084 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4083 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4082 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4080 ($_DFFE_PP_) from module CSRFile.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$4110 ($_DFFE_PP_) from module CSRFile.
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+Removed 2 unused cells and 2633 unused wires.
+<suppressed ~471 debug messages>
+
+3.24.5. Rerunning OPT passes. (Removed registers in this run.)
+
+3.24.6. Executing OPT_EXPR pass (perform const folding).
+Optimizing module CSRFile.
+
+3.24.7. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\CSRFile'.
+Computing hashes of 5362 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+Computing hashes of 5335 cells of `\CSRFile'.
+Finding duplicate cells in `\CSRFile'.
+<suppressed ~81 debug messages>
+Removed a total of 27 cells.
+
+3.24.8. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+Removed 0 unused cells and 27 unused wires.
+<suppressed ~1 debug messages>
+
+3.24.10. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `CSRFile'. Setting top module to CSRFile.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \CSRFile
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \CSRFile
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== CSRFile ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     4683 wires
+    11837 wire bits
+      522 public wires
+     7552 public wire bits
+      126 ports
+     1083 port bits
+     5335 cells
+     1901   $_ANDNOT_
+      223   $_AND_
+      365   $_DFFE_PP_
+      126   $_DFF_P_
+      991   $_MUX_
+      184   $_NAND_
+      138   $_NOR_
+      280   $_NOT_
+      198   $_ORNOT_
+      599   $_OR_
+        1   $_SDFFE_PN0P_
+      195   $_SDFFE_PP0P_
+        3   $_SDFFE_PP1P_
+        3   $_SDFF_PP0_
+        2   $_XNOR_
+      126   $_XOR_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module CSRFile...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\CSRFile':
+  mapped 693 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\CSRFile' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 5408 gates and 6382 wires to a netlist network with 972 inputs and 1001 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.07 sec
+ABC: Memory =   11.38 MB. Time =     0.07 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:      206
+ABC RESULTS:           AND3_X1 cells:       38
+ABC RESULTS:           AND4_X1 cells:       75
+ABC RESULTS:         AOI211_X1 cells:       37
+ABC RESULTS:          AOI21_X1 cells:      270
+ABC RESULTS:         AOI221_X1 cells:      113
+ABC RESULTS:         AOI222_X1 cells:      108
+ABC RESULTS:          AOI22_X1 cells:      210
+ABC RESULTS:            INV_X1 cells:      130
+ABC RESULTS:           MUX2_X1 cells:       68
+ABC RESULTS:          NAND2_X1 cells:      483
+ABC RESULTS:          NAND3_X1 cells:      122
+ABC RESULTS:          NAND4_X1 cells:       56
+ABC RESULTS:           NOR2_X1 cells:      414
+ABC RESULTS:           NOR3_X1 cells:       56
+ABC RESULTS:           NOR4_X1 cells:       17
+ABC RESULTS:         OAI211_X1 cells:       19
+ABC RESULTS:          OAI21_X1 cells:      496
+ABC RESULTS:         OAI221_X1 cells:        8
+ABC RESULTS:          OAI22_X1 cells:       86
+ABC RESULTS:            OR2_X1 cells:       23
+ABC RESULTS:            OR3_X1 cells:       11
+ABC RESULTS:            OR4_X1 cells:        7
+ABC RESULTS:          XNOR2_X1 cells:       44
+ABC RESULTS:           XOR2_X1 cells:       23
+ABC RESULTS:        internal signals:     4409
+ABC RESULTS:           input signals:      972
+ABC RESULTS:          output signals:     1001
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \CSRFile..
+Removed 0 unused cells and 12590 unused wires.
+<suppressed ~6142 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\CSRFile'.
+
+11. Printing statistics.
+
+=== CSRFile ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     4101        - wires
+     5058        - wire bits
+      454        - public wires
+     1411        - public wire bits
+      126        - ports
+     1083        - port bits
+     3955 6.66E+03 cells
+      206  219.184   AND2_X1
+       38    50.54   AND3_X1
+       75    119.7   AND4_X1
+       37    49.21   AOI211_X1
+      270   287.28   AOI21_X1
+      113  180.348   AOI221_X1
+      108  229.824   AOI222_X1
+      210    279.3   AOI22_X1
+      693 3.13E+03   DFF_X1
+      130    69.16   INV_X1
+      115    61.18   LOGIC0_X1
+       27   14.364   LOGIC1_X1
+       68  126.616   MUX2_X1
+      483  385.434   NAND2_X1
+      122  129.808   NAND3_X1
+       56    74.48   NAND4_X1
+      414  330.372   NOR2_X1
+       56   59.584   NOR3_X1
+       17    22.61   NOR4_X1
+       19    25.27   OAI211_X1
+      496  527.744   OAI21_X1
+        8   12.768   OAI221_X1
+       86   114.38   OAI22_X1
+       23   24.472   OR2_X1
+       11    14.63   OR3_X1
+        7   11.172   OR4_X1
+       44   70.224   XNOR2_X1
+       23   36.708   XOR2_X1
+
+   Chip area for module '\CSRFile': 6660.108000
+     of which used for sequential elements: 3133.746000 (47.05%)
+
+End of script. Logfile hash: b9de66b37e, CPU: user 2.00s system 0.03s, MEM: 58.48 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 50% 2x abc (1 sec), 11% 27x opt_clean (0 sec), ...

@@ -1,0 +1,950 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/coyote/RoundRawFNToRecFN/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v' to AST representation.
+Generating RTLIL representation for module `\RoundRawFNToRecFN'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \RoundRawFNToRecFN
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \RoundRawFNToRecFN
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RoundRawFNToRecFN.
+<suppressed ~200 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RoundRawFNToRecFN.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RoundRawFNToRecFN..
+Removed 5 unused cells and 631 unused wires.
+<suppressed ~14 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module RoundRawFNToRecFN...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RoundRawFNToRecFN.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RoundRawFNToRecFN'.
+Computing hashes of 427 cells of `\RoundRawFNToRecFN'.
+Finding duplicate cells in `\RoundRawFNToRecFN'.
+Computing hashes of 396 cells of `\RoundRawFNToRecFN'.
+Finding duplicate cells in `\RoundRawFNToRecFN'.
+<suppressed ~93 debug messages>
+Removed a total of 31 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RoundRawFNToRecFN..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:271$786.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:267$784.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:263$781.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:255$775.
+Removed 4 multiplexer ports.
+<suppressed ~13 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RoundRawFNToRecFN.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RoundRawFNToRecFN'.
+Computing hashes of 392 cells of `\RoundRawFNToRecFN'.
+Finding duplicate cells in `\RoundRawFNToRecFN'.
+Removed a total of 0 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RoundRawFNToRecFN..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RoundRawFNToRecFN.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RoundRawFNToRecFN..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~9 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RoundRawFNToRecFN.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RoundRawFNToRecFN'.
+Computing hashes of 392 cells of `\RoundRawFNToRecFN'.
+Finding duplicate cells in `\RoundRawFNToRecFN'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RoundRawFNToRecFN..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RoundRawFNToRecFN.
+
+3.7.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RoundRawFNToRecFN..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RoundRawFNToRecFN.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RoundRawFNToRecFN'.
+Computing hashes of 392 cells of `\RoundRawFNToRecFN'.
+Finding duplicate cells in `\RoundRawFNToRecFN'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RoundRawFNToRecFN..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~9 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RoundRawFNToRecFN.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RoundRawFNToRecFN'.
+Computing hashes of 392 cells of `\RoundRawFNToRecFN'.
+Finding duplicate cells in `\RoundRawFNToRecFN'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RoundRawFNToRecFN..
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RoundRawFNToRecFN.
+
+3.9.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 9 bits (of 10) from port B of cell RoundRawFNToRecFN.$lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:187$707 ($lt).
+Removed top 1 bits (of 10) from port B of cell RoundRawFNToRecFN.$lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:188$708 ($lt).
+Removed top 2 bits (of 10) from port B of cell RoundRawFNToRecFN.$lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:190$710 ($lt).
+Removed top 382 bits (of 407) from port Y of cell RoundRawFNToRecFN.$sshr$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:249$769 ($sshr).
+Removed top 8 bits (of 10) from port B of cell RoundRawFNToRecFN.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:252$772 ($add).
+Removed top 1 bits (of 26) from mux cell RoundRawFNToRecFN.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:254$776 ($mux).
+Removed top 1 bits (of 25) from mux cell RoundRawFNToRecFN.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:258$779 ($mux).
+Removed top 1 bits (of 2) from wire RoundRawFNToRecFN.T140.
+Removed top 1 bits (of 26) from wire RoundRawFNToRecFN.T80.
+Removed top 1 bits (of 26) from wire RoundRawFNToRecFN.T79.
+Removed top 1 bits (of 26) from wire RoundRawFNToRecFN.T78.
+Removed top 1 bits (of 9) from wire RoundRawFNToRecFN.T120.
+Removed top 2 bits (of 9) from wire RoundRawFNToRecFN.T117.
+Removed top 1 bits (of 27) from wire RoundRawFNToRecFN.roundPosMask.
+Removed top 1 bits (of 27) from wire RoundRawFNToRecFN.T62.
+Removed top 1 bits (of 27) from wire RoundRawFNToRecFN.T4.
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RoundRawFNToRecFN..
+Removed 0 unused cells and 391 unused wires.
+<suppressed ~383 debug messages>
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module RoundRawFNToRecFN:
+  creating $macc model for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:253$773 ($sub).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:252$772 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:251$771 ($add).
+  creating $macc model for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:250$770 ($sub).
+  creating $alu model for $macc $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:250$770.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:251$771.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:252$772.
+  creating $alu model for $macc $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:253$773.
+  creating $alu model for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:190$710 ($lt): new $alu
+  creating $alu model for $le$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:189$709 ($le): new $alu
+  creating $alu model for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:188$708 ($lt): new $alu
+  creating $alu model for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:187$707 ($lt): new $alu
+  creating $alu cell for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:187$707: $auto$alumacc.cc:512:replace_alu$1347
+  creating $alu cell for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:188$708: $auto$alumacc.cc:512:replace_alu$1354
+  creating $alu cell for $le$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:189$709: $auto$alumacc.cc:512:replace_alu$1361
+  creating $alu cell for $lt$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:190$710: $auto$alumacc.cc:512:replace_alu$1372
+  creating $alu cell for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:253$773: $auto$alumacc.cc:512:replace_alu$1379
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:252$772: $auto$alumacc.cc:512:replace_alu$1382
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:251$771: $auto$alumacc.cc:512:replace_alu$1385
+  creating $alu cell for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/RoundRawFNToRecFN.v:250$770: $auto$alumacc.cc:512:replace_alu$1388
+  created 8 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RoundRawFNToRecFN.
+<suppressed ~3 debug messages>
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RoundRawFNToRecFN'.
+Computing hashes of 401 cells of `\RoundRawFNToRecFN'.
+Finding duplicate cells in `\RoundRawFNToRecFN'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RoundRawFNToRecFN..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~9 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RoundRawFNToRecFN.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RoundRawFNToRecFN'.
+Computing hashes of 401 cells of `\RoundRawFNToRecFN'.
+Finding duplicate cells in `\RoundRawFNToRecFN'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RoundRawFNToRecFN..
+Removed 1 unused cells and 9 unused wires.
+<suppressed ~3 debug messages>
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RoundRawFNToRecFN.
+
+3.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RoundRawFNToRecFN..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~9 debug messages>
+
+3.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RoundRawFNToRecFN.
+Performed a total of 0 changes.
+
+3.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RoundRawFNToRecFN'.
+Computing hashes of 399 cells of `\RoundRawFNToRecFN'.
+Finding duplicate cells in `\RoundRawFNToRecFN'.
+Removed a total of 0 cells.
+
+3.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RoundRawFNToRecFN..
+
+3.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RoundRawFNToRecFN.
+
+3.15.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RoundRawFNToRecFN..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RoundRawFNToRecFN..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RoundRawFNToRecFN..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RoundRawFNToRecFN.
+<suppressed ~2 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RoundRawFNToRecFN'.
+Computing hashes of 401 cells of `\RoundRawFNToRecFN'.
+Finding duplicate cells in `\RoundRawFNToRecFN'.
+Removed a total of 0 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RoundRawFNToRecFN..
+Removed 2 unused cells and 3 unused wires.
+<suppressed ~3 debug messages>
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RoundRawFNToRecFN.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RoundRawFNToRecFN'.
+Computing hashes of 399 cells of `\RoundRawFNToRecFN'.
+Finding duplicate cells in `\RoundRawFNToRecFN'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \RoundRawFNToRecFN..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~9 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \RoundRawFNToRecFN.
+Performed a total of 0 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RoundRawFNToRecFN'.
+Computing hashes of 399 cells of `\RoundRawFNToRecFN'.
+Finding duplicate cells in `\RoundRawFNToRecFN'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RoundRawFNToRecFN..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RoundRawFNToRecFN.
+
+3.20.10. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod$1d1e68f77481583066c6d429218f48ea9d5739b3\_90_alu for cells of type $alu.
+Using template $paramod$c6885379b74fbbf6906b35106e386e521d86cbb2\_90_alu for cells of type $alu.
+Using template $paramod$3aebdfec64e5f53407607c4fc3bf29211d900439\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod$c6d197d8767d5e7f567fab59c9b3b537bafbfd3f\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$b52b1c34c6942a4262a8b287ee6ae3a092dfc180\_90_alu for cells of type $alu.
+Using template $paramod$a5842533223e47195ddb862bff55d1034e5662e3\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod$constmap:19dac8498dca2a096f509e6d829eca61e1322e76$paramod$3c679bb297540f59f3888d3b2d25a06978aebf35\_90_shift_ops_shr_shl_sshl_sshr for cells of type $sshr.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001010 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000011001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011001 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~12069 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RoundRawFNToRecFN.
+<suppressed ~646 debug messages>
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RoundRawFNToRecFN'.
+Computing hashes of 849 cells of `\RoundRawFNToRecFN'.
+Finding duplicate cells in `\RoundRawFNToRecFN'.
+Computing hashes of 827 cells of `\RoundRawFNToRecFN'.
+Finding duplicate cells in `\RoundRawFNToRecFN'.
+<suppressed ~66 debug messages>
+Removed a total of 22 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RoundRawFNToRecFN..
+Removed 60 unused cells and 415 unused wires.
+<suppressed ~61 debug messages>
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\RoundRawFNToRecFN' to `<abc-temp-dir>/input.blif'..
+
+3.23.1.1. Executed ABC.
+Extracted 767 gates and 814 wires to a netlist network with 45 inputs and 36 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        9
+ABC RESULTS:            ANDNOT cells:      248
+ABC RESULTS:               MUX cells:       49
+ABC RESULTS:              NAND cells:       19
+ABC RESULTS:               NOR cells:       29
+ABC RESULTS:               NOT cells:       35
+ABC RESULTS:                OR cells:      247
+ABC RESULTS:             ORNOT cells:       32
+ABC RESULTS:              XNOR cells:        6
+ABC RESULTS:               XOR cells:       31
+ABC RESULTS:        internal signals:      733
+ABC RESULTS:           input signals:       45
+ABC RESULTS:          output signals:       36
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module RoundRawFNToRecFN.
+<suppressed ~17 debug messages>
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\RoundRawFNToRecFN'.
+Computing hashes of 705 cells of `\RoundRawFNToRecFN'.
+Finding duplicate cells in `\RoundRawFNToRecFN'.
+Computing hashes of 699 cells of `\RoundRawFNToRecFN'.
+Finding duplicate cells in `\RoundRawFNToRecFN'.
+<suppressed ~18 debug messages>
+Removed a total of 6 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RoundRawFNToRecFN..
+Removed 0 unused cells and 336 unused wires.
+<suppressed ~175 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `RoundRawFNToRecFN'. Setting top module to RoundRawFNToRecFN.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \RoundRawFNToRecFN
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \RoundRawFNToRecFN
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== RoundRawFNToRecFN ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      698 wires
+     1008 wire bits
+       35 public wires
+      345 public wire bits
+       11 ports
+       83 port bits
+      699 cells
+      246   $_ANDNOT_
+        8   $_AND_
+       49   $_MUX_
+       18   $_NAND_
+       27   $_NOR_
+       35   $_NOT_
+       32   $_ORNOT_
+      247   $_OR_
+        6   $_XNOR_
+       31   $_XOR_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module RoundRawFNToRecFN...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\RoundRawFNToRecFN':
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\RoundRawFNToRecFN' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 699 gates and 744 wires to a netlist network with 45 inputs and 36 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.08 sec
+ABC: Memory =   11.38 MB. Time =     0.08 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:       15
+ABC RESULTS:           AND3_X1 cells:       11
+ABC RESULTS:           AND4_X1 cells:        1
+ABC RESULTS:         AOI211_X1 cells:        9
+ABC RESULTS:          AOI21_X1 cells:       39
+ABC RESULTS:         AOI221_X1 cells:        7
+ABC RESULTS:         AOI222_X1 cells:        2
+ABC RESULTS:          AOI22_X1 cells:        6
+ABC RESULTS:            INV_X1 cells:       36
+ABC RESULTS:           MUX2_X1 cells:       17
+ABC RESULTS:          NAND2_X1 cells:       43
+ABC RESULTS:          NAND3_X1 cells:       19
+ABC RESULTS:          NAND4_X1 cells:       15
+ABC RESULTS:           NOR2_X1 cells:       62
+ABC RESULTS:           NOR3_X1 cells:       22
+ABC RESULTS:           NOR4_X1 cells:       10
+ABC RESULTS:         OAI211_X1 cells:       13
+ABC RESULTS:          OAI21_X1 cells:       36
+ABC RESULTS:         OAI221_X1 cells:        2
+ABC RESULTS:          OAI22_X1 cells:        4
+ABC RESULTS:          OAI33_X1 cells:       30
+ABC RESULTS:            OR2_X1 cells:       18
+ABC RESULTS:            OR3_X1 cells:        9
+ABC RESULTS:            OR4_X1 cells:        5
+ABC RESULTS:          XNOR2_X1 cells:       14
+ABC RESULTS:           XOR2_X1 cells:        5
+ABC RESULTS:        internal signals:      663
+ABC RESULTS:           input signals:       45
+ABC RESULTS:          output signals:       36
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \RoundRawFNToRecFN..
+Removed 0 unused cells and 1006 unused wires.
+<suppressed ~263 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\RoundRawFNToRecFN'.
+
+11. Printing statistics.
+
+=== RoundRawFNToRecFN ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      425        - wires
+      497        - wire bits
+       11        - public wires
+       83        - public wire bits
+       11        - ports
+       83        - port bits
+      450  509.922 cells
+       15    15.96   AND2_X1
+       11    14.63   AND3_X1
+        1    1.596   AND4_X1
+        9    11.97   AOI211_X1
+       39   41.496   AOI21_X1
+        7   11.172   AOI221_X1
+        2    4.256   AOI222_X1
+        6     7.98   AOI22_X1
+       36   19.152   INV_X1
+       17   31.654   MUX2_X1
+       43   34.314   NAND2_X1
+       19   20.216   NAND3_X1
+       15    19.95   NAND4_X1
+       62   49.476   NOR2_X1
+       22   23.408   NOR3_X1
+       10     13.3   NOR4_X1
+       13    17.29   OAI211_X1
+       36   38.304   OAI21_X1
+        2    3.192   OAI221_X1
+        4     5.32   OAI22_X1
+       30    55.86   OAI33_X1
+       18   19.152   OR2_X1
+        9    11.97   OR3_X1
+        5     7.98   OR4_X1
+       14   22.344   XNOR2_X1
+        5     7.98   XOR2_X1
+
+   Chip area for module '\RoundRawFNToRecFN': 509.922000
+     of which used for sequential elements: 0.000000 (0.00%)
+
+End of script. Logfile hash: e34963e2aa, CPU: user 0.60s system 0.02s, MEM: 53.96 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 41% 2x abc (0 sec), 10% 25x opt_expr (0 sec), ...

@@ -1,0 +1,2039 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/megaboom/TLDebugModule_debug/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v' to AST representation.
+Generating RTLIL representation for module `\TLDebugModule_debug'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \TLDebugModule_debug
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \TLDebugModule_debug
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 350 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516 in module TLDebugModule_debug.
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~518 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+     1/80: $0\dbRespReg_resp[1:0]
+     2/80: $0\dbRespReg_data[33:0]
+     3/80: $0\dbStateReg[0:0]
+     4/80: $0\ramMem_63[7:0]
+     5/80: $0\ramMem_62[7:0]
+     6/80: $0\ramMem_61[7:0]
+     7/80: $0\ramMem_60[7:0]
+     8/80: $0\ramMem_59[7:0]
+     9/80: $0\ramMem_58[7:0]
+    10/80: $0\ramMem_57[7:0]
+    11/80: $0\ramMem_56[7:0]
+    12/80: $0\ramMem_55[7:0]
+    13/80: $0\ramMem_54[7:0]
+    14/80: $0\ramMem_53[7:0]
+    15/80: $0\ramMem_52[7:0]
+    16/80: $0\ramMem_51[7:0]
+    17/80: $0\ramMem_50[7:0]
+    18/80: $0\ramMem_49[7:0]
+    19/80: $0\ramMem_48[7:0]
+    20/80: $0\ramMem_47[7:0]
+    21/80: $0\ramMem_46[7:0]
+    22/80: $0\ramMem_45[7:0]
+    23/80: $0\ramMem_44[7:0]
+    24/80: $0\ramMem_43[7:0]
+    25/80: $0\ramMem_42[7:0]
+    26/80: $0\ramMem_41[7:0]
+    27/80: $0\ramMem_40[7:0]
+    28/80: $0\ramMem_39[7:0]
+    29/80: $0\ramMem_38[7:0]
+    30/80: $0\ramMem_37[7:0]
+    31/80: $0\ramMem_36[7:0]
+    32/80: $0\ramMem_35[7:0]
+    33/80: $0\ramMem_34[7:0]
+    34/80: $0\ramMem_33[7:0]
+    35/80: $0\ramMem_32[7:0]
+    36/80: $0\ramMem_31[7:0]
+    37/80: $0\ramMem_30[7:0]
+    38/80: $0\ramMem_29[7:0]
+    39/80: $0\ramMem_28[7:0]
+    40/80: $0\ramMem_27[7:0]
+    41/80: $0\ramMem_26[7:0]
+    42/80: $0\ramMem_25[7:0]
+    43/80: $0\ramMem_24[7:0]
+    44/80: $0\ramMem_23[7:0]
+    45/80: $0\ramMem_22[7:0]
+    46/80: $0\ramMem_21[7:0]
+    47/80: $0\ramMem_20[7:0]
+    48/80: $0\ramMem_19[7:0]
+    49/80: $0\ramMem_18[7:0]
+    50/80: $0\ramMem_17[7:0]
+    51/80: $0\ramMem_16[7:0]
+    52/80: $0\ramMem_15[7:0]
+    53/80: $0\ramMem_14[7:0]
+    54/80: $0\ramMem_13[7:0]
+    55/80: $0\ramMem_12[7:0]
+    56/80: $0\ramMem_11[7:0]
+    57/80: $0\ramMem_10[7:0]
+    58/80: $0\ramMem_9[7:0]
+    59/80: $0\ramMem_8[7:0]
+    60/80: $0\ramMem_7[7:0]
+    61/80: $0\ramMem_6[7:0]
+    62/80: $0\ramMem_5[7:0]
+    63/80: $0\ramMem_4[7:0]
+    64/80: $0\ramMem_3[7:0]
+    65/80: $0\ramMem_2[7:0]
+    66/80: $0\ramMem_1[7:0]
+    67/80: $0\ramMem_0[7:0]
+    68/80: $0\haltnotRegs_0[0:0]
+    69/80: $0\interruptRegs_0[0:0]
+    70/80: $0\ndresetCtrReg[0:0]
+    71/80: $0\CONTROLReg_fullreset[0:0]
+    72/80: $0\CONTROLReg_ndreset[0:0]
+    73/80: $0\CONTROLReg_hartid[9:0]
+    74/80: $0\CONTROLReg_access[2:0]
+    75/80: $0\CONTROLReg_autoincrement[0:0]
+    76/80: $0\CONTROLReg_serial[2:0]
+    77/80: $0\CONTROLReg_buserror[2:0]
+    78/80: $0\CONTROLReg_reserved0[9:0]
+    79/80: $0\CONTROLReg_haltnot[0:0]
+    80/80: $0\CONTROLReg_interrupt[0:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\TLDebugModule_debug.\CONTROLReg_interrupt' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8159' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\CONTROLReg_haltnot' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8160' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\CONTROLReg_reserved0' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8161' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\CONTROLReg_buserror' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8162' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\CONTROLReg_serial' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8163' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\CONTROLReg_autoincrement' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8164' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\CONTROLReg_access' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8165' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\CONTROLReg_hartid' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8166' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\CONTROLReg_ndreset' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8167' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\CONTROLReg_fullreset' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8168' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ndresetCtrReg' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8169' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\interruptRegs_0' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8170' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\haltnotRegs_0' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8171' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_0' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8172' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_1' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8173' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_2' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8174' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_3' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8175' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_4' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8176' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_5' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8177' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_6' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8178' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_7' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8179' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_8' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8180' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_9' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8181' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_10' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8182' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_11' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8183' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_12' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8184' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_13' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8185' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_14' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8186' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_15' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8187' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_16' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8188' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_17' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8189' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_18' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8190' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_19' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8191' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_20' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8192' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_21' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8193' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_22' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8194' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_23' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8195' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_24' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8196' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_25' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8197' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_26' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8198' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_27' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8199' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_28' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8200' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_29' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8201' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_30' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8202' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_31' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8203' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_32' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8204' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_33' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8205' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_34' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8206' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_35' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8207' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_36' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8208' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_37' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8209' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_38' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8210' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_39' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8211' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_40' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8212' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_41' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8213' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_42' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8214' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_43' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8215' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_44' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8216' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_45' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8217' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_46' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8218' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_47' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8219' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_48' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8220' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_49' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8221' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_50' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8222' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_51' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8223' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_52' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8224' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_53' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8225' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_54' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8226' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_55' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8227' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_56' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8228' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_57' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8229' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_58' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8230' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_59' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8231' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_60' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8232' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_61' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8233' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_62' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8234' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\ramMem_63' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8235' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\dbStateReg' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8236' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\dbRespReg_data' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8237' with positive edge clock.
+Creating register for signal `\TLDebugModule_debug.\dbRespReg_resp' using process `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+  created $dff cell `$procdff$8238' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 518 empty switches in `\TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+Removing empty process `TLDebugModule_debug.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15706$6516'.
+Cleaned up 518 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+<suppressed ~4329 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+<suppressed ~1 debug messages>
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+Removed 1082 unused cells and 10450 unused wires.
+<suppressed ~5225 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module TLDebugModule_debug...
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_opcode [2] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_opcode [1] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_opcode [0] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_param [1] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_param [0] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_size [2] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_size [1] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_size [0] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_source [6] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_source [5] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_source [4] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_source [3] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_source [2] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_source [1] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_source [0] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_address [11] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_address [10] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_address [9] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_address [8] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_address [7] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_address [6] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_address [5] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_address [4] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_address [3] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_address [2] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_address [1] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_address [0] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_mask [7] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_mask [6] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_mask [5] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_mask [4] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_mask [3] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_mask [2] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_mask [1] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_mask [0] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [63] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [62] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [61] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [60] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [59] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [58] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [57] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [56] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [55] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [54] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [53] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [52] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [51] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [50] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [49] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [48] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [47] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [46] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [45] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [44] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [43] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [42] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [41] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [40] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [39] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [38] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [37] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [36] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [35] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [34] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [33] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [32] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [31] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [30] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [29] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [28] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [27] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [26] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [25] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [24] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [23] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [22] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [21] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [20] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [19] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [18] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [17] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [16] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [15] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [14] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [13] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [12] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [11] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [10] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [9] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [8] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [7] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [6] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [5] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [4] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [3] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [2] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [1] is used but has no driver.
+Warning: Wire TLDebugModule_debug.\io_in_0_b_bits_data [0] is used but has no driver.
+Found and reported 99 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+<suppressed ~96 debug messages>
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 1289 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Computing hashes of 1208 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+<suppressed ~243 debug messages>
+Removed a total of 81 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \TLDebugModule_debug..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port B of cell $procmux$6808: \dbStateReg -> 1'1
+      Replacing known input bits on port B of cell $procmux$6803: \dbStateReg -> 1'1
+      Replacing known input bits on port A of cell $procmux$6801: \dbStateReg -> 1'0
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $procmux$8114.
+    dead port 2/2 on $mux $procmux$8114.
+    dead port 2/2 on $mux $procmux$8117.
+    dead port 2/2 on $mux $procmux$6808.
+    dead port 1/2 on $mux $procmux$6806.
+    dead port 2/2 on $mux $procmux$6806.
+    dead port 1/2 on $mux $procmux$6803.
+    dead port 2/2 on $mux $procmux$6794.
+    dead port 1/2 on $mux $procmux$6792.
+    dead port 2/2 on $mux $procmux$6792.
+    dead port 1/2 on $mux $procmux$6789.
+    dead port 2/2 on $mux $procmux$6780.
+    dead port 1/2 on $mux $procmux$6778.
+    dead port 2/2 on $mux $procmux$6778.
+    dead port 1/2 on $mux $procmux$6775.
+Removed 15 multiplexer ports.
+<suppressed ~714 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \TLDebugModule_debug.
+  Optimizing cells in module \TLDebugModule_debug.
+Performed a total of 1 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 1196 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Computing hashes of 1186 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Computing hashes of 1180 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Computing hashes of 1178 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Computing hashes of 1176 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+<suppressed ~60 debug messages>
+Removed a total of 20 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+Removed 0 unused cells and 190 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+<suppressed ~2 debug messages>
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \TLDebugModule_debug..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~722 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \TLDebugModule_debug.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 1174 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+
+3.7.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \TLDebugModule_debug..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~722 debug messages>
+
+3.7.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \TLDebugModule_debug.
+Performed a total of 0 changes.
+
+3.7.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 1174 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Removed a total of 0 cells.
+
+3.7.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+
+3.7.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+
+3.7.23. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+Not marking TLDebugModule_debug.CONTROLReg_access as FSM state register:
+    Users of register don't seem to benefit from recoding.
+Not marking TLDebugModule_debug.CONTROLReg_serial as FSM state register:
+    Users of register don't seem to benefit from recoding.
+Not marking TLDebugModule_debug.CONTROLReg_buserror as FSM state register:
+    Users of register don't seem to benefit from recoding.
+Not marking TLDebugModule_debug.CONTROLReg_reserved0 as FSM state register:
+    Users of register don't seem to benefit from recoding.
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 1174 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \TLDebugModule_debug..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~722 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \TLDebugModule_debug.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 1174 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$8238 ($dff) from module TLDebugModule_debug (D = { 1'0 \rdCondWrFailure }, Q = \dbRespReg_resp).
+Adding EN signal on $procdff$8237 ($dff) from module TLDebugModule_debug (D = \_GEN_373, Q = \dbRespReg_data).
+Adding SRST signal on $auto$ff.cc:337:slice$8290 ($dffe) from module TLDebugModule_debug (D = \_GEN_369 [32], Q = \dbRespReg_data [32], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$8290 ($dffe) from module TLDebugModule_debug (D = \_GEN_372 [31:0], Q = \dbRespReg_data [31:0], rval = 0).
+Adding SRST signal on $procdff$8236 ($dff) from module TLDebugModule_debug (D = $procmux$6816_Y, Q = \dbStateReg, rval = 1'0).
+Adding EN signal on $procdff$8165 ($dff) from module TLDebugModule_debug (D = 3'010, Q = \CONTROLReg_access).
+Adding EN signal on $procdff$8164 ($dff) from module TLDebugModule_debug (D = 1'0, Q = \CONTROLReg_autoincrement).
+Adding EN signal on $procdff$8163 ($dff) from module TLDebugModule_debug (D = 3'000, Q = \CONTROLReg_serial).
+Adding EN signal on $procdff$8162 ($dff) from module TLDebugModule_debug (D = 3'000, Q = \CONTROLReg_buserror).
+Adding EN signal on $procdff$8161 ($dff) from module TLDebugModule_debug (D = 10'0000000000, Q = \CONTROLReg_reserved0).
+Adding SRST signal on $procdff$8173 ($dff) from module TLDebugModule_debug (D = $procmux$8013_Y, Q = \ramMem_1, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8302 ($sdff) from module TLDebugModule_debug (D = $procmux$8013_Y, Q = \ramMem_1).
+Adding SRST signal on $procdff$8172 ($dff) from module TLDebugModule_debug (D = $procmux$8032_Y, Q = \ramMem_0, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8310 ($sdff) from module TLDebugModule_debug (D = $procmux$8032_Y, Q = \ramMem_0).
+Adding SRST signal on $procdff$8171 ($dff) from module TLDebugModule_debug (D = $procmux$8069_Y, Q = \haltnotRegs_0, rval = 1'0).
+Adding SRST signal on $procdff$8170 ($dff) from module TLDebugModule_debug (D = $procmux$8106_Y, Q = \interruptRegs_0, rval = 1'0).
+Adding EN signal on $procdff$8169 ($dff) from module TLDebugModule_debug (D = $0\ndresetCtrReg[0:0], Q = \ndresetCtrReg).
+Adding EN signal on $procdff$8168 ($dff) from module TLDebugModule_debug (D = $0\CONTROLReg_fullreset[0:0], Q = \CONTROLReg_fullreset).
+Adding EN signal on $procdff$8166 ($dff) from module TLDebugModule_debug (D = $0\CONTROLReg_hartid[9:0], Q = \CONTROLReg_hartid).
+Adding SRST signal on $procdff$8181 ($dff) from module TLDebugModule_debug (D = $procmux$7861_Y, Q = \ramMem_9, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8329 ($sdff) from module TLDebugModule_debug (D = $procmux$7861_Y, Q = \ramMem_9).
+Adding SRST signal on $procdff$8180 ($dff) from module TLDebugModule_debug (D = $procmux$7880_Y, Q = \ramMem_8, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8337 ($sdff) from module TLDebugModule_debug (D = $procmux$7880_Y, Q = \ramMem_8).
+Adding SRST signal on $procdff$8179 ($dff) from module TLDebugModule_debug (D = $procmux$7899_Y, Q = \ramMem_7, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8345 ($sdff) from module TLDebugModule_debug (D = $procmux$7899_Y, Q = \ramMem_7).
+Adding SRST signal on $procdff$8178 ($dff) from module TLDebugModule_debug (D = $procmux$7918_Y, Q = \ramMem_6, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8353 ($sdff) from module TLDebugModule_debug (D = $procmux$7918_Y, Q = \ramMem_6).
+Adding SRST signal on $procdff$8177 ($dff) from module TLDebugModule_debug (D = $procmux$7937_Y, Q = \ramMem_5, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8361 ($sdff) from module TLDebugModule_debug (D = $procmux$7937_Y, Q = \ramMem_5).
+Adding SRST signal on $procdff$8176 ($dff) from module TLDebugModule_debug (D = $procmux$7956_Y, Q = \ramMem_4, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8369 ($sdff) from module TLDebugModule_debug (D = $procmux$7956_Y, Q = \ramMem_4).
+Adding SRST signal on $procdff$8175 ($dff) from module TLDebugModule_debug (D = $procmux$7975_Y, Q = \ramMem_3, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8377 ($sdff) from module TLDebugModule_debug (D = $procmux$7975_Y, Q = \ramMem_3).
+Adding SRST signal on $procdff$8174 ($dff) from module TLDebugModule_debug (D = $procmux$7994_Y, Q = \ramMem_2, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8385 ($sdff) from module TLDebugModule_debug (D = $procmux$7994_Y, Q = \ramMem_2).
+Adding SRST signal on $procdff$8189 ($dff) from module TLDebugModule_debug (D = $procmux$7709_Y, Q = \ramMem_17, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8393 ($sdff) from module TLDebugModule_debug (D = $procmux$7709_Y, Q = \ramMem_17).
+Adding SRST signal on $procdff$8188 ($dff) from module TLDebugModule_debug (D = $procmux$7728_Y, Q = \ramMem_16, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8401 ($sdff) from module TLDebugModule_debug (D = $procmux$7728_Y, Q = \ramMem_16).
+Adding SRST signal on $procdff$8187 ($dff) from module TLDebugModule_debug (D = $procmux$7747_Y, Q = \ramMem_15, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8409 ($sdff) from module TLDebugModule_debug (D = $procmux$7747_Y, Q = \ramMem_15).
+Adding SRST signal on $procdff$8186 ($dff) from module TLDebugModule_debug (D = $procmux$7766_Y, Q = \ramMem_14, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8417 ($sdff) from module TLDebugModule_debug (D = $procmux$7766_Y, Q = \ramMem_14).
+Adding SRST signal on $procdff$8185 ($dff) from module TLDebugModule_debug (D = $procmux$7785_Y, Q = \ramMem_13, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8425 ($sdff) from module TLDebugModule_debug (D = $procmux$7785_Y, Q = \ramMem_13).
+Adding SRST signal on $procdff$8184 ($dff) from module TLDebugModule_debug (D = $procmux$7804_Y, Q = \ramMem_12, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8433 ($sdff) from module TLDebugModule_debug (D = $procmux$7804_Y, Q = \ramMem_12).
+Adding SRST signal on $procdff$8183 ($dff) from module TLDebugModule_debug (D = $procmux$7823_Y, Q = \ramMem_11, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8441 ($sdff) from module TLDebugModule_debug (D = $procmux$7823_Y, Q = \ramMem_11).
+Adding SRST signal on $procdff$8182 ($dff) from module TLDebugModule_debug (D = $procmux$7842_Y, Q = \ramMem_10, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8449 ($sdff) from module TLDebugModule_debug (D = $procmux$7842_Y, Q = \ramMem_10).
+Adding SRST signal on $procdff$8197 ($dff) from module TLDebugModule_debug (D = $procmux$7557_Y, Q = \ramMem_25, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8457 ($sdff) from module TLDebugModule_debug (D = $procmux$7557_Y, Q = \ramMem_25).
+Adding SRST signal on $procdff$8196 ($dff) from module TLDebugModule_debug (D = $procmux$7576_Y, Q = \ramMem_24, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8465 ($sdff) from module TLDebugModule_debug (D = $procmux$7576_Y, Q = \ramMem_24).
+Adding SRST signal on $procdff$8195 ($dff) from module TLDebugModule_debug (D = $procmux$7595_Y, Q = \ramMem_23, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8473 ($sdff) from module TLDebugModule_debug (D = $procmux$7595_Y, Q = \ramMem_23).
+Adding SRST signal on $procdff$8194 ($dff) from module TLDebugModule_debug (D = $procmux$7614_Y, Q = \ramMem_22, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8481 ($sdff) from module TLDebugModule_debug (D = $procmux$7614_Y, Q = \ramMem_22).
+Adding SRST signal on $procdff$8193 ($dff) from module TLDebugModule_debug (D = $procmux$7633_Y, Q = \ramMem_21, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8489 ($sdff) from module TLDebugModule_debug (D = $procmux$7633_Y, Q = \ramMem_21).
+Adding SRST signal on $procdff$8192 ($dff) from module TLDebugModule_debug (D = $procmux$7652_Y, Q = \ramMem_20, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8497 ($sdff) from module TLDebugModule_debug (D = $procmux$7652_Y, Q = \ramMem_20).
+Adding SRST signal on $procdff$8191 ($dff) from module TLDebugModule_debug (D = $procmux$7671_Y, Q = \ramMem_19, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8505 ($sdff) from module TLDebugModule_debug (D = $procmux$7671_Y, Q = \ramMem_19).
+Adding SRST signal on $procdff$8190 ($dff) from module TLDebugModule_debug (D = $procmux$7690_Y, Q = \ramMem_18, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8513 ($sdff) from module TLDebugModule_debug (D = $procmux$7690_Y, Q = \ramMem_18).
+Adding SRST signal on $procdff$8205 ($dff) from module TLDebugModule_debug (D = $procmux$7405_Y, Q = \ramMem_33, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8521 ($sdff) from module TLDebugModule_debug (D = $procmux$7405_Y, Q = \ramMem_33).
+Adding SRST signal on $procdff$8204 ($dff) from module TLDebugModule_debug (D = $procmux$7424_Y, Q = \ramMem_32, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8529 ($sdff) from module TLDebugModule_debug (D = $procmux$7424_Y, Q = \ramMem_32).
+Adding SRST signal on $procdff$8203 ($dff) from module TLDebugModule_debug (D = $procmux$7443_Y, Q = \ramMem_31, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8537 ($sdff) from module TLDebugModule_debug (D = $procmux$7443_Y, Q = \ramMem_31).
+Adding SRST signal on $procdff$8202 ($dff) from module TLDebugModule_debug (D = $procmux$7462_Y, Q = \ramMem_30, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8545 ($sdff) from module TLDebugModule_debug (D = $procmux$7462_Y, Q = \ramMem_30).
+Adding SRST signal on $procdff$8201 ($dff) from module TLDebugModule_debug (D = $procmux$7481_Y, Q = \ramMem_29, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8553 ($sdff) from module TLDebugModule_debug (D = $procmux$7481_Y, Q = \ramMem_29).
+Adding SRST signal on $procdff$8200 ($dff) from module TLDebugModule_debug (D = $procmux$7500_Y, Q = \ramMem_28, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8561 ($sdff) from module TLDebugModule_debug (D = $procmux$7500_Y, Q = \ramMem_28).
+Adding SRST signal on $procdff$8199 ($dff) from module TLDebugModule_debug (D = $procmux$7519_Y, Q = \ramMem_27, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8569 ($sdff) from module TLDebugModule_debug (D = $procmux$7519_Y, Q = \ramMem_27).
+Adding SRST signal on $procdff$8198 ($dff) from module TLDebugModule_debug (D = $procmux$7538_Y, Q = \ramMem_26, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8577 ($sdff) from module TLDebugModule_debug (D = $procmux$7538_Y, Q = \ramMem_26).
+Adding SRST signal on $procdff$8209 ($dff) from module TLDebugModule_debug (D = $procmux$7329_Y, Q = \ramMem_37, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8585 ($sdff) from module TLDebugModule_debug (D = $procmux$7329_Y, Q = \ramMem_37).
+Adding SRST signal on $procdff$8208 ($dff) from module TLDebugModule_debug (D = $procmux$7348_Y, Q = \ramMem_36, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8593 ($sdff) from module TLDebugModule_debug (D = $procmux$7348_Y, Q = \ramMem_36).
+Adding SRST signal on $procdff$8235 ($dff) from module TLDebugModule_debug (D = $procmux$6835_Y, Q = \ramMem_63, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8601 ($sdff) from module TLDebugModule_debug (D = $procmux$6835_Y, Q = \ramMem_63).
+Adding SRST signal on $procdff$8234 ($dff) from module TLDebugModule_debug (D = $procmux$6854_Y, Q = \ramMem_62, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8609 ($sdff) from module TLDebugModule_debug (D = $procmux$6854_Y, Q = \ramMem_62).
+Adding SRST signal on $procdff$8207 ($dff) from module TLDebugModule_debug (D = $procmux$7367_Y, Q = \ramMem_35, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8617 ($sdff) from module TLDebugModule_debug (D = $procmux$7367_Y, Q = \ramMem_35).
+Adding SRST signal on $procdff$8233 ($dff) from module TLDebugModule_debug (D = $procmux$6873_Y, Q = \ramMem_61, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8625 ($sdff) from module TLDebugModule_debug (D = $procmux$6873_Y, Q = \ramMem_61).
+Adding SRST signal on $procdff$8206 ($dff) from module TLDebugModule_debug (D = $procmux$7386_Y, Q = \ramMem_34, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8633 ($sdff) from module TLDebugModule_debug (D = $procmux$7386_Y, Q = \ramMem_34).
+Adding SRST signal on $procdff$8232 ($dff) from module TLDebugModule_debug (D = $procmux$6892_Y, Q = \ramMem_60, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8641 ($sdff) from module TLDebugModule_debug (D = $procmux$6892_Y, Q = \ramMem_60).
+Adding SRST signal on $procdff$8231 ($dff) from module TLDebugModule_debug (D = $procmux$6911_Y, Q = \ramMem_59, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8649 ($sdff) from module TLDebugModule_debug (D = $procmux$6911_Y, Q = \ramMem_59).
+Adding SRST signal on $procdff$8230 ($dff) from module TLDebugModule_debug (D = $procmux$6930_Y, Q = \ramMem_58, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8657 ($sdff) from module TLDebugModule_debug (D = $procmux$6930_Y, Q = \ramMem_58).
+Adding SRST signal on $procdff$8229 ($dff) from module TLDebugModule_debug (D = $procmux$6949_Y, Q = \ramMem_57, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8665 ($sdff) from module TLDebugModule_debug (D = $procmux$6949_Y, Q = \ramMem_57).
+Adding SRST signal on $procdff$8228 ($dff) from module TLDebugModule_debug (D = $procmux$6968_Y, Q = \ramMem_56, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8673 ($sdff) from module TLDebugModule_debug (D = $procmux$6968_Y, Q = \ramMem_56).
+Adding SRST signal on $procdff$8227 ($dff) from module TLDebugModule_debug (D = $procmux$6987_Y, Q = \ramMem_55, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8681 ($sdff) from module TLDebugModule_debug (D = $procmux$6987_Y, Q = \ramMem_55).
+Adding SRST signal on $procdff$8226 ($dff) from module TLDebugModule_debug (D = $procmux$7006_Y, Q = \ramMem_54, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8689 ($sdff) from module TLDebugModule_debug (D = $procmux$7006_Y, Q = \ramMem_54).
+Adding SRST signal on $procdff$8225 ($dff) from module TLDebugModule_debug (D = $procmux$7025_Y, Q = \ramMem_53, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8697 ($sdff) from module TLDebugModule_debug (D = $procmux$7025_Y, Q = \ramMem_53).
+Adding SRST signal on $procdff$8224 ($dff) from module TLDebugModule_debug (D = $procmux$7044_Y, Q = \ramMem_52, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8705 ($sdff) from module TLDebugModule_debug (D = $procmux$7044_Y, Q = \ramMem_52).
+Adding SRST signal on $procdff$8223 ($dff) from module TLDebugModule_debug (D = $procmux$7063_Y, Q = \ramMem_51, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8713 ($sdff) from module TLDebugModule_debug (D = $procmux$7063_Y, Q = \ramMem_51).
+Adding SRST signal on $procdff$8222 ($dff) from module TLDebugModule_debug (D = $procmux$7082_Y, Q = \ramMem_50, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8721 ($sdff) from module TLDebugModule_debug (D = $procmux$7082_Y, Q = \ramMem_50).
+Adding SRST signal on $procdff$8221 ($dff) from module TLDebugModule_debug (D = $procmux$7101_Y, Q = \ramMem_49, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8729 ($sdff) from module TLDebugModule_debug (D = $procmux$7101_Y, Q = \ramMem_49).
+Adding SRST signal on $procdff$8220 ($dff) from module TLDebugModule_debug (D = $procmux$7120_Y, Q = \ramMem_48, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8737 ($sdff) from module TLDebugModule_debug (D = $procmux$7120_Y, Q = \ramMem_48).
+Adding SRST signal on $procdff$8219 ($dff) from module TLDebugModule_debug (D = $procmux$7139_Y, Q = \ramMem_47, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8745 ($sdff) from module TLDebugModule_debug (D = $procmux$7139_Y, Q = \ramMem_47).
+Adding SRST signal on $procdff$8218 ($dff) from module TLDebugModule_debug (D = $procmux$7158_Y, Q = \ramMem_46, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8753 ($sdff) from module TLDebugModule_debug (D = $procmux$7158_Y, Q = \ramMem_46).
+Adding SRST signal on $procdff$8217 ($dff) from module TLDebugModule_debug (D = $procmux$7177_Y, Q = \ramMem_45, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8761 ($sdff) from module TLDebugModule_debug (D = $procmux$7177_Y, Q = \ramMem_45).
+Adding SRST signal on $procdff$8216 ($dff) from module TLDebugModule_debug (D = $procmux$7196_Y, Q = \ramMem_44, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8769 ($sdff) from module TLDebugModule_debug (D = $procmux$7196_Y, Q = \ramMem_44).
+Adding SRST signal on $procdff$8215 ($dff) from module TLDebugModule_debug (D = $procmux$7215_Y, Q = \ramMem_43, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8777 ($sdff) from module TLDebugModule_debug (D = $procmux$7215_Y, Q = \ramMem_43).
+Adding SRST signal on $procdff$8214 ($dff) from module TLDebugModule_debug (D = $procmux$7234_Y, Q = \ramMem_42, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8785 ($sdff) from module TLDebugModule_debug (D = $procmux$7234_Y, Q = \ramMem_42).
+Adding SRST signal on $procdff$8213 ($dff) from module TLDebugModule_debug (D = $procmux$7253_Y, Q = \ramMem_41, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8793 ($sdff) from module TLDebugModule_debug (D = $procmux$7253_Y, Q = \ramMem_41).
+Adding SRST signal on $procdff$8212 ($dff) from module TLDebugModule_debug (D = $procmux$7272_Y, Q = \ramMem_40, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8801 ($sdff) from module TLDebugModule_debug (D = $procmux$7272_Y, Q = \ramMem_40).
+Adding SRST signal on $procdff$8211 ($dff) from module TLDebugModule_debug (D = $procmux$7291_Y, Q = \ramMem_39, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8809 ($sdff) from module TLDebugModule_debug (D = $procmux$7291_Y, Q = \ramMem_39).
+Adding SRST signal on $procdff$8210 ($dff) from module TLDebugModule_debug (D = $procmux$7310_Y, Q = \ramMem_38, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$8817 ($sdff) from module TLDebugModule_debug (D = $procmux$7310_Y, Q = \ramMem_38).
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$8301 ($dffe) from module TLDebugModule_debug.
+Setting constant 0-bit at position 1 on $auto$ff.cc:337:slice$8301 ($dffe) from module TLDebugModule_debug.
+Setting constant 0-bit at position 2 on $auto$ff.cc:337:slice$8301 ($dffe) from module TLDebugModule_debug.
+Setting constant 0-bit at position 3 on $auto$ff.cc:337:slice$8301 ($dffe) from module TLDebugModule_debug.
+Setting constant 0-bit at position 4 on $auto$ff.cc:337:slice$8301 ($dffe) from module TLDebugModule_debug.
+Setting constant 0-bit at position 5 on $auto$ff.cc:337:slice$8301 ($dffe) from module TLDebugModule_debug.
+Setting constant 0-bit at position 6 on $auto$ff.cc:337:slice$8301 ($dffe) from module TLDebugModule_debug.
+Setting constant 0-bit at position 7 on $auto$ff.cc:337:slice$8301 ($dffe) from module TLDebugModule_debug.
+Setting constant 0-bit at position 8 on $auto$ff.cc:337:slice$8301 ($dffe) from module TLDebugModule_debug.
+Setting constant 0-bit at position 9 on $auto$ff.cc:337:slice$8301 ($dffe) from module TLDebugModule_debug.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$8300 ($dffe) from module TLDebugModule_debug.
+Setting constant 0-bit at position 1 on $auto$ff.cc:337:slice$8300 ($dffe) from module TLDebugModule_debug.
+Setting constant 0-bit at position 2 on $auto$ff.cc:337:slice$8300 ($dffe) from module TLDebugModule_debug.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$8299 ($dffe) from module TLDebugModule_debug.
+Setting constant 0-bit at position 1 on $auto$ff.cc:337:slice$8299 ($dffe) from module TLDebugModule_debug.
+Setting constant 0-bit at position 2 on $auto$ff.cc:337:slice$8299 ($dffe) from module TLDebugModule_debug.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$8298 ($dffe) from module TLDebugModule_debug.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$8297 ($dffe) from module TLDebugModule_debug.
+Setting constant 1-bit at position 1 on $auto$ff.cc:337:slice$8297 ($dffe) from module TLDebugModule_debug.
+Setting constant 0-bit at position 2 on $auto$ff.cc:337:slice$8297 ($dffe) from module TLDebugModule_debug.
+Setting constant 0-bit at position 1 on $auto$ff.cc:337:slice$8289 ($dffe) from module TLDebugModule_debug.
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+Removed 74 unused cells and 74 unused wires.
+<suppressed ~75 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+<suppressed ~131 debug messages>
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \TLDebugModule_debug..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~643 debug messages>
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \TLDebugModule_debug.
+Performed a total of 0 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 1293 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Computing hashes of 1291 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+
+3.9.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \TLDebugModule_debug..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~645 debug messages>
+
+3.9.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \TLDebugModule_debug.
+Performed a total of 0 changes.
+
+3.9.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 1291 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Removed a total of 0 cells.
+
+3.9.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+
+3.9.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+
+3.9.23. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 4) from port A of cell TLDebugModule_debug.$ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8031$740 ($ge).
+Removed top 1 bits (of 4) from port B of cell TLDebugModule_debug.$ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8031$740 ($ge).
+Removed top 2 bits (of 4) from port A of cell TLDebugModule_debug.$ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8033$742 ($ge).
+Removed top 2 bits (of 4) from port B of cell TLDebugModule_debug.$ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8033$742 ($ge).
+Removed top 3 bits (of 4) from port A of cell TLDebugModule_debug.$ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8034$743 ($ge).
+Removed top 3 bits (of 4) from port B of cell TLDebugModule_debug.$ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8034$743 ($ge).
+Removed top 1 bits (of 7) from port A of cell TLDebugModule_debug.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8121$889 ($add).
+Removed top 6 bits (of 7) from port B of cell TLDebugModule_debug.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8121$889 ($add).
+Removed top 2 bits (of 8) from port Y of cell TLDebugModule_debug.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8121$889 ($add).
+Removed top 1 bits (of 7) from port A of cell TLDebugModule_debug.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8190$1018 ($add).
+Removed top 5 bits (of 7) from port B of cell TLDebugModule_debug.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8190$1018 ($add).
+Removed top 2 bits (of 8) from port Y of cell TLDebugModule_debug.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8190$1018 ($add).
+Removed top 1 bits (of 7) from port A of cell TLDebugModule_debug.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8259$1147 ($add).
+Removed top 5 bits (of 7) from port B of cell TLDebugModule_debug.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8259$1147 ($add).
+Removed top 2 bits (of 8) from port Y of cell TLDebugModule_debug.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8259$1147 ($add).
+Removed top 1 bits (of 2) from port Y of cell TLDebugModule_debug.$sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8457$1367 ($sub).
+Removed top 31 bits (of 32) from mux cell TLDebugModule_debug.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8467$1376 ($mux).
+Removed top 8 bits (of 16) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10163$1533 ($or).
+Removed top 8 bits (of 24) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10169$1537 ($or).
+Removed top 8 bits (of 32) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10175$1541 ($or).
+Removed top 8 bits (of 40) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10181$1545 ($or).
+Removed top 8 bits (of 48) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10187$1549 ($or).
+Removed top 8 bits (of 56) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10193$1553 ($or).
+Removed top 8 bits (of 64) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10199$1557 ($or).
+Removed top 8 bits (of 16) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10207$1563 ($or).
+Removed top 8 bits (of 24) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10213$1567 ($or).
+Removed top 8 bits (of 32) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10219$1571 ($or).
+Removed top 8 bits (of 40) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10225$1575 ($or).
+Removed top 8 bits (of 48) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10231$1579 ($or).
+Removed top 8 bits (of 56) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10237$1583 ($or).
+Removed top 8 bits (of 64) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10243$1587 ($or).
+Removed top 8 bits (of 16) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10258$1597 ($or).
+Removed top 8 bits (of 24) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10264$1601 ($or).
+Removed top 8 bits (of 32) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10270$1605 ($or).
+Removed top 8 bits (of 40) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10276$1609 ($or).
+Removed top 8 bits (of 48) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10282$1613 ($or).
+Removed top 8 bits (of 56) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10288$1617 ($or).
+Removed top 8 bits (of 64) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10294$1621 ($or).
+Removed top 8 bits (of 16) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10302$1627 ($or).
+Removed top 8 bits (of 24) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10308$1631 ($or).
+Removed top 8 bits (of 32) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10314$1635 ($or).
+Removed top 8 bits (of 40) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10320$1639 ($or).
+Removed top 8 bits (of 48) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10326$1643 ($or).
+Removed top 8 bits (of 56) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10332$1647 ($or).
+Removed top 8 bits (of 64) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10338$1651 ($or).
+Removed top 8 bits (of 16) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10346$1657 ($or).
+Removed top 8 bits (of 24) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10352$1661 ($or).
+Removed top 8 bits (of 32) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10358$1665 ($or).
+Removed top 8 bits (of 40) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10364$1669 ($or).
+Removed top 8 bits (of 48) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10370$1673 ($or).
+Removed top 8 bits (of 56) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10376$1677 ($or).
+Removed top 8 bits (of 64) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10382$1681 ($or).
+Removed top 8 bits (of 16) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10395$1690 ($or).
+Removed top 8 bits (of 24) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10401$1694 ($or).
+Removed top 8 bits (of 32) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10407$1698 ($or).
+Removed top 8 bits (of 40) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10413$1702 ($or).
+Removed top 8 bits (of 48) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10419$1706 ($or).
+Removed top 8 bits (of 56) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10425$1710 ($or).
+Removed top 8 bits (of 64) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10431$1714 ($or).
+Removed top 8 bits (of 16) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10439$1720 ($or).
+Removed top 8 bits (of 24) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10445$1724 ($or).
+Removed top 8 bits (of 32) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10451$1728 ($or).
+Removed top 8 bits (of 40) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10457$1732 ($or).
+Removed top 8 bits (of 48) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10463$1736 ($or).
+Removed top 8 bits (of 56) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10469$1740 ($or).
+Removed top 8 bits (of 64) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10475$1744 ($or).
+Removed top 8 bits (of 16) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10483$1750 ($or).
+Removed top 8 bits (of 24) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10489$1754 ($or).
+Removed top 8 bits (of 32) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10495$1758 ($or).
+Removed top 8 bits (of 40) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10501$1762 ($or).
+Removed top 8 bits (of 48) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10507$1766 ($or).
+Removed top 8 bits (of 56) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10513$1770 ($or).
+Removed top 8 bits (of 64) from port A of cell TLDebugModule_debug.$or$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10519$1774 ($or).
+Removed top 63 bits (of 64) from port A of cell TLDebugModule_debug.$shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:11802$3038 ($shl).
+Removed top 46 bits (of 64) from port Y of cell TLDebugModule_debug.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:11833$3039 ($and).
+Removed top 46 bits (of 64) from port A of cell TLDebugModule_debug.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:11833$3039 ($and).
+Removed top 46 bits (of 64) from port B of cell TLDebugModule_debug.$and$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:11833$3039 ($and).
+Removed top 5 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15211$6263 ($eq).
+Removed top 4 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15212$6265 ($eq).
+Removed top 4 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15213$6267 ($eq).
+Removed top 3 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15214$6269 ($eq).
+Removed top 3 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15215$6271 ($eq).
+Removed top 3 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15216$6273 ($eq).
+Removed top 3 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15217$6275 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15218$6277 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15219$6279 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15220$6281 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15221$6283 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15222$6285 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15223$6287 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15224$6289 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15225$6291 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15226$6293 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15227$6295 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15228$6297 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15229$6299 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15230$6301 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15231$6303 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15232$6305 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15233$6307 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15234$6309 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15235$6311 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15236$6313 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15237$6315 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15238$6317 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15239$6319 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15240$6321 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15241$6323 ($eq).
+Removed top 5 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15896$6521 ($eq).
+Removed top 5 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15899$6522 ($eq).
+Removed top 5 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15902$6523 ($eq).
+Removed top 4 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15921$6525 ($eq).
+Removed top 4 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15924$6526 ($eq).
+Removed top 4 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15927$6527 ($eq).
+Removed top 4 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15946$6529 ($eq).
+Removed top 4 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15949$6530 ($eq).
+Removed top 4 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15952$6531 ($eq).
+Removed top 3 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15971$6533 ($eq).
+Removed top 3 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15974$6534 ($eq).
+Removed top 3 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15977$6535 ($eq).
+Removed top 3 bits (of 4) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15980$6536 ($eq).
+Removed top 3 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15996$6537 ($eq).
+Removed top 3 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:15999$6538 ($eq).
+Removed top 3 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16002$6539 ($eq).
+Removed top 3 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16021$6541 ($eq).
+Removed top 3 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16024$6542 ($eq).
+Removed top 3 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16027$6543 ($eq).
+Removed top 3 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16046$6545 ($eq).
+Removed top 3 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16049$6546 ($eq).
+Removed top 3 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16052$6547 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16071$6549 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16074$6550 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16077$6551 ($eq).
+Removed top 2 bits (of 4) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16080$6552 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16096$6553 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16099$6554 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16102$6555 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16121$6557 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16124$6558 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16127$6559 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16146$6561 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16149$6562 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16152$6563 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16171$6565 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16174$6566 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16177$6567 ($eq).
+Removed top 2 bits (of 4) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16180$6568 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16196$6569 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16199$6570 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16202$6571 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16221$6573 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16224$6574 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16227$6575 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16246$6577 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16249$6578 ($eq).
+Removed top 2 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16252$6579 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16271$6581 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16274$6582 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16277$6583 ($eq).
+Removed top 1 bits (of 4) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16280$6584 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16296$6585 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16299$6586 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16302$6587 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16321$6589 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16324$6590 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16327$6591 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16346$6593 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16349$6594 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16352$6595 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16371$6597 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16374$6598 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16377$6599 ($eq).
+Removed top 1 bits (of 4) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16380$6600 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16396$6601 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16399$6602 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16402$6603 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16421$6605 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16424$6606 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16427$6607 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16446$6609 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16449$6610 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16452$6611 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16471$6613 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16474$6614 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16477$6615 ($eq).
+Removed top 1 bits (of 4) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16480$6616 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16496$6617 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16499$6618 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16502$6619 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16521$6621 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16524$6622 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16527$6623 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16546$6625 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16549$6626 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16552$6627 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16571$6629 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16574$6630 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16577$6631 ($eq).
+Removed top 1 bits (of 4) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16580$6632 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16596$6633 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16599$6634 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16602$6635 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16621$6637 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16624$6638 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16627$6639 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16646$6641 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16649$6642 ($eq).
+Removed top 1 bits (of 6) from port A of cell TLDebugModule_debug.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16652$6643 ($eq).
+Removed top 46 bits (of 64) from port Y of cell TLDebugModule_debug.$shl$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:11802$3038 ($shl).
+Removed top 46 bits (of 64) from wire TLDebugModule_debug._T_12346.
+Removed top 17 bits (of 64) from wire TLDebugModule_debug._T_12345.
+Removed top 17 bits (of 32) from wire TLDebugModule_debug._T_12344.
+Removed top 1 bits (of 16) from wire TLDebugModule_debug._T_12328.
+Removed top 1 bits (of 8) from wire TLDebugModule_debug._T_12327.
+Removed top 1 bits (of 4) from wire TLDebugModule_debug._T_12326.
+Removed top 14 bits (of 32) from wire TLDebugModule_debug._T_12313.
+Removed top 46 bits (of 64) from wire TLDebugModule_debug._T_12282.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2470.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2461.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2460.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2452.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2451.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2443.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2442.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2434.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2433.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2425.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2424.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2416.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2407.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2398.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2397.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2389.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2388.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2380.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2371.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2370.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2362.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2353.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2344.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2335.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2334.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2326.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2317.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2316.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2308.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2307.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2299.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2298.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2290.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2281.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2272.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2271.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2263.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2262.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2254.
+Removed top 1 bits (of 9) from wire TLDebugModule_debug._T_2253.
+Removed top 4 bits (of 16) from wire TLDebugModule_debug._T_1786.
+Removed top 31 bits (of 32) from wire TLDebugModule_debug._GEN_363.
+Removed top 3 bits (of 4) from wire TLDebugModule_debug._T_1545.
+Removed top 2 bits (of 4) from wire TLDebugModule_debug._T_1541.
+Removed top 1 bits (of 4) from wire TLDebugModule_debug._T_1537.
+Removed top 1 bits (of 2) from wire TLDebugModule_debug.dbRespReg_resp.
+Removed top 31 bits (of 32) from wire TLDebugModule_debug.rdHaltnotStatus.
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+Removed 0 unused cells and 70 unused wires.
+<suppressed ~16 debug messages>
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module TLDebugModule_debug:
+  creating $macc model for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8457$1367 ($sub).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8259$1147 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8190$1018 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8121$889 ($add).
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8121$889.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8190$1018.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8259$1147.
+  creating $alu model for $macc $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8457$1367.
+  creating $alu model for $ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8034$743 ($ge): new $alu
+  creating $alu model for $ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8033$742 ($ge): new $alu
+  creating $alu model for $ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8031$740 ($ge): new $alu
+  creating $alu model for $ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8029$738 ($ge): new $alu
+  creating $alu model for $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16680$6648 ($eq): merged with $ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8029$738.
+  creating $alu cell for $ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8029$738, $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:16680$6648: $auto$alumacc.cc:512:replace_alu$8885
+  creating $alu cell for $ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8031$740: $auto$alumacc.cc:512:replace_alu$8898
+  creating $alu cell for $ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8033$742: $auto$alumacc.cc:512:replace_alu$8911
+  creating $alu cell for $ge$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8034$743: $auto$alumacc.cc:512:replace_alu$8924
+  creating $alu cell for $sub$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8457$1367: $auto$alumacc.cc:512:replace_alu$8937
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8259$1147: $auto$alumacc.cc:512:replace_alu$8940
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8190$1018: $auto$alumacc.cc:512:replace_alu$8943
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:8121$889: $auto$alumacc.cc:512:replace_alu$8946
+  created 8 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+<suppressed ~1 debug messages>
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 1309 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \TLDebugModule_debug..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~645 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \TLDebugModule_debug.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 1309 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+Removed 0 unused cells and 6 unused wires.
+<suppressed ~1 debug messages>
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+
+3.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \TLDebugModule_debug..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~645 debug messages>
+
+3.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \TLDebugModule_debug.
+Performed a total of 0 changes.
+
+3.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 1309 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Removed a total of 0 cells.
+
+3.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+
+3.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+
+3.15.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+<suppressed ~692 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 927 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Computing hashes of 923 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:337:slice$8323 ($dffe) from module TLDebugModule_debug (D = \_T_1734, Q = \CONTROLReg_fullreset, rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$8326 ($dffe) from module TLDebugModule_debug (D = \io_db_req_bits_data [11:2], Q = \CONTROLReg_hartid, rval = 10'0000000000).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+Removed 2 unused cells and 404 unused wires.
+<suppressed ~4 debug messages>
+
+3.18.5. Rerunning OPT passes. (Removed registers in this run.)
+
+3.18.6. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+<suppressed ~4 debug messages>
+
+3.18.7. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 920 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Computing hashes of 880 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+<suppressed ~120 debug messages>
+Removed a total of 40 cells.
+
+3.18.8. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+Removed 0 unused cells and 40 unused wires.
+<suppressed ~1 debug messages>
+
+3.18.10. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 880 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \TLDebugModule_debug..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~341 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \TLDebugModule_debug.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10116$1511:
+      Old ports: A=8'00000000, B=8'11111111, Y=\_T_3211
+      New ports: A=1'0, B=1'1, Y=\_T_3211 [0]
+      New connections: \_T_3211 [7:1] = { \_T_3211 [0] \_T_3211 [0] \_T_3211 [0] \_T_3211 [0] \_T_3211 [0] \_T_3211 [0] \_T_3211 [0] }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10115$1510:
+      Old ports: A=8'00000000, B=8'11111111, Y=\_T_3171
+      New ports: A=1'0, B=1'1, Y=\_T_3171 [0]
+      New connections: \_T_3171 [7:1] = { \_T_3171 [0] \_T_3171 [0] \_T_3171 [0] \_T_3171 [0] \_T_3171 [0] \_T_3171 [0] \_T_3171 [0] }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10114$1509:
+      Old ports: A=8'00000000, B=8'11111111, Y=\_T_3131
+      New ports: A=1'0, B=1'1, Y=\_T_3131 [0]
+      New connections: \_T_3131 [7:1] = { \_T_3131 [0] \_T_3131 [0] \_T_3131 [0] \_T_3131 [0] \_T_3131 [0] \_T_3131 [0] \_T_3131 [0] }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10113$1508:
+      Old ports: A=8'00000000, B=8'11111111, Y=\_T_3091
+      New ports: A=1'0, B=1'1, Y=\_T_3091 [0]
+      New connections: \_T_3091 [7:1] = { \_T_3091 [0] \_T_3091 [0] \_T_3091 [0] \_T_3091 [0] \_T_3091 [0] \_T_3091 [0] \_T_3091 [0] }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10112$1507:
+      Old ports: A=8'00000000, B=8'11111111, Y=\_T_3051
+      New ports: A=1'0, B=1'1, Y=\_T_3051 [0]
+      New connections: \_T_3051 [7:1] = { \_T_3051 [0] \_T_3051 [0] \_T_3051 [0] \_T_3051 [0] \_T_3051 [0] \_T_3051 [0] \_T_3051 [0] }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10111$1506:
+      Old ports: A=8'00000000, B=8'11111111, Y=\_T_3011
+      New ports: A=1'0, B=1'1, Y=\_T_3011 [0]
+      New connections: \_T_3011 [7:1] = { \_T_3011 [0] \_T_3011 [0] \_T_3011 [0] \_T_3011 [0] \_T_3011 [0] \_T_3011 [0] \_T_3011 [0] }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10110$1505:
+      Old ports: A=8'00000000, B=8'11111111, Y=\_T_2971
+      New ports: A=1'0, B=1'1, Y=\_T_2971 [0]
+      New connections: \_T_2971 [7:1] = { \_T_2971 [0] \_T_2971 [0] \_T_2971 [0] \_T_2971 [0] \_T_2971 [0] \_T_2971 [0] \_T_2971 [0] }
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/megaboom/TLDebugModule_debug.v:10109$1504:
+      Old ports: A=8'00000000, B=8'11111111, Y=\_T_2931
+      New ports: A=1'0, B=1'1, Y=\_T_2931 [0]
+      New connections: \_T_2931 [7:1] = { \_T_2931 [0] \_T_2931 [0] \_T_2931 [0] \_T_2931 [0] \_T_2931 [0] \_T_2931 [0] \_T_2931 [0] }
+  Optimizing cells in module \TLDebugModule_debug.
+Performed a total of 8 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 880 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+<suppressed ~38 debug messages>
+
+3.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \TLDebugModule_debug..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~325 debug messages>
+
+3.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \TLDebugModule_debug.
+Performed a total of 0 changes.
+
+3.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 872 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Removed a total of 0 cells.
+
+3.20.14. Executing OPT_SHARE pass.
+
+3.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+Removed 0 unused cells and 10 unused wires.
+<suppressed ~1 debug messages>
+
+3.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+
+3.20.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \TLDebugModule_debug..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~325 debug messages>
+
+3.20.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \TLDebugModule_debug.
+Performed a total of 0 changes.
+
+3.20.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 872 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Removed a total of 0 cells.
+
+3.20.22. Executing OPT_SHARE pass.
+
+3.20.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+
+3.20.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+
+3.20.26. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $sdffce.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod$fc972a7a46956c1788f3cb5257b53c8f1df2d0cc\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $sdffe.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $eq.
+Using template $paramod$constmap:32da4316aa51113631b289893f885f227754f052$paramod$f4754c8a502e0302112168acddf468bdacbe9b94\_90_shift_ops_shr_shl_sshl_sshr for cells of type $shl.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
+Using extmapper simplemap for cells of type $xor.
+No more expansions possible.
+<suppressed ~1444 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+<suppressed ~7193 debug messages>
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 7458 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Computing hashes of 7121 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Computing hashes of 6943 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Computing hashes of 6882 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Computing hashes of 6875 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+<suppressed ~1749 debug messages>
+Removed a total of 583 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:337:slice$10009 ($_DFFE_PP_) from module TLDebugModule_debug (D = $procmux$8125_Y, Q = \ndresetCtrReg, rval = 1'0).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+Removed 93 unused cells and 1073 unused wires.
+<suppressed ~97 debug messages>
+
+3.22.5. Rerunning OPT passes. (Removed registers in this run.)
+
+3.22.6. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+<suppressed ~7 debug messages>
+
+3.22.7. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 6775 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Removed a total of 0 cells.
+
+3.22.8. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:337:slice$10073 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \RAMRdData_data [31], Q = \dbRespReg_data [31], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10043 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \_GEN_369 [1], Q = \dbRespReg_data [1], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10044 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \_GEN_369 [2], Q = \dbRespReg_data [2], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10045 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \_GEN_369 [3], Q = \dbRespReg_data [3], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10046 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \_GEN_369 [4], Q = \dbRespReg_data [4], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10047 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \_GEN_370 [5], Q = \dbRespReg_data [5], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10048 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \_GEN_369 [6], Q = \dbRespReg_data [6], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10049 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \_GEN_369 [7], Q = \dbRespReg_data [7], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10050 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \_GEN_369 [8], Q = \dbRespReg_data [8], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10051 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \_GEN_369 [9], Q = \dbRespReg_data [9], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10052 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \_GEN_370 [10], Q = \dbRespReg_data [10], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10053 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \_GEN_370 [11], Q = \dbRespReg_data [11], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10054 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \_GEN_370 [12], Q = \dbRespReg_data [12], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10055 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \_GEN_370 [13], Q = \dbRespReg_data [13], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10056 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \RAMRdData_data [14], Q = \dbRespReg_data [14], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10057 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \RAMRdData_data [15], Q = \dbRespReg_data [15], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10058 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \RAMRdData_data [16], Q = \dbRespReg_data [16], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10059 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \RAMRdData_data [17], Q = \dbRespReg_data [17], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10060 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \RAMRdData_data [18], Q = \dbRespReg_data [18], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10061 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \RAMRdData_data [19], Q = \dbRespReg_data [19], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10062 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \RAMRdData_data [20], Q = \dbRespReg_data [20], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10063 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \RAMRdData_data [21], Q = \dbRespReg_data [21], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10064 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \RAMRdData_data [22], Q = \dbRespReg_data [22], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10065 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \RAMRdData_data [23], Q = \dbRespReg_data [23], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10066 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \RAMRdData_data [24], Q = \dbRespReg_data [24], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10067 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \RAMRdData_data [25], Q = \dbRespReg_data [25], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10068 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \RAMRdData_data [26], Q = \dbRespReg_data [26], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10069 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \RAMRdData_data [27], Q = \dbRespReg_data [27], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10070 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \RAMRdData_data [28], Q = \dbRespReg_data [28], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10071 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \RAMRdData_data [29], Q = \dbRespReg_data [29], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$10072 ($_SDFFCE_PP0P_) from module TLDebugModule_debug (D = \RAMRdData_data [30], Q = \dbRespReg_data [30], rval = 1'0).
+
+3.22.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+Removed 124 unused cells and 31 unused wires.
+<suppressed ~125 debug messages>
+
+3.22.10. Rerunning OPT passes. (Removed registers in this run.)
+
+3.22.11. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+
+3.22.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 6775 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Computing hashes of 6702 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Computing hashes of 6673 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Computing hashes of 6656 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+<suppressed ~357 debug messages>
+Removed a total of 119 cells.
+
+3.22.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+Removed 0 unused cells and 75 unused wires.
+<suppressed ~1 debug messages>
+
+3.22.15. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\TLDebugModule_debug' to `<abc-temp-dir>/input.blif'..
+
+3.23.1.1. Executed ABC.
+Extracted 6094 gates and 6753 wires to a netlist network with 657 inputs and 691 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       29
+ABC RESULTS:            ANDNOT cells:      639
+ABC RESULTS:               MUX cells:     1760
+ABC RESULTS:              NAND cells:       10
+ABC RESULTS:               NOR cells:      124
+ABC RESULTS:               NOT cells:      533
+ABC RESULTS:                OR cells:     3382
+ABC RESULTS:             ORNOT cells:       37
+ABC RESULTS:        internal signals:     5405
+ABC RESULTS:           input signals:      657
+ABC RESULTS:          output signals:      691
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module TLDebugModule_debug.
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\TLDebugModule_debug'.
+Computing hashes of 7076 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+Computing hashes of 7073 cells of `\TLDebugModule_debug'.
+Finding duplicate cells in `\TLDebugModule_debug'.
+<suppressed ~9 debug messages>
+Removed a total of 3 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+Removed 0 unused cells and 1959 unused wires.
+<suppressed ~665 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `TLDebugModule_debug'. Setting top module to TLDebugModule_debug.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \TLDebugModule_debug
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \TLDebugModule_debug
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== TLDebugModule_debug ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     9356 wires
+    27369 wire bits
+     2951 public wires
+    20964 public wire bits
+       54 ports
+      473 port bits
+     7073 cells
+      636   $_ANDNOT_
+       29   $_AND_
+        2   $_DFFE_PP_
+     1760   $_MUX_
+       10   $_NAND_
+      124   $_NOR_
+      533   $_NOT_
+       37   $_ORNOT_
+     3382   $_OR_
+       11   $_SDFFCE_PN0P_
+       34   $_SDFFCE_PP0P_
+      512   $_SDFFE_PP0P_
+        3   $_SDFF_PP0_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module TLDebugModule_debug...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\TLDebugModule_debug':
+  mapped 562 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\TLDebugModule_debug' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 7630 gates and 8835 wires to a netlist network with 1204 inputs and 628 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.08 sec
+ABC: Memory =   11.38 MB. Time =     0.08 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:      126
+ABC RESULTS:           AND3_X1 cells:       97
+ABC RESULTS:           AND4_X1 cells:       18
+ABC RESULTS:         AOI211_X1 cells:      110
+ABC RESULTS:          AOI21_X1 cells:      770
+ABC RESULTS:         AOI221_X1 cells:      122
+ABC RESULTS:          AOI22_X1 cells:      591
+ABC RESULTS:            INV_X1 cells:       61
+ABC RESULTS:           MUX2_X1 cells:       19
+ABC RESULTS:          NAND2_X1 cells:      322
+ABC RESULTS:          NAND3_X1 cells:      284
+ABC RESULTS:          NAND4_X1 cells:       35
+ABC RESULTS:           NOR2_X1 cells:      362
+ABC RESULTS:           NOR3_X1 cells:       83
+ABC RESULTS:           NOR4_X1 cells:       41
+ABC RESULTS:         OAI211_X1 cells:       87
+ABC RESULTS:          OAI21_X1 cells:      267
+ABC RESULTS:         OAI221_X1 cells:       52
+ABC RESULTS:          OAI22_X1 cells:        3
+ABC RESULTS:          OAI33_X1 cells:        1
+ABC RESULTS:            OR2_X1 cells:       23
+ABC RESULTS:            OR3_X1 cells:       42
+ABC RESULTS:            OR4_X1 cells:       15
+ABC RESULTS:          XNOR2_X1 cells:        1
+ABC RESULTS:        internal signals:     7003
+ABC RESULTS:           input signals:     1204
+ABC RESULTS:          output signals:      628
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \TLDebugModule_debug..
+Removed 0 unused cells and 29274 unused wires.
+<suppressed ~19969 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\TLDebugModule_debug'.
+
+11. Printing statistics.
+
+=== TLDebugModule_debug ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     4714        - wires
+     5133        - wire bits
+      577        - public wires
+      996        - public wire bits
+       54        - ports
+      473        - port bits
+     4203 6.54E+03 cells
+      126  134.064   AND2_X1
+       97   129.01   AND3_X1
+       18   28.728   AND4_X1
+      110    146.3   AOI211_X1
+      770   819.28   AOI21_X1
+      122  194.712   AOI221_X1
+      591   786.03   AOI22_X1
+      562 2.54E+03   DFF_X1
+       61   32.452   INV_X1
+      107   56.924   LOGIC0_X1
+        2    1.064   LOGIC1_X1
+       19   35.378   MUX2_X1
+      322  256.956   NAND2_X1
+      284  302.176   NAND3_X1
+       35    46.55   NAND4_X1
+      362  288.876   NOR2_X1
+       83   88.312   NOR3_X1
+       41    54.53   NOR4_X1
+       87   115.71   OAI211_X1
+      267  284.088   OAI21_X1
+       52   82.992   OAI221_X1
+        3     3.99   OAI22_X1
+        1    1.862   OAI33_X1
+       23   24.472   OR2_X1
+       42    55.86   OR3_X1
+       15    23.94   OR4_X1
+        1    1.596   XNOR2_X1
+
+   Chip area for module '\TLDebugModule_debug': 6537.216000
+     of which used for sequential elements: 2541.364000 (38.88%)
+
+Warnings: 99 unique messages, 99 total
+End of script. Logfile hash: cd6aba385b, CPU: user 3.41s system 0.03s, MEM: 80.04 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 38% 2x abc (2 sec), 17% 25x opt_clean (0 sec), ...

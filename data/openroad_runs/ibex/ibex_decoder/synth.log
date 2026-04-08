@@ -1,0 +1,1517 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/ibex/ibex_decoder/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v' to AST representation.
+Generating RTLIL representation for module `\ibex_decoder'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \ibex_decoder
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \ibex_decoder
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 35 empty switches in `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:513$732'.
+Found and cleaned up 2 empty switches in `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+Cleaned up 37 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed 1 dead cases from process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:513$732 in module ibex_decoder.
+Marked 14 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:513$732 in module ibex_decoder.
+Removed 1 dead cases from process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716 in module ibex_decoder.
+Marked 29 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716 in module ibex_decoder.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:167$710 in module ibex_decoder.
+Removed a total of 2 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 38 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 1 switch.
+<suppressed ~43 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:144$745'.
+Creating decoders for process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:513$732'.
+     1/46: $8\alu_op_a_mux_sel_o[1:0]
+     2/46: $8\alu_op_b_mux_sel_o[0:0]
+     3/46: $7\alu_op_a_mux_sel_o[1:0]
+     4/46: $8\imm_b_mux_sel_o[2:0]
+     5/46: $2\imm_a_mux_sel_o[0:0]
+     6/46: $14\alu_operator_o[5:0]
+     7/46: $7\imm_b_mux_sel_o[2:0]
+     8/46: $7\alu_op_b_mux_sel_o[0:0]
+     9/46: $6\alu_op_a_mux_sel_o[1:0]
+    10/46: $6\alu_op_b_mux_sel_o[0:0]
+    11/46: $5\alu_op_a_mux_sel_o[1:0]
+    12/46: $13\alu_operator_o[5:0]
+    13/46: $6\imm_b_mux_sel_o[2:0]
+    14/46: $12\alu_operator_o[5:0]
+    15/46: $3\div_sel_o[0:0]
+    16/46: $3\mult_sel_o[0:0]
+    17/46: $2\div_sel_o[0:0]
+    18/46: $2\mult_sel_o[0:0]
+    19/46: $11\alu_operator_o[5:0]
+    20/46: $10\alu_operator_o[5:0]
+    21/46: $9\alu_operator_o[5:0]
+    22/46: $8\alu_operator_o[5:0]
+    23/46: $7\alu_operator_o[5:0]
+    24/46: $6\alu_operator_o[5:0]
+    25/46: $5\alu_op_b_mux_sel_o[0:0]
+    26/46: $5\imm_b_mux_sel_o[2:0]
+    27/46: $4\alu_op_b_mux_sel_o[0:0]
+    28/46: $4\alu_op_a_mux_sel_o[1:0]
+    29/46: $5\alu_operator_o[5:0]
+    30/46: $4\imm_b_mux_sel_o[2:0]
+    31/46: $4\alu_operator_o[5:0]
+    32/46: $3\alu_operator_o[5:0]
+    33/46: $3\imm_b_mux_sel_o[2:0]
+    34/46: $3\alu_op_b_mux_sel_o[0:0]
+    35/46: $3\alu_op_a_mux_sel_o[1:0]
+    36/46: $2\alu_operator_o[5:0]
+    37/46: $2\imm_b_mux_sel_o[2:0]
+    38/46: $2\alu_op_b_mux_sel_o[0:0]
+    39/46: $2\alu_op_a_mux_sel_o[1:0]
+    40/46: $1\alu_op_b_mux_sel_o[0:0]
+    41/46: $1\alu_op_a_mux_sel_o[1:0]
+    42/46: $1\alu_operator_o[5:0]
+    43/46: $1\imm_b_mux_sel_o[2:0]
+    44/46: $1\div_sel_o[0:0]
+    45/46: $1\mult_sel_o[0:0]
+    46/46: $1\imm_a_mux_sel_o[0:0]
+Creating decoders for process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+     1/89: $3\csr_access_o[0:0]
+     2/89: $2\branch_in_dec_o[0:0]
+     3/89: $6\jump_set_o[0:0]
+     4/89: $3\jump_in_dec_o[0:0]
+     5/89: $2\data_we_o[0:0]
+     6/89: $2\data_req_o[0:0]
+     7/89: $6\rf_we[0:0]
+     8/89: $25\illegal_insn[0:0]
+     9/89: $3\csr_op[1:0]
+    10/89: $3\csr_illegal[0:0]
+    11/89: $3\rf_ren_a_o[0:0]
+    12/89: $24\illegal_insn[0:0]
+    13/89: $3\ecall_insn_o[0:0]
+    14/89: $23\illegal_insn[0:0]
+    15/89: $3\wfi_insn_o[0:0]
+    16/89: $3\dret_insn_o[0:0]
+    17/89: $3\mret_insn_o[0:0]
+    18/89: $3\ebrk_insn_o[0:0]
+    19/89: $22\illegal_insn[0:0]
+    20/89: $2\wfi_insn_o[0:0]
+    21/89: $2\ecall_insn_o[0:0]
+    22/89: $2\dret_insn_o[0:0]
+    23/89: $2\mret_insn_o[0:0]
+    24/89: $2\ebrk_insn_o[0:0]
+    25/89: $2\csr_op[1:0]
+    26/89: $5\rf_we[0:0]
+    27/89: $2\csr_illegal[0:0]
+    28/89: $2\csr_access_o[0:0]
+    29/89: $2\rf_ren_a_o[0:0]
+    30/89: $2\rf_wdata_sel_o[0:0]
+    31/89: $3\icache_inval_o[0:0]
+    32/89: $5\jump_set_o[0:0]
+    33/89: $4\rf_we[0:0]
+    34/89: $21\illegal_insn[0:0]
+    35/89: $2\jump_in_dec_o[0:0]
+    36/89: $2\icache_inval_o[0:0]
+    37/89: $4\jump_set_o[0:0]
+    38/89: $20\illegal_insn[0:0]
+    39/89: $3\multdiv_signed_mode_o[1:0]
+    40/89: $3\multdiv_operator_o[1:0]
+    41/89: $19\illegal_insn[0:0]
+    42/89: $2\multdiv_signed_mode_o[1:0]
+    43/89: $2\multdiv_operator_o[1:0]
+    44/89: $18\illegal_insn[0:0]
+    45/89: $17\illegal_insn[0:0]
+    46/89: $16\illegal_insn[0:0]
+    47/89: $15\illegal_insn[0:0]
+    48/89: $14\illegal_insn[0:0]
+    49/89: $13\illegal_insn[0:0]
+    50/89: $12\illegal_insn[0:0]
+    51/89: $11\illegal_insn[0:0]
+    52/89: $10\illegal_insn[0:0]
+    53/89: $9\illegal_insn[0:0]
+    54/89: $8\illegal_insn[0:0]
+    55/89: $7\illegal_insn[0:0]
+    56/89: $3\data_type_o[1:0]
+    57/89: $6\illegal_insn[0:0]
+    58/89: $2\data_type_o[1:0]
+    59/89: $5\illegal_insn[0:0]
+    60/89: $4\illegal_insn[0:0]
+    61/89: $3\illegal_insn[0:0]
+    62/89: $2\illegal_insn[0:0]
+    63/89: $3\jump_set_o[0:0]
+    64/89: $3\rf_we[0:0]
+    65/89: $2\jump_set_o[0:0]
+    66/89: $2\rf_we[0:0]
+    67/89: $1\rf_we[0:0]
+    68/89: $1\jump_set_o[0:0]
+    69/89: $1\jump_in_dec_o[0:0]
+    70/89: $1\csr_op[1:0]
+    71/89: $1\csr_illegal[0:0]
+    72/89: $1\illegal_insn[0:0]
+    73/89: $1\branch_in_dec_o[0:0]
+    74/89: $1\data_sign_extension_o[0:0]
+    75/89: $1\data_type_o[1:0]
+    76/89: $1\data_we_o[0:0]
+    77/89: $1\data_req_o[0:0]
+    78/89: $1\csr_access_o[0:0]
+    79/89: $1\multdiv_signed_mode_o[1:0]
+    80/89: $1\multdiv_operator_o[1:0]
+    81/89: $1\rf_ren_b_o[0:0]
+    82/89: $1\rf_ren_a_o[0:0]
+    83/89: $1\rf_wdata_sel_o[0:0]
+    84/89: $1\icache_inval_o[0:0]
+    85/89: $1\wfi_insn_o[0:0]
+    86/89: $1\ecall_insn_o[0:0]
+    87/89: $1\dret_insn_o[0:0]
+    88/89: $1\mret_insn_o[0:0]
+    89/89: $1\ebrk_insn_o[0:0]
+Creating decoders for process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:167$710'.
+     1/1: $1\csr_op_o[1:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\ibex_decoder.\use_rs3_q' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:144$745'.
+No latch inferred for signal `\ibex_decoder.\imm_a_mux_sel_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:513$732'.
+No latch inferred for signal `\ibex_decoder.\imm_b_mux_sel_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:513$732'.
+No latch inferred for signal `\ibex_decoder.\bt_a_mux_sel_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:513$732'.
+No latch inferred for signal `\ibex_decoder.\bt_b_mux_sel_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:513$732'.
+No latch inferred for signal `\ibex_decoder.\alu_operator_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:513$732'.
+No latch inferred for signal `\ibex_decoder.\alu_op_a_mux_sel_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:513$732'.
+No latch inferred for signal `\ibex_decoder.\alu_op_b_mux_sel_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:513$732'.
+No latch inferred for signal `\ibex_decoder.\alu_multicycle_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:513$732'.
+No latch inferred for signal `\ibex_decoder.\mult_sel_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:513$732'.
+No latch inferred for signal `\ibex_decoder.\div_sel_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:513$732'.
+No latch inferred for signal `\ibex_decoder.\use_rs3_d' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:513$732'.
+No latch inferred for signal `\ibex_decoder.\opcode_alu' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:513$732'.
+No latch inferred for signal `\ibex_decoder.\ebrk_insn_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\mret_insn_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\dret_insn_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\ecall_insn_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\wfi_insn_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\jump_set_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\icache_inval_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\rf_wdata_sel_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\rf_ren_a_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\rf_ren_b_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\multdiv_operator_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\multdiv_signed_mode_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\csr_access_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\data_req_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\data_we_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\data_type_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\data_sign_extension_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\jump_in_dec_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\branch_in_dec_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\illegal_insn' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\csr_illegal' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\rf_we' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\csr_op' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\opcode' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+No latch inferred for signal `\ibex_decoder.\csr_op_o' from process `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:167$710'.
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:144$745'.
+Found and cleaned up 14 empty switches in `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:513$732'.
+Removing empty process `ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:513$732'.
+Found and cleaned up 29 empty switches in `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+Removing empty process `ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:193$716'.
+Found and cleaned up 1 empty switch in `\ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:167$710'.
+Removing empty process `ibex_decoder.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:167$710'.
+Cleaned up 44 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_decoder.
+<suppressed ~39 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_decoder.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_decoder..
+Removed 11 unused cells and 302 unused wires.
+<suppressed ~13 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module ibex_decoder...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_decoder.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_decoder'.
+Computing hashes of 633 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+Computing hashes of 375 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+<suppressed ~774 debug messages>
+Removed a total of 258 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ibex_decoder..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$1768.
+    dead port 2/2 on $mux $procmux$1500.
+    dead port 2/2 on $mux $procmux$1766.
+    dead port 2/2 on $mux $procmux$1493.
+    dead port 2/2 on $mux $procmux$1753.
+    dead port 2/2 on $mux $procmux$1485.
+    dead port 2/2 on $mux $procmux$1478.
+    dead port 2/2 on $mux $procmux$1476.
+    dead port 2/2 on $mux $procmux$1468.
+    dead port 2/2 on $mux $procmux$1466.
+    dead port 2/2 on $mux $procmux$1458.
+    dead port 2/2 on $mux $procmux$1452.
+    dead port 2/2 on $mux $procmux$1446.
+    dead port 2/2 on $mux $procmux$1434.
+    dead port 2/2 on $mux $procmux$1930.
+    dead port 2/2 on $mux $procmux$1428.
+    dead port 2/2 on $mux $procmux$1743.
+    dead port 2/2 on $mux $procmux$1422.
+    dead port 2/2 on $mux $procmux$1416.
+    dead port 2/2 on $mux $procmux$1741.
+    dead port 2/2 on $mux $procmux$1410.
+    dead port 2/2 on $mux $procmux$1404.
+    dead port 2/2 on $mux $procmux$1398.
+    dead port 2/2 on $mux $procmux$1392.
+    dead port 2/2 on $mux $procmux$1386.
+    dead port 2/2 on $mux $procmux$1384.
+    dead port 2/2 on $mux $procmux$1374.
+    dead port 2/2 on $mux $procmux$1729.
+    dead port 2/2 on $mux $procmux$1372.
+    dead port 2/2 on $mux $procmux$1363.
+    dead port 2/2 on $mux $procmux$1914.
+    dead port 2/2 on $mux $procmux$1361.
+    dead port 2/2 on $mux $procmux$1353.
+    dead port 2/2 on $mux $procmux$1727.
+    dead port 2/2 on $mux $procmux$1351.
+    dead port 2/2 on $mux $procmux$1344.
+    dead port 2/2 on $mux $procmux$1342.
+    dead port 2/2 on $mux $procmux$1725.
+    dead port 2/2 on $mux $procmux$1714.
+    dead port 2/2 on $mux $procmux$1898.
+    dead port 2/2 on $mux $procmux$1331.
+    dead port 2/2 on $mux $procmux$1712.
+    dead port 2/2 on $mux $procmux$1329.
+    dead port 2/2 on $mux $procmux$1318.
+    dead port 2/2 on $mux $procmux$1710.
+    dead port 2/2 on $mux $procmux$1316.
+    dead port 2/2 on $mux $procmux$1309.
+    dead port 1/2 on $mux $procmux$1307.
+    dead port 2/2 on $mux $procmux$1300.
+    dead port 1/2 on $mux $procmux$1298.
+    dead port 2/2 on $mux $procmux$1699.
+    dead port 2/2 on $mux $procmux$1289.
+    dead port 2/2 on $mux $procmux$1883.
+    dead port 1/2 on $mux $procmux$1287.
+    dead port 2/2 on $mux $procmux$1697.
+    dead port 2/2 on $mux $procmux$1688.
+    dead port 2/2 on $mux $procmux$1686.
+    dead port 2/2 on $mux $procmux$1868.
+    dead port 1/2 on $mux $procmux$1684.
+    dead port 2/2 on $mux $procmux$1671.
+    dead port 2/2 on $mux $procmux$1853.
+    dead port 2/2 on $mux $procmux$1669.
+    dead port 1/2 on $mux $procmux$1667.
+    dead port 2/2 on $mux $procmux$1664.
+    dead port 2/2 on $mux $procmux$1655.
+    dead port 2/2 on $mux $procmux$1653.
+    dead port 1/2 on $mux $procmux$1651.
+    dead port 2/2 on $mux $procmux$1648.
+    dead port 2/2 on $mux $procmux$1637.
+    dead port 2/2 on $mux $procmux$1197.
+    dead port 2/2 on $mux $procmux$1182.
+    dead port 2/2 on $mux $procmux$1635.
+    dead port 2/2 on $mux $procmux$1167.
+    dead port 2/2 on $mux $procmux$1151.
+    dead port 1/2 on $mux $procmux$1633.
+    dead port 2/2 on $mux $procmux$1136.
+    dead port 2/2 on $mux $procmux$1630.
+    dead port 2/2 on $mux $procmux$1121.
+    dead port 2/2 on $mux $procmux$1107.
+    dead port 2/2 on $mux $procmux$1622.
+    dead port 2/2 on $mux $procmux$1092.
+    dead port 2/2 on $mux $procmux$1078.
+    dead port 2/2 on $mux $procmux$1620.
+    dead port 2/2 on $mux $procmux$1059.
+    dead port 2/2 on $mux $procmux$1839.
+    dead port 2/2 on $mux $procmux$1045.
+    dead port 1/2 on $mux $procmux$1618.
+    dead port 2/2 on $mux $procmux$1031.
+    dead port 2/2 on $mux $procmux$1615.
+    dead port 2/2 on $mux $procmux$1017.
+    dead port 2/2 on $mux $procmux$1003.
+    dead port 2/2 on $mux $procmux$1605.
+    dead port 2/2 on $mux $procmux$990.
+    dead port 2/2 on $mux $procmux$977.
+    dead port 2/2 on $mux $procmux$1603.
+    dead port 2/2 on $mux $procmux$1826.
+    dead port 1/2 on $mux $procmux$1601.
+    dead port 2/2 on $mux $procmux$1598.
+    dead port 2/2 on $mux $procmux$1589.
+    dead port 2/2 on $mux $procmux$962.
+    dead port 2/2 on $mux $procmux$960.
+    dead port 2/2 on $mux $procmux$1581.
+    dead port 2/2 on $mux $procmux$953.
+    dead port 2/2 on $mux $procmux$951.
+    dead port 2/2 on $mux $procmux$945.
+    dead port 2/2 on $mux $procmux$1573.
+    dead port 2/2 on $mux $procmux$943.
+    dead port 2/2 on $mux $procmux$934.
+    dead port 2/2 on $mux $procmux$932.
+    dead port 2/2 on $mux $procmux$1565.
+    dead port 1/2 on $mux $procmux$930.
+    dead port 2/2 on $mux $procmux$920.
+    dead port 2/2 on $mux $procmux$912.
+    dead port 1/2 on $mux $procmux$1563.
+    dead port 2/2 on $mux $procmux$904.
+    dead port 2/2 on $mux $procmux$896.
+    dead port 1/2 on $mux $procmux$894.
+    dead port 2/2 on $mux $procmux$878.
+    dead port 1/2 on $mux $procmux$876.
+    dead port 2/2 on $mux $procmux$864.
+    dead port 1/2 on $mux $procmux$862.
+    dead port 2/2 on $mux $procmux$1548.
+    dead port 2/2 on $mux $procmux$1811.
+    dead port 1/2 on $mux $procmux$1546.
+    dead port 2/2 on $mux $procmux$837.
+    dead port 2/2 on $mux $procmux$830.
+    dead port 2/2 on $mux $procmux$1533.
+    dead port 2/2 on $mux $procmux$822.
+    dead port 2/2 on $mux $procmux$1796.
+    dead port 1/2 on $mux $procmux$1531.
+    dead port 2/2 on $mux $procmux$814.
+    dead port 2/2 on $mux $procmux$807.
+    dead port 2/2 on $mux $procmux$805.
+    dead port 2/2 on $mux $procmux$800.
+    dead port 2/2 on $mux $procmux$798.
+    dead port 2/2 on $mux $procmux$793.
+    dead port 2/2 on $mux $procmux$791.
+    dead port 2/2 on $mux $procmux$786.
+    dead port 2/2 on $mux $procmux$784.
+    dead port 2/2 on $mux $procmux$779.
+    dead port 2/2 on $mux $procmux$773.
+    dead port 2/2 on $mux $procmux$768.
+    dead port 2/2 on $mux $procmux$762.
+    dead port 2/2 on $mux $procmux$757.
+    dead port 1/2 on $mux $procmux$755.
+    dead port 2/2 on $mux $procmux$1782.
+    dead port 2/2 on $mux $procmux$1514.
+    dead port 2/2 on $mux $procmux$1507.
+Removed 148 multiplexer ports.
+<suppressed ~303 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ibex_decoder.
+    New ctrl vector for $pmux cell $procmux$1678: $procmux$1682_CTRL
+    New ctrl vector for $pmux cell $procmux$1209: { $procmux$1241_CMP $procmux$1240_CMP $auto$opt_reduce.cc:137:opt_pmux$2080 $auto$opt_reduce.cc:137:opt_pmux$2078 $procmux$1236_CMP $procmux$1255_CMP }
+    New ctrl vector for $pmux cell $procmux$1200: { $procmux$1240_CMP $procmux$1239_CMP $procmux$1252_CMP $procmux$1236_CMP }
+    New ctrl vector for $pmux cell $procmux$1933: { $procmux$1972_CMP $procmux$1971_CMP $auto$opt_reduce.cc:137:opt_pmux$2082 $procmux$2045_CMP }
+    New ctrl vector for $pmux cell $procmux$1336: $auto$opt_reduce.cc:137:opt_pmux$2084
+    New ctrl vector for $pmux cell $procmux$2044: { $auto$opt_reduce.cc:137:opt_pmux$2086 $procmux$2045_CMP }
+    New ctrl vector for $pmux cell $procmux$1490: $auto$opt_reduce.cc:137:opt_pmux$2088
+    New ctrl vector for $pmux cell $procmux$1293: $auto$opt_reduce.cc:137:opt_pmux$2090
+    New ctrl vector for $pmux cell $procmux$1822: $auto$opt_reduce.cc:137:opt_pmux$2092
+    New ctrl vector for $pmux cell $procmux$1961: { $procmux$1971_CMP $procmux$2042_CMP $procmux$2041_CMP $procmux$2048_CMP $auto$opt_reduce.cc:137:opt_pmux$2094 $procmux$2047_CMP $procmux$2046_CMP $procmux$1963_CMP $procmux$2045_CMP }
+    New ctrl vector for $pmux cell $procmux$888: $auto$opt_reduce.cc:137:opt_pmux$2096
+    New ctrl vector for $pmux cell $procmux$870: $auto$opt_reduce.cc:137:opt_pmux$2098
+    New ctrl vector for $pmux cell $procmux$1554: { $auto$opt_reduce.cc:137:opt_pmux$2104 $auto$opt_reduce.cc:137:opt_pmux$2102 $auto$opt_reduce.cc:137:opt_pmux$2100 }
+    New ctrl vector for $pmux cell $procmux$843: { $procmux$859_CMP $procmux$858_CMP $procmux$857_CMP $procmux$856_CMP $procmux$855_CMP $procmux$854_CMP $procmux$853_CMP $procmux$852_CMP $auto$opt_reduce.cc:137:opt_pmux$2106 }
+    New ctrl vector for $pmux cell $procmux$2039: $auto$opt_reduce.cc:137:opt_pmux$2108
+    New ctrl vector for $pmux cell $procmux$1540: { $procmux$1560_CMP $auto$opt_reduce.cc:137:opt_pmux$2110 }
+    New ctrl vector for $pmux cell $procmux$827: $auto$opt_reduce.cc:137:opt_pmux$2112
+    New ctrl vector for $pmux cell $procmux$1234: { $procmux$1242_CMP $procmux$1241_CMP $procmux$1240_CMP $procmux$1239_CMP $auto$opt_reduce.cc:137:opt_pmux$2114 $procmux$1236_CMP }
+    New ctrl vector for $pmux cell $procmux$1737: { $procmux$1740_CMP $procmux$1738_CMP }
+    New ctrl vector for $pmux cell $procmux$1950: { $auto$opt_reduce.cc:137:opt_pmux$2116 $procmux$1963_CMP }
+    New ctrl vector for $pmux cell $procmux$1792: { $auto$opt_reduce.cc:137:opt_pmux$2118 $procmux$1823_CMP }
+    New ctrl vector for $pmux cell $procmux$2020: $auto$opt_reduce.cc:137:opt_pmux$2120
+    New ctrl vector for $pmux cell $procmux$1520: $auto$opt_reduce.cc:137:opt_pmux$2122
+    New ctrl vector for $pmux cell $procmux$1222: { $procmux$1240_CMP $auto$opt_reduce.cc:137:opt_pmux$2124 $procmux$1225_CMP $procmux$1252_CMP $procmux$1236_CMP }
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:131:opt_pmux$2121: { $procmux$1561_CMP $procmux$1560_CMP $procmux$1559_CMP $procmux$1558_CMP $procmux$1557_CMP $procmux$1556_CMP $procmux$1555_CMP $procmux$1529_CMP $procmux$1528_CMP }
+    New ctrl vector for $pmux cell $procmux$1200: { $procmux$1240_CMP $procmux$1239_CMP $procmux$1252_CMP }
+  Optimizing cells in module \ibex_decoder.
+Performed a total of 27 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_decoder'.
+Computing hashes of 250 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+Computing hashes of 239 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+Computing hashes of 237 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+<suppressed ~39 debug messages>
+Removed a total of 13 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_decoder..
+Removed 4 unused cells and 418 unused wires.
+<suppressed ~5 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_decoder.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ibex_decoder..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~161 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ibex_decoder.
+    New ctrl vector for $pmux cell $procmux$1209: { $auto$opt_reduce.cc:137:opt_pmux$2126 $auto$opt_reduce.cc:137:opt_pmux$2080 $auto$opt_reduce.cc:137:opt_pmux$2078 $procmux$1202_CMP $procmux$1201_CMP }
+    New ctrl vector for $pmux cell $procmux$1933: { $auto$opt_reduce.cc:137:opt_pmux$2128 $auto$opt_reduce.cc:137:opt_pmux$2082 $procmux$1290_CMP }
+    New ctrl vector for $pmux cell $procmux$2000: $auto$opt_reduce.cc:137:opt_pmux$2130
+    New ctrl vector for $pmux cell $procmux$1944: { $auto$opt_reduce.cc:137:opt_pmux$2132 $procmux$1469_CMP }
+  Optimizing cells in module \ibex_decoder.
+Performed a total of 4 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_decoder'.
+Computing hashes of 237 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+Computing hashes of 234 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+<suppressed ~9 debug messages>
+Removed a total of 3 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_decoder..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_decoder.
+
+3.7.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ibex_decoder..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~157 debug messages>
+
+3.7.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ibex_decoder.
+Performed a total of 0 changes.
+
+3.7.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_decoder'.
+Computing hashes of 234 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+Removed a total of 0 cells.
+
+3.7.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_decoder..
+
+3.7.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_decoder.
+
+3.7.23. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_decoder..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_decoder.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_decoder'.
+Computing hashes of 234 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ibex_decoder..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~157 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ibex_decoder.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_decoder'.
+Computing hashes of 234 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_decoder..
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_decoder.
+
+3.9.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 27 address bits (of 32) from memory init port ibex_decoder.$auto$mem.cc:351:emit$749 ($auto$proc_rom.cc:155:do_switch$747).
+Removed top 1 bits (of 5) from port B of cell ibex_decoder.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:716$738 ($eq).
+Removed top 1 bits (of 10) from port B of cell ibex_decoder.$procmux$852_CMP0 ($eq).
+Removed top 7 bits (of 10) from port B of cell ibex_decoder.$procmux$853_CMP0 ($eq).
+Removed top 9 bits (of 10) from port B of cell ibex_decoder.$procmux$854_CMP0 ($eq).
+Removed top 7 bits (of 10) from port B of cell ibex_decoder.$procmux$855_CMP0 ($eq).
+Removed top 7 bits (of 10) from port B of cell ibex_decoder.$procmux$856_CMP0 ($eq).
+Removed top 7 bits (of 10) from port B of cell ibex_decoder.$procmux$857_CMP0 ($eq).
+Removed top 8 bits (of 10) from port B of cell ibex_decoder.$procmux$858_CMP0 ($eq).
+Removed top 1 bits (of 10) from port B of cell ibex_decoder.$procmux$859_CMP0 ($eq).
+Removed top 6 bits (of 10) from port B of cell ibex_decoder.$procmux$871_CMP0 ($eq).
+Removed top 6 bits (of 10) from port B of cell ibex_decoder.$procmux$872_CMP0 ($eq).
+Removed top 6 bits (of 10) from port B of cell ibex_decoder.$procmux$873_CMP0 ($eq).
+Removed top 6 bits (of 10) from port B of cell ibex_decoder.$procmux$874_CMP0 ($eq).
+Removed top 6 bits (of 10) from port B of cell ibex_decoder.$procmux$889_CMP0 ($eq).
+Removed top 6 bits (of 10) from port B of cell ibex_decoder.$procmux$890_CMP0 ($eq).
+Removed top 6 bits (of 10) from port B of cell ibex_decoder.$procmux$891_CMP0 ($eq).
+Removed top 6 bits (of 10) from port B of cell ibex_decoder.$procmux$892_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell ibex_decoder.$procmux$974_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell ibex_decoder.$procmux$975_CMP0 ($eq).
+Removed top 2 bits (of 3) from mux cell ibex_decoder.$procmux$1001 ($mux).
+Removed top 2 bits (of 3) from port B of cell ibex_decoder.$procmux$1076_CMP0 ($eq).
+Removed top 2 bits (of 3) from mux cell ibex_decoder.$procmux$1165 ($mux).
+Removed top 2 bits (of 7) from port B of cell ibex_decoder.$procmux$1225_CMP0 ($eq).
+Removed top 5 bits (of 7) from port B of cell ibex_decoder.$procmux$1228_CMP0 ($eq).
+Removed top 3 bits (of 7) from port B of cell ibex_decoder.$procmux$1236_CMP0 ($eq).
+Removed top 2 bits (of 7) from port B of cell ibex_decoder.$procmux$1237_CMP0 ($eq).
+Removed top 1 bits (of 7) from port B of cell ibex_decoder.$procmux$1238_CMP0 ($eq).
+Removed top 1 bits (of 7) from port B of cell ibex_decoder.$procmux$1239_CMP0 ($eq).
+Removed top 1 bits (of 7) from port B of cell ibex_decoder.$procmux$1252_CMP0 ($eq).
+Removed top 3 bits (of 12) from port B of cell ibex_decoder.$procmux$1350_CMP0 ($eq).
+Removed top 1 bits (of 12) from port B of cell ibex_decoder.$procmux$1360_CMP0 ($eq).
+Removed top 2 bits (of 12) from port B of cell ibex_decoder.$procmux$1371_CMP0 ($eq).
+Removed top 11 bits (of 12) from port B of cell ibex_decoder.$procmux$1383_CMP0 ($eq).
+Removed top 6 bits (of 10) from port B of cell ibex_decoder.$procmux$1528_CMP0 ($eq).
+Removed top 1 bits (of 10) from port B of cell ibex_decoder.$procmux$1529_CMP1 ($eq).
+Removed top 8 bits (of 10) from port B of cell ibex_decoder.$procmux$1529_CMP2 ($eq).
+Removed top 8 bits (of 10) from port B of cell ibex_decoder.$procmux$1529_CMP3 ($eq).
+Removed top 7 bits (of 10) from port B of cell ibex_decoder.$procmux$1529_CMP4 ($eq).
+Removed top 7 bits (of 10) from port B of cell ibex_decoder.$procmux$1529_CMP5 ($eq).
+Removed top 7 bits (of 10) from port B of cell ibex_decoder.$procmux$1529_CMP6 ($eq).
+Removed top 9 bits (of 10) from port B of cell ibex_decoder.$procmux$1529_CMP7 ($eq).
+Removed top 7 bits (of 10) from port B of cell ibex_decoder.$procmux$1529_CMP8 ($eq).
+Removed top 1 bits (of 10) from port B of cell ibex_decoder.$procmux$1529_CMP9 ($eq).
+Removed top 6 bits (of 10) from port B of cell ibex_decoder.$procmux$1555_CMP0 ($eq).
+Removed top 6 bits (of 10) from port B of cell ibex_decoder.$procmux$1556_CMP0 ($eq).
+Removed top 6 bits (of 10) from port B of cell ibex_decoder.$procmux$1557_CMP0 ($eq).
+Removed top 6 bits (of 10) from port B of cell ibex_decoder.$procmux$1558_CMP0 ($eq).
+Removed top 6 bits (of 10) from port B of cell ibex_decoder.$procmux$1559_CMP0 ($eq).
+Removed top 6 bits (of 10) from port B of cell ibex_decoder.$procmux$1560_CMP0 ($eq).
+Removed top 6 bits (of 10) from port B of cell ibex_decoder.$procmux$1561_CMP0 ($eq).
+Removed top 1 bits (of 5) from port B of cell ibex_decoder.$procmux$1682_CMP1 ($eq).
+Removed top 1 bits (of 5) from port B of cell ibex_decoder.$procmux$1738_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell ibex_decoder.$procmux$1752_CMP1 ($eq).
+Removed top 1 bits (of 3) from port B of cell ibex_decoder.$procmux$1752_CMP2 ($eq).
+Removed top 1 bits (of 2) from port B of cell ibex_decoder.$procmux$1824_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell ibex_decoder.$procmux$1852_CMP1 ($eq).
+Removed top 3 bits (of 7) from port B of cell ibex_decoder.$procmux$1963_CMP0 ($eq).
+Removed top 2 bits (of 7) from port B of cell ibex_decoder.$procmux$1966_CMP0 ($eq).
+Removed top 1 bits (of 7) from port B of cell ibex_decoder.$procmux$1967_CMP0 ($eq).
+Removed top 1 bits (of 7) from port B of cell ibex_decoder.$procmux$2041_CMP0 ($eq).
+Removed top 1 bits (of 7) from port B of cell ibex_decoder.$procmux$2046_CMP0 ($eq).
+Removed top 2 bits (of 7) from port B of cell ibex_decoder.$procmux$2047_CMP0 ($eq).
+Removed top 5 bits (of 7) from port B of cell ibex_decoder.$procmux$2048_CMP0 ($eq).
+Removed top 2 bits (of 3) from wire ibex_decoder.$5\imm_b_mux_sel_o[2:0].
+Removed top 2 bits (of 3) from wire ibex_decoder.$2\imm_b_mux_sel_o[2:0].
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_decoder..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module ibex_decoder:
+  created 0 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_decoder.
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_decoder'.
+Computing hashes of 234 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ibex_decoder..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~157 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ibex_decoder.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_decoder'.
+Computing hashes of 234 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+Computing hashes of 232 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_decoder..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_decoder.
+
+3.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ibex_decoder..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~159 debug messages>
+
+3.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ibex_decoder.
+Performed a total of 0 changes.
+
+3.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_decoder'.
+Computing hashes of 232 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+Removed a total of 0 cells.
+
+3.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_decoder..
+
+3.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_decoder.
+
+3.15.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+ibex_decoder.$auto$proc_rom.cc:155:do_switch$747: removing const-1 lane 0
+Performed a total of 1 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_decoder..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_decoder..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_decoder..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_decoder.
+<suppressed ~49 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_decoder'.
+Computing hashes of 213 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+Computing hashes of 212 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_decoder..
+Removed 3 unused cells and 19 unused wires.
+<suppressed ~4 debug messages>
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_decoder.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_decoder'.
+Computing hashes of 209 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ibex_decoder..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~80 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ibex_decoder.
+    Consolidated identical input bits for $mux cell $procmux$1134:
+      Old ports: A=2'10, B=2'00, Y=$3\alu_op_a_mux_sel_o[1:0]
+      New ports: A=1'1, B=1'0, Y=$3\alu_op_a_mux_sel_o[1:0] [1]
+      New connections: $3\alu_op_a_mux_sel_o[1:0] [0] = 1'0
+    Consolidated identical input bits for $mux cell $procmux$1105:
+      Old ports: A=3'101, B=3'000, Y=$3\imm_b_mux_sel_o[2:0]
+      New ports: A=1'1, B=1'0, Y=$3\imm_b_mux_sel_o[2:0] [0]
+      New connections: $3\imm_b_mux_sel_o[2:0] [2:1] = { $3\imm_b_mux_sel_o[2:0] [0] 1'0 }
+    Consolidated identical input bits for $mux cell $procmux$927:
+      Old ports: A=6'100110, B=6'001000, Y=$10\alu_operator_o[5:0]
+      New ports: A=2'01, B=2'10, Y={ $10\alu_operator_o[5:0] [3] $10\alu_operator_o[5:0] [1] }
+      New connections: { $10\alu_operator_o[5:0] [5:4] $10\alu_operator_o[5:0] [2] $10\alu_operator_o[5:0] [0] } = { $10\alu_operator_o[5:0] [1] 1'0 $10\alu_operator_o[5:0] [1] 1'0 }
+    Consolidated identical input bits for $pmux cell $procmux$843:
+      Old ports: A=6'100110, B=54'000001100101000010000011000100001010001001001000000000, Y=$12\alu_operator_o[5:0]
+      New ports: A=5'10110, B=45'000011010100010000110010001010010010100000000, Y={ $12\alu_operator_o[5:0] [5] $12\alu_operator_o[5:0] [3:0] }
+      New connections: $12\alu_operator_o[5:0] [4] = 1'0
+    Consolidated identical input bits for $mux cell $procmux$835:
+      Old ports: A=3'000, B=3'101, Y=$6\imm_b_mux_sel_o[2:0]
+      New ports: A=1'0, B=1'1, Y=$6\imm_b_mux_sel_o[2:0] [0]
+      New connections: $6\imm_b_mux_sel_o[2:0] [2:1] = { $6\imm_b_mux_sel_o[2:0] [0] 1'0 }
+    Consolidated identical input bits for $mux cell $procmux$827:
+      Old ports: A=6'100110, B=6'000000, Y=$13\alu_operator_o[5:0]
+      New ports: A=1'1, B=1'0, Y=$13\alu_operator_o[5:0] [1]
+      New connections: { $13\alu_operator_o[5:0] [5:2] $13\alu_operator_o[5:0] [0] } = { $13\alu_operator_o[5:0] [1] 2'00 $13\alu_operator_o[5:0] [1] 1'0 }
+    New ctrl vector for $pmux cell $procmux$1737: $procmux$1682_CMP [0]
+    Consolidated identical input bits for $mux cell $procmux$752:
+      Old ports: A=2'00, B=2'11, Y=$8\alu_op_a_mux_sel_o[1:0]
+      New ports: A=1'0, B=1'1, Y=$8\alu_op_a_mux_sel_o[1:0] [0]
+      New connections: $8\alu_op_a_mux_sel_o[1:0] [1] = $8\alu_op_a_mux_sel_o[1:0] [0]
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:585$735:
+      Old ports: A=3'101, B=3'010, Y=$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:585$735_Y
+      New ports: A=2'01, B=2'10, Y=$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:585$735_Y [1:0]
+      New connections: $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:585$735_Y [2] = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:585$735_Y [0]
+  Optimizing cells in module \ibex_decoder.
+    Consolidated identical input bits for $mux cell $procmux$1057:
+      Old ports: A=$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:585$735_Y, B=3'000, Y=$4\imm_b_mux_sel_o[2:0]
+      New ports: A=$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/ibex/ibex_decoder.v:585$735_Y [1:0], B=2'00, Y=$4\imm_b_mux_sel_o[2:0] [1:0]
+      New connections: $4\imm_b_mux_sel_o[2:0] [2] = $4\imm_b_mux_sel_o[2:0] [0]
+    Consolidated identical input bits for $mux cell $procmux$941:
+      Old ports: A=$10\alu_operator_o[5:0], B=6'001001, Y=$8\alu_operator_o[5:0]
+      New ports: A={ $10\alu_operator_o[5:0] [3] $10\alu_operator_o[5:0] [1] 1'0 }, B=3'101, Y={ $8\alu_operator_o[5:0] [3] $8\alu_operator_o[5:0] [1:0] }
+      New connections: { $8\alu_operator_o[5:0] [5:4] $8\alu_operator_o[5:0] [2] } = { $8\alu_operator_o[5:0] [1] 1'0 $8\alu_operator_o[5:0] [1] }
+    Consolidated identical input bits for $mux cell $procmux$918:
+      Old ports: A=$12\alu_operator_o[5:0], B=6'100110, Y=$11\alu_operator_o[5:0]
+      New ports: A={ $12\alu_operator_o[5:0] [5] $12\alu_operator_o[5:0] [3:0] }, B=5'10110, Y={ $11\alu_operator_o[5:0] [5] $11\alu_operator_o[5:0] [3:0] }
+      New connections: $11\alu_operator_o[5:0] [4] = 1'0
+    Consolidated identical input bits for $mux cell $procmux$766:
+      Old ports: A=$8\alu_op_a_mux_sel_o[1:0], B=2'00, Y=$7\alu_op_a_mux_sel_o[1:0]
+      New ports: A=$8\alu_op_a_mux_sel_o[1:0] [0], B=1'0, Y=$7\alu_op_a_mux_sel_o[1:0] [0]
+      New connections: $7\alu_op_a_mux_sel_o[1:0] [1] = $7\alu_op_a_mux_sel_o[1:0] [0]
+  Optimizing cells in module \ibex_decoder.
+    Consolidated identical input bits for $pmux cell $procmux$968:
+      Old ports: A=6'000000, B={ 36'100101100110000010000011000100001010 $8\alu_operator_o[5:0] }, Y=$6\alu_operator_o[5:0]
+      New ports: A=5'00000, B={ 30'101011011000010000110010001010 $8\alu_operator_o[5:0] [1] $8\alu_operator_o[5:0] [3] $8\alu_operator_o[5:0] [1] $8\alu_operator_o[5:0] [1:0] }, Y={ $6\alu_operator_o[5:0] [5] $6\alu_operator_o[5:0] [3:0] }
+      New connections: $6\alu_operator_o[5:0] [4] = 1'0
+  Optimizing cells in module \ibex_decoder.
+Performed a total of 14 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_decoder'.
+Computing hashes of 209 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+Computing hashes of 208 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_decoder..
+Removed 1 unused cells and 2 unused wires.
+<suppressed ~2 debug messages>
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_decoder.
+<suppressed ~4 debug messages>
+
+3.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ibex_decoder..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~75 debug messages>
+
+3.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ibex_decoder.
+Performed a total of 0 changes.
+
+3.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_decoder'.
+Computing hashes of 205 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+Computing hashes of 204 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.20.14. Executing OPT_SHARE pass.
+
+3.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_decoder..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+3.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_decoder.
+
+3.20.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \ibex_decoder..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~75 debug messages>
+
+3.20.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \ibex_decoder.
+Performed a total of 0 changes.
+
+3.20.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_decoder'.
+Computing hashes of 204 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+Removed a total of 0 cells.
+
+3.20.22. Executing OPT_SHARE pass.
+
+3.20.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_decoder..
+
+3.20.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_decoder.
+
+3.20.26. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $logic_or.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $mux.
+Using template $paramod$521ce43182eecb9f60c72393a788160d2c356bf5\_90_pmux for cells of type $pmux.
+Using template $paramod$730057d8259da96d4776b15a47b747852ed4c479\_90_pmux for cells of type $pmux.
+Using template $paramod$ae63dc3b50d8e8327f3f28c91126b1f0b8c3a12c\_90_pmux for cells of type $pmux.
+Using template $paramod$d843018565ef722782d28339c99ecf00b278e074\_90_pmux for cells of type $pmux.
+Using template $paramod$d629d85c8826a74239b9178d1930215a43b0ceb0\_90_pmux for cells of type $pmux.
+Using template $paramod$9174beaf0f44375ab754acac146039d243ace676\_90_pmux for cells of type $pmux.
+Using template $paramod$90ef9d3919151a0ff7c15c5c14550fb560f421a1\_90_pmux for cells of type $pmux.
+Using template $paramod$57f63e8a3282e053be0430389b09fa050ac7dca0\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $or.
+Using template $paramod$97565c3687be688407d1272a293bd9d0ae6852dc\_90_pmux for cells of type $pmux.
+Using template $paramod$c5c783b17ab1d780abfad8cfe6563a0a7b47a3b0\_90_pmux for cells of type $pmux.
+Using template $paramod$eb7b5fa594d21f32e2ff3bd05b81752f0f326d5f\_90_pmux for cells of type $pmux.
+No more expansions possible.
+<suppressed ~582 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_decoder.
+<suppressed ~884 debug messages>
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_decoder'.
+Computing hashes of 1262 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+Computing hashes of 896 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+Computing hashes of 750 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+Computing hashes of 718 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+Computing hashes of 716 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+<suppressed ~1638 debug messages>
+Removed a total of 546 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_decoder..
+Removed 1 unused cells and 876 unused wires.
+<suppressed ~2 debug messages>
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\ibex_decoder' to `<abc-temp-dir>/input.blif'..
+
+3.23.1.1. Executed ABC.
+Extracted 715 gates and 769 wires to a netlist network with 52 inputs and 43 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       13
+ABC RESULTS:            ANDNOT cells:      184
+ABC RESULTS:               MUX cells:        4
+ABC RESULTS:              NAND cells:       25
+ABC RESULTS:               NOR cells:       45
+ABC RESULTS:               NOT cells:       11
+ABC RESULTS:                OR cells:      262
+ABC RESULTS:             ORNOT cells:       37
+ABC RESULTS:        internal signals:      674
+ABC RESULTS:           input signals:       52
+ABC RESULTS:          output signals:       43
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module ibex_decoder.
+<suppressed ~1 debug messages>
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\ibex_decoder'.
+Computing hashes of 581 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+Computing hashes of 579 cells of `\ibex_decoder'.
+Finding duplicate cells in `\ibex_decoder'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_decoder..
+Removed 0 unused cells and 553 unused wires.
+<suppressed ~2 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `ibex_decoder'. Setting top module to ibex_decoder.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \ibex_decoder
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \ibex_decoder
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== ibex_decoder ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      601 wires
+      975 wire bits
+       65 public wires
+      439 public wire bits
+       50 ports
+      325 port bits
+      579 cells
+      184   $_ANDNOT_
+       13   $_AND_
+        4   $_MUX_
+       25   $_NAND_
+       44   $_NOR_
+       11   $_NOT_
+       37   $_ORNOT_
+      261   $_OR_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module ibex_decoder...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\ibex_decoder':
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\ibex_decoder' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 579 gates and 631 wires to a netlist network with 52 inputs and 43 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.08 sec
+ABC: Memory =   11.38 MB. Time =     0.08 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:        4
+ABC RESULTS:           AND3_X1 cells:        4
+ABC RESULTS:           AND4_X1 cells:        4
+ABC RESULTS:         AOI211_X1 cells:        7
+ABC RESULTS:          AOI21_X1 cells:        9
+ABC RESULTS:          AOI22_X1 cells:        2
+ABC RESULTS:            INV_X1 cells:       23
+ABC RESULTS:           MUX2_X1 cells:        1
+ABC RESULTS:          NAND2_X1 cells:       24
+ABC RESULTS:          NAND3_X1 cells:       22
+ABC RESULTS:          NAND4_X1 cells:       15
+ABC RESULTS:           NOR2_X1 cells:       39
+ABC RESULTS:           NOR3_X1 cells:       26
+ABC RESULTS:           NOR4_X1 cells:       12
+ABC RESULTS:         OAI211_X1 cells:        5
+ABC RESULTS:          OAI21_X1 cells:       13
+ABC RESULTS:         OAI221_X1 cells:        2
+ABC RESULTS:          OAI22_X1 cells:        1
+ABC RESULTS:            OR2_X1 cells:        7
+ABC RESULTS:            OR3_X1 cells:        6
+ABC RESULTS:            OR4_X1 cells:        6
+ABC RESULTS:          XNOR2_X1 cells:        1
+ABC RESULTS:        internal signals:      536
+ABC RESULTS:           input signals:       52
+ABC RESULTS:          output signals:       43
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \ibex_decoder..
+Removed 0 unused cells and 745 unused wires.
+<suppressed ~115 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\ibex_decoder'.
+
+11. Printing statistics.
+
+=== ibex_decoder ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      287        - wires
+      562        - wire bits
+       50        - public wires
+      325        - public wire bits
+       50        - ports
+      325        - port bits
+      280  265.468 cells
+        4    4.256   AND2_X1
+        4     5.32   AND3_X1
+        4    6.384   AND4_X1
+        7     9.31   AOI211_X1
+        9    9.576   AOI21_X1
+        2     2.66   AOI22_X1
+       23   12.236   INV_X1
+       46   24.472   LOGIC0_X1
+        1    0.532   LOGIC1_X1
+        1    1.862   MUX2_X1
+       24   19.152   NAND2_X1
+       22   23.408   NAND3_X1
+       15    19.95   NAND4_X1
+       39   31.122   NOR2_X1
+       26   27.664   NOR3_X1
+       12    15.96   NOR4_X1
+        5     6.65   OAI211_X1
+       13   13.832   OAI21_X1
+        2    3.192   OAI221_X1
+        1     1.33   OAI22_X1
+        7    7.448   OR2_X1
+        6     7.98   OR3_X1
+        6    9.576   OR4_X1
+        1    1.596   XNOR2_X1
+
+   Chip area for module '\ibex_decoder': 265.468000
+     of which used for sequential elements: 0.000000 (0.00%)
+
+End of script. Logfile hash: 403b0857cb, CPU: user 0.39s system 0.02s, MEM: 39.65 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 43% 2x abc (0 sec), 8% 18x opt_expr (0 sec), ...

@@ -1,0 +1,2080 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/sha3/sha3_core/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v' to AST representation.
+Generating RTLIL representation for module `\sha3_core'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \sha3_core
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \sha3_core
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 6 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:426$746 in module sha3_core.
+Marked 3 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:396$743 in module sha3_core.
+Marked 2 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:372$741 in module sha3_core.
+Marked 3 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:311$738 in module sha3_core.
+Marked 2 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:225$709 in module sha3_core.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707 in module sha3_core.
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 45 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \reset_n in `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~22 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:426$746'.
+     1/53: $6\sha512_ctrl_we[0:0]
+     2/53: $6\sha512_ctrl_new[1:0]
+     3/53: $5\t_ctr_rst[0:0]
+     4/53: $5\state_init[0:0]
+     5/53: $5\w_init[0:0]
+     6/53: $3\digest_update[0:0]
+     7/53: $5\digest_valid_we[0:0]
+     8/53: $5\digest_valid_new[0:0]
+     9/53: $4\w_init[0:0]
+    10/53: $4\state_init[0:0]
+    11/53: $2\digest_update[0:0]
+    12/53: $5\sha512_ctrl_we[0:0]
+    13/53: $5\sha512_ctrl_new[1:0]
+    14/53: $4\digest_valid_we[0:0]
+    15/53: $4\digest_valid_new[0:0]
+    16/53: $4\t_ctr_rst[0:0]
+    17/53: $4\sha512_ctrl_we[0:0]
+    18/53: $4\sha512_ctrl_new[1:0]
+    19/53: $2\work_factor_ctr_inc[0:0]
+    20/53: $3\sha512_ctrl_we[0:0]
+    21/53: $3\sha512_ctrl_new[1:0]
+    22/53: $3\digest_valid_we[0:0]
+    23/53: $3\digest_valid_new[0:0]
+    24/53: $3\t_ctr_rst[0:0]
+    25/53: $3\state_init[0:0]
+    26/53: $3\w_init[0:0]
+    27/53: $3\work_factor_ctr_rst[0:0]
+    28/53: $2\sha512_ctrl_we[0:0]
+    29/53: $2\sha512_ctrl_new[1:0]
+    30/53: $2\digest_valid_we[0:0]
+    31/53: $2\digest_valid_new[0:0]
+    32/53: $2\t_ctr_rst[0:0]
+    33/53: $2\first_block[0:0]
+    34/53: $2\state_init[0:0]
+    35/53: $2\w_init[0:0]
+    36/53: $2\digest_init[0:0]
+    37/53: $2\work_factor_ctr_rst[0:0]
+    38/53: $1\w_init[0:0]
+    39/53: $1\state_init[0:0]
+    40/53: $1\sha512_ctrl_we[0:0]
+    41/53: $1\sha512_ctrl_new[1:0]
+    42/53: $1\digest_valid_we[0:0]
+    43/53: $1\digest_valid_new[0:0]
+    44/53: $1\work_factor_ctr_rst[0:0]
+    45/53: $1\t_ctr_rst[0:0]
+    46/53: $1\first_block[0:0]
+    47/53: $1\digest_init[0:0]
+    48/53: $1\ready_flag[0:0]
+    49/53: $1\w_next[0:0]
+    50/53: $1\state_update[0:0]
+    51/53: $1\digest_update[0:0]
+    52/53: $1\work_factor_ctr_inc[0:0]
+    53/53: $1\t_ctr_inc[0:0]
+Creating decoders for process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:396$743'.
+     1/5: $2\work_factor_ctr_we[0:0]
+     2/5: $2\work_factor_ctr_new[31:0]
+     3/5: $1\work_factor_ctr_we[0:0]
+     4/5: $1\work_factor_ctr_new[31:0]
+     5/5: $1\work_factor_ctr_done[0:0]
+Creating decoders for process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:372$741'.
+     1/4: $2\t_ctr_we[0:0]
+     2/4: $2\t_ctr_new[6:0]
+     3/4: $1\t_ctr_we[0:0]
+     4/4: $1\t_ctr_new[6:0]
+Creating decoders for process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:311$738'.
+     1/27: $3\a_h_we[0:0]
+     2/27: $3\h_new[63:0]
+     3/27: $3\g_new[63:0]
+     4/27: $3\f_new[63:0]
+     5/27: $3\e_new[63:0]
+     6/27: $3\d_new[63:0]
+     7/27: $3\c_new[63:0]
+     8/27: $3\b_new[63:0]
+     9/27: $3\a_new[63:0]
+    10/27: $2\a_h_we[0:0]
+    11/27: $2\h_new[63:0]
+    12/27: $2\g_new[63:0]
+    13/27: $2\f_new[63:0]
+    14/27: $2\e_new[63:0]
+    15/27: $2\d_new[63:0]
+    16/27: $2\c_new[63:0]
+    17/27: $2\b_new[63:0]
+    18/27: $2\a_new[63:0]
+    19/27: $1\a_h_we[0:0]
+    20/27: $1\h_new[63:0]
+    21/27: $1\g_new[63:0]
+    22/27: $1\f_new[63:0]
+    23/27: $1\e_new[63:0]
+    24/27: $1\d_new[63:0]
+    25/27: $1\c_new[63:0]
+    26/27: $1\b_new[63:0]
+    27/27: $1\a_new[63:0]
+Creating decoders for process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:290$729'.
+Creating decoders for process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:270$718'.
+Creating decoders for process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:225$709'.
+     1/18: $2\H_we[0:0]
+     2/18: $2\H7_new[63:0]
+     3/18: $2\H6_new[63:0]
+     4/18: $2\H5_new[63:0]
+     5/18: $2\H4_new[63:0]
+     6/18: $2\H3_new[63:0]
+     7/18: $2\H2_new[63:0]
+     8/18: $2\H1_new[63:0]
+     9/18: $2\H0_new[63:0]
+    10/18: $1\H_we[0:0]
+    11/18: $1\H7_new[63:0]
+    12/18: $1\H6_new[63:0]
+    13/18: $1\H5_new[63:0]
+    14/18: $1\H4_new[63:0]
+    15/18: $1\H3_new[63:0]
+    16/18: $1\H2_new[63:0]
+    17/18: $1\H1_new[63:0]
+    18/18: $1\H0_new[63:0]
+Creating decoders for process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+     1/20: $0\sha512_ctrl_reg[1:0]
+     2/20: $0\digest_valid_reg[0:0]
+     3/20: $0\work_factor_ctr_reg[31:0]
+     4/20: $0\t_ctr_reg[6:0]
+     5/20: $0\H7_reg[63:0]
+     6/20: $0\H6_reg[63:0]
+     7/20: $0\H5_reg[63:0]
+     8/20: $0\H4_reg[63:0]
+     9/20: $0\H3_reg[63:0]
+    10/20: $0\H2_reg[63:0]
+    11/20: $0\H1_reg[63:0]
+    12/20: $0\H0_reg[63:0]
+    13/20: $0\h_reg[63:0]
+    14/20: $0\g_reg[63:0]
+    15/20: $0\f_reg[63:0]
+    16/20: $0\e_reg[63:0]
+    17/20: $0\d_reg[63:0]
+    18/20: $0\c_reg[63:0]
+    19/20: $0\b_reg[63:0]
+    20/20: $0\a_reg[63:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\sha3_core.\t_ctr_inc' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:426$746'.
+No latch inferred for signal `\sha3_core.\t_ctr_rst' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:426$746'.
+No latch inferred for signal `\sha3_core.\work_factor_ctr_rst' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:426$746'.
+No latch inferred for signal `\sha3_core.\work_factor_ctr_inc' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:426$746'.
+No latch inferred for signal `\sha3_core.\digest_valid_new' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:426$746'.
+No latch inferred for signal `\sha3_core.\digest_valid_we' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:426$746'.
+No latch inferred for signal `\sha3_core.\sha512_ctrl_new' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:426$746'.
+No latch inferred for signal `\sha3_core.\sha512_ctrl_we' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:426$746'.
+No latch inferred for signal `\sha3_core.\digest_init' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:426$746'.
+No latch inferred for signal `\sha3_core.\digest_update' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:426$746'.
+No latch inferred for signal `\sha3_core.\state_init' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:426$746'.
+No latch inferred for signal `\sha3_core.\state_update' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:426$746'.
+No latch inferred for signal `\sha3_core.\first_block' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:426$746'.
+No latch inferred for signal `\sha3_core.\ready_flag' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:426$746'.
+No latch inferred for signal `\sha3_core.\w_init' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:426$746'.
+No latch inferred for signal `\sha3_core.\w_next' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:426$746'.
+No latch inferred for signal `\sha3_core.\work_factor_ctr_new' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:396$743'.
+No latch inferred for signal `\sha3_core.\work_factor_ctr_done' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:396$743'.
+No latch inferred for signal `\sha3_core.\work_factor_ctr_we' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:396$743'.
+No latch inferred for signal `\sha3_core.\t_ctr_new' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:372$741'.
+No latch inferred for signal `\sha3_core.\t_ctr_we' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:372$741'.
+No latch inferred for signal `\sha3_core.\a_new' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:311$738'.
+No latch inferred for signal `\sha3_core.\b_new' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:311$738'.
+No latch inferred for signal `\sha3_core.\c_new' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:311$738'.
+No latch inferred for signal `\sha3_core.\d_new' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:311$738'.
+No latch inferred for signal `\sha3_core.\e_new' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:311$738'.
+No latch inferred for signal `\sha3_core.\f_new' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:311$738'.
+No latch inferred for signal `\sha3_core.\g_new' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:311$738'.
+No latch inferred for signal `\sha3_core.\h_new' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:311$738'.
+No latch inferred for signal `\sha3_core.\a_h_we' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:311$738'.
+No latch inferred for signal `\sha3_core.\t2' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:290$729'.
+No latch inferred for signal `\sha3_core.\t2_logic.sum0' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:290$729'.
+No latch inferred for signal `\sha3_core.\t2_logic.maj' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:290$729'.
+No latch inferred for signal `\sha3_core.\t1' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:270$718'.
+No latch inferred for signal `\sha3_core.\t1_logic.sum1' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:270$718'.
+No latch inferred for signal `\sha3_core.\t1_logic.ch' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:270$718'.
+No latch inferred for signal `\sha3_core.\H0_new' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:225$709'.
+No latch inferred for signal `\sha3_core.\H1_new' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:225$709'.
+No latch inferred for signal `\sha3_core.\H2_new' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:225$709'.
+No latch inferred for signal `\sha3_core.\H3_new' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:225$709'.
+No latch inferred for signal `\sha3_core.\H4_new' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:225$709'.
+No latch inferred for signal `\sha3_core.\H5_new' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:225$709'.
+No latch inferred for signal `\sha3_core.\H6_new' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:225$709'.
+No latch inferred for signal `\sha3_core.\H7_new' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:225$709'.
+No latch inferred for signal `\sha3_core.\H_we' from process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:225$709'.
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\sha3_core.\a_reg' using process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+  created $adff cell `$procdff$1331' with positive edge clock and positive level reset.
+Creating register for signal `\sha3_core.\b_reg' using process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+  created $adff cell `$procdff$1336' with positive edge clock and positive level reset.
+Creating register for signal `\sha3_core.\c_reg' using process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+  created $adff cell `$procdff$1341' with positive edge clock and positive level reset.
+Creating register for signal `\sha3_core.\d_reg' using process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+  created $adff cell `$procdff$1346' with positive edge clock and positive level reset.
+Creating register for signal `\sha3_core.\e_reg' using process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+  created $adff cell `$procdff$1351' with positive edge clock and positive level reset.
+Creating register for signal `\sha3_core.\f_reg' using process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+  created $adff cell `$procdff$1356' with positive edge clock and positive level reset.
+Creating register for signal `\sha3_core.\g_reg' using process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+  created $adff cell `$procdff$1361' with positive edge clock and positive level reset.
+Creating register for signal `\sha3_core.\h_reg' using process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+  created $adff cell `$procdff$1366' with positive edge clock and positive level reset.
+Creating register for signal `\sha3_core.\H0_reg' using process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+  created $adff cell `$procdff$1371' with positive edge clock and positive level reset.
+Creating register for signal `\sha3_core.\H1_reg' using process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+  created $adff cell `$procdff$1376' with positive edge clock and positive level reset.
+Creating register for signal `\sha3_core.\H2_reg' using process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+  created $adff cell `$procdff$1381' with positive edge clock and positive level reset.
+Creating register for signal `\sha3_core.\H3_reg' using process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+  created $adff cell `$procdff$1386' with positive edge clock and positive level reset.
+Creating register for signal `\sha3_core.\H4_reg' using process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+  created $adff cell `$procdff$1391' with positive edge clock and positive level reset.
+Creating register for signal `\sha3_core.\H5_reg' using process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+  created $adff cell `$procdff$1396' with positive edge clock and positive level reset.
+Creating register for signal `\sha3_core.\H6_reg' using process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+  created $adff cell `$procdff$1401' with positive edge clock and positive level reset.
+Creating register for signal `\sha3_core.\H7_reg' using process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+  created $adff cell `$procdff$1406' with positive edge clock and positive level reset.
+Creating register for signal `\sha3_core.\t_ctr_reg' using process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+  created $adff cell `$procdff$1411' with positive edge clock and positive level reset.
+Creating register for signal `\sha3_core.\work_factor_ctr_reg' using process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+  created $adff cell `$procdff$1416' with positive edge clock and positive level reset.
+Creating register for signal `\sha3_core.\digest_valid_reg' using process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+  created $adff cell `$procdff$1421' with positive edge clock and positive level reset.
+Creating register for signal `\sha3_core.\sha512_ctrl_reg' using process `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+  created $adff cell `$procdff$1426' with positive edge clock and positive level reset.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 6 empty switches in `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:426$746'.
+Removing empty process `sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:426$746'.
+Found and cleaned up 3 empty switches in `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:396$743'.
+Removing empty process `sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:396$743'.
+Found and cleaned up 2 empty switches in `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:372$741'.
+Removing empty process `sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:372$741'.
+Found and cleaned up 3 empty switches in `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:311$738'.
+Removing empty process `sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:311$738'.
+Removing empty process `sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:290$729'.
+Removing empty process `sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:270$718'.
+Found and cleaned up 2 empty switches in `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:225$709'.
+Removing empty process `sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:225$709'.
+Found and cleaned up 6 empty switches in `\sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+Removing empty process `sha3_core.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:145$707'.
+Cleaned up 22 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha3_core.
+<suppressed ~76 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha3_core.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha3_core..
+Removed 40 unused cells and 400 unused wires.
+<suppressed ~43 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module sha3_core...
+Warning: Wire sha3_core.\k_data [63] is used but has no driver.
+Warning: Wire sha3_core.\k_data [62] is used but has no driver.
+Warning: Wire sha3_core.\k_data [61] is used but has no driver.
+Warning: Wire sha3_core.\k_data [60] is used but has no driver.
+Warning: Wire sha3_core.\k_data [59] is used but has no driver.
+Warning: Wire sha3_core.\k_data [58] is used but has no driver.
+Warning: Wire sha3_core.\k_data [57] is used but has no driver.
+Warning: Wire sha3_core.\k_data [56] is used but has no driver.
+Warning: Wire sha3_core.\k_data [55] is used but has no driver.
+Warning: Wire sha3_core.\k_data [54] is used but has no driver.
+Warning: Wire sha3_core.\k_data [53] is used but has no driver.
+Warning: Wire sha3_core.\k_data [52] is used but has no driver.
+Warning: Wire sha3_core.\k_data [51] is used but has no driver.
+Warning: Wire sha3_core.\k_data [50] is used but has no driver.
+Warning: Wire sha3_core.\k_data [49] is used but has no driver.
+Warning: Wire sha3_core.\k_data [48] is used but has no driver.
+Warning: Wire sha3_core.\k_data [47] is used but has no driver.
+Warning: Wire sha3_core.\k_data [46] is used but has no driver.
+Warning: Wire sha3_core.\k_data [45] is used but has no driver.
+Warning: Wire sha3_core.\k_data [44] is used but has no driver.
+Warning: Wire sha3_core.\k_data [43] is used but has no driver.
+Warning: Wire sha3_core.\k_data [42] is used but has no driver.
+Warning: Wire sha3_core.\k_data [41] is used but has no driver.
+Warning: Wire sha3_core.\k_data [40] is used but has no driver.
+Warning: Wire sha3_core.\k_data [39] is used but has no driver.
+Warning: Wire sha3_core.\k_data [38] is used but has no driver.
+Warning: Wire sha3_core.\k_data [37] is used but has no driver.
+Warning: Wire sha3_core.\k_data [36] is used but has no driver.
+Warning: Wire sha3_core.\k_data [35] is used but has no driver.
+Warning: Wire sha3_core.\k_data [34] is used but has no driver.
+Warning: Wire sha3_core.\k_data [33] is used but has no driver.
+Warning: Wire sha3_core.\k_data [32] is used but has no driver.
+Warning: Wire sha3_core.\k_data [31] is used but has no driver.
+Warning: Wire sha3_core.\k_data [30] is used but has no driver.
+Warning: Wire sha3_core.\k_data [29] is used but has no driver.
+Warning: Wire sha3_core.\k_data [28] is used but has no driver.
+Warning: Wire sha3_core.\k_data [27] is used but has no driver.
+Warning: Wire sha3_core.\k_data [26] is used but has no driver.
+Warning: Wire sha3_core.\k_data [25] is used but has no driver.
+Warning: Wire sha3_core.\k_data [24] is used but has no driver.
+Warning: Wire sha3_core.\k_data [23] is used but has no driver.
+Warning: Wire sha3_core.\k_data [22] is used but has no driver.
+Warning: Wire sha3_core.\k_data [21] is used but has no driver.
+Warning: Wire sha3_core.\k_data [20] is used but has no driver.
+Warning: Wire sha3_core.\k_data [19] is used but has no driver.
+Warning: Wire sha3_core.\k_data [18] is used but has no driver.
+Warning: Wire sha3_core.\k_data [17] is used but has no driver.
+Warning: Wire sha3_core.\k_data [16] is used but has no driver.
+Warning: Wire sha3_core.\k_data [15] is used but has no driver.
+Warning: Wire sha3_core.\k_data [14] is used but has no driver.
+Warning: Wire sha3_core.\k_data [13] is used but has no driver.
+Warning: Wire sha3_core.\k_data [12] is used but has no driver.
+Warning: Wire sha3_core.\k_data [11] is used but has no driver.
+Warning: Wire sha3_core.\k_data [10] is used but has no driver.
+Warning: Wire sha3_core.\k_data [9] is used but has no driver.
+Warning: Wire sha3_core.\k_data [8] is used but has no driver.
+Warning: Wire sha3_core.\k_data [7] is used but has no driver.
+Warning: Wire sha3_core.\k_data [6] is used but has no driver.
+Warning: Wire sha3_core.\k_data [5] is used but has no driver.
+Warning: Wire sha3_core.\k_data [4] is used but has no driver.
+Warning: Wire sha3_core.\k_data [3] is used but has no driver.
+Warning: Wire sha3_core.\k_data [2] is used but has no driver.
+Warning: Wire sha3_core.\k_data [1] is used but has no driver.
+Warning: Wire sha3_core.\k_data [0] is used but has no driver.
+Warning: Wire sha3_core.\w_data [63] is used but has no driver.
+Warning: Wire sha3_core.\w_data [62] is used but has no driver.
+Warning: Wire sha3_core.\w_data [61] is used but has no driver.
+Warning: Wire sha3_core.\w_data [60] is used but has no driver.
+Warning: Wire sha3_core.\w_data [59] is used but has no driver.
+Warning: Wire sha3_core.\w_data [58] is used but has no driver.
+Warning: Wire sha3_core.\w_data [57] is used but has no driver.
+Warning: Wire sha3_core.\w_data [56] is used but has no driver.
+Warning: Wire sha3_core.\w_data [55] is used but has no driver.
+Warning: Wire sha3_core.\w_data [54] is used but has no driver.
+Warning: Wire sha3_core.\w_data [53] is used but has no driver.
+Warning: Wire sha3_core.\w_data [52] is used but has no driver.
+Warning: Wire sha3_core.\w_data [51] is used but has no driver.
+Warning: Wire sha3_core.\w_data [50] is used but has no driver.
+Warning: Wire sha3_core.\w_data [49] is used but has no driver.
+Warning: Wire sha3_core.\w_data [48] is used but has no driver.
+Warning: Wire sha3_core.\w_data [47] is used but has no driver.
+Warning: Wire sha3_core.\w_data [46] is used but has no driver.
+Warning: Wire sha3_core.\w_data [45] is used but has no driver.
+Warning: Wire sha3_core.\w_data [44] is used but has no driver.
+Warning: Wire sha3_core.\w_data [43] is used but has no driver.
+Warning: Wire sha3_core.\w_data [42] is used but has no driver.
+Warning: Wire sha3_core.\w_data [41] is used but has no driver.
+Warning: Wire sha3_core.\w_data [40] is used but has no driver.
+Warning: Wire sha3_core.\w_data [39] is used but has no driver.
+Warning: Wire sha3_core.\w_data [38] is used but has no driver.
+Warning: Wire sha3_core.\w_data [37] is used but has no driver.
+Warning: Wire sha3_core.\w_data [36] is used but has no driver.
+Warning: Wire sha3_core.\w_data [35] is used but has no driver.
+Warning: Wire sha3_core.\w_data [34] is used but has no driver.
+Warning: Wire sha3_core.\w_data [33] is used but has no driver.
+Warning: Wire sha3_core.\w_data [32] is used but has no driver.
+Warning: Wire sha3_core.\w_data [31] is used but has no driver.
+Warning: Wire sha3_core.\w_data [30] is used but has no driver.
+Warning: Wire sha3_core.\w_data [29] is used but has no driver.
+Warning: Wire sha3_core.\w_data [28] is used but has no driver.
+Warning: Wire sha3_core.\w_data [27] is used but has no driver.
+Warning: Wire sha3_core.\w_data [26] is used but has no driver.
+Warning: Wire sha3_core.\w_data [25] is used but has no driver.
+Warning: Wire sha3_core.\w_data [24] is used but has no driver.
+Warning: Wire sha3_core.\w_data [23] is used but has no driver.
+Warning: Wire sha3_core.\w_data [22] is used but has no driver.
+Warning: Wire sha3_core.\w_data [21] is used but has no driver.
+Warning: Wire sha3_core.\w_data [20] is used but has no driver.
+Warning: Wire sha3_core.\w_data [19] is used but has no driver.
+Warning: Wire sha3_core.\w_data [18] is used but has no driver.
+Warning: Wire sha3_core.\w_data [17] is used but has no driver.
+Warning: Wire sha3_core.\w_data [16] is used but has no driver.
+Warning: Wire sha3_core.\w_data [15] is used but has no driver.
+Warning: Wire sha3_core.\w_data [14] is used but has no driver.
+Warning: Wire sha3_core.\w_data [13] is used but has no driver.
+Warning: Wire sha3_core.\w_data [12] is used but has no driver.
+Warning: Wire sha3_core.\w_data [11] is used but has no driver.
+Warning: Wire sha3_core.\w_data [10] is used but has no driver.
+Warning: Wire sha3_core.\w_data [9] is used but has no driver.
+Warning: Wire sha3_core.\w_data [8] is used but has no driver.
+Warning: Wire sha3_core.\w_data [7] is used but has no driver.
+Warning: Wire sha3_core.\w_data [6] is used but has no driver.
+Warning: Wire sha3_core.\w_data [5] is used but has no driver.
+Warning: Wire sha3_core.\w_data [4] is used but has no driver.
+Warning: Wire sha3_core.\w_data [3] is used but has no driver.
+Warning: Wire sha3_core.\w_data [2] is used but has no driver.
+Warning: Wire sha3_core.\w_data [1] is used but has no driver.
+Warning: Wire sha3_core.\w_data [0] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [63] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [62] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [61] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [60] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [59] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [58] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [57] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [56] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [55] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [54] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [53] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [52] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [51] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [50] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [49] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [48] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [47] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [46] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [45] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [44] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [43] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [42] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [41] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [40] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [39] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [38] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [37] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [36] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [35] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [34] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [33] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [32] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [31] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [30] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [29] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [28] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [27] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [26] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [25] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [24] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [23] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [22] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [21] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [20] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [19] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [18] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [17] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [16] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [15] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [14] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [13] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [12] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [11] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [10] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [9] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [8] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [7] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [6] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [5] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [4] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [3] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [2] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [1] is used but has no driver.
+Warning: Wire sha3_core.\H0_7 [0] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [63] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [62] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [61] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [60] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [59] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [58] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [57] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [56] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [55] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [54] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [53] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [52] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [51] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [50] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [49] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [48] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [47] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [46] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [45] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [44] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [43] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [42] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [41] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [40] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [39] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [38] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [37] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [36] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [35] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [34] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [33] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [32] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [31] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [30] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [29] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [28] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [27] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [26] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [25] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [24] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [23] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [22] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [21] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [20] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [19] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [18] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [17] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [16] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [15] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [14] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [13] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [12] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [11] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [10] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [9] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [8] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [7] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [6] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [5] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [4] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [3] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [2] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [1] is used but has no driver.
+Warning: Wire sha3_core.\H0_6 [0] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [63] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [62] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [61] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [60] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [59] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [58] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [57] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [56] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [55] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [54] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [53] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [52] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [51] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [50] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [49] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [48] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [47] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [46] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [45] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [44] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [43] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [42] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [41] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [40] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [39] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [38] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [37] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [36] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [35] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [34] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [33] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [32] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [31] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [30] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [29] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [28] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [27] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [26] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [25] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [24] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [23] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [22] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [21] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [20] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [19] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [18] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [17] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [16] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [15] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [14] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [13] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [12] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [11] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [10] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [9] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [8] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [7] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [6] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [5] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [4] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [3] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [2] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [1] is used but has no driver.
+Warning: Wire sha3_core.\H0_5 [0] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [63] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [62] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [61] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [60] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [59] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [58] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [57] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [56] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [55] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [54] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [53] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [52] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [51] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [50] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [49] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [48] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [47] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [46] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [45] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [44] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [43] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [42] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [41] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [40] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [39] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [38] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [37] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [36] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [35] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [34] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [33] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [32] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [31] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [30] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [29] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [28] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [27] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [26] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [25] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [24] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [23] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [22] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [21] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [20] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [19] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [18] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [17] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [16] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [15] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [14] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [13] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [12] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [11] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [10] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [9] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [8] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [7] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [6] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [5] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [4] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [3] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [2] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [1] is used but has no driver.
+Warning: Wire sha3_core.\H0_4 [0] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [63] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [62] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [61] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [60] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [59] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [58] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [57] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [56] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [55] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [54] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [53] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [52] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [51] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [50] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [49] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [48] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [47] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [46] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [45] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [44] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [43] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [42] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [41] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [40] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [39] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [38] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [37] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [36] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [35] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [34] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [33] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [32] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [31] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [30] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [29] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [28] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [27] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [26] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [25] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [24] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [23] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [22] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [21] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [20] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [19] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [18] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [17] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [16] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [15] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [14] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [13] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [12] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [11] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [10] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [9] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [8] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [7] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [6] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [5] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [4] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [3] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [2] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [1] is used but has no driver.
+Warning: Wire sha3_core.\H0_3 [0] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [63] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [62] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [61] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [60] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [59] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [58] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [57] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [56] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [55] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [54] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [53] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [52] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [51] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [50] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [49] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [48] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [47] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [46] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [45] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [44] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [43] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [42] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [41] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [40] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [39] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [38] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [37] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [36] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [35] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [34] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [33] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [32] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [31] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [30] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [29] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [28] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [27] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [26] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [25] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [24] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [23] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [22] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [21] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [20] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [19] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [18] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [17] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [16] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [15] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [14] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [13] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [12] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [11] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [10] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [9] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [8] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [7] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [6] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [5] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [4] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [3] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [2] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [1] is used but has no driver.
+Warning: Wire sha3_core.\H0_2 [0] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [63] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [62] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [61] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [60] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [59] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [58] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [57] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [56] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [55] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [54] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [53] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [52] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [51] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [50] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [49] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [48] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [47] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [46] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [45] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [44] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [43] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [42] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [41] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [40] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [39] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [38] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [37] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [36] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [35] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [34] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [33] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [32] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [31] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [30] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [29] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [28] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [27] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [26] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [25] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [24] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [23] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [22] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [21] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [20] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [19] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [18] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [17] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [16] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [15] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [14] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [13] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [12] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [11] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [10] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [9] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [8] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [7] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [6] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [5] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [4] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [3] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [2] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [1] is used but has no driver.
+Warning: Wire sha3_core.\H0_1 [0] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [63] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [62] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [61] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [60] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [59] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [58] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [57] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [56] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [55] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [54] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [53] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [52] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [51] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [50] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [49] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [48] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [47] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [46] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [45] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [44] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [43] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [42] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [41] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [40] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [39] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [38] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [37] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [36] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [35] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [34] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [33] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [32] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [31] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [30] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [29] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [28] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [27] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [26] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [25] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [24] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [23] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [22] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [21] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [20] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [19] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [18] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [17] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [16] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [15] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [14] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [13] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [12] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [11] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [10] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [9] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [8] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [7] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [6] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [5] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [4] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [3] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [2] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [1] is used but has no driver.
+Warning: Wire sha3_core.\H0_0 [0] is used but has no driver.
+Found and reported 640 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha3_core.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha3_core'.
+Computing hashes of 272 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+Computing hashes of 220 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+<suppressed ~156 debug messages>
+Removed a total of 52 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha3_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$1186.
+    dead port 2/2 on $mux $procmux$1180.
+    dead port 2/2 on $mux $procmux$1174.
+    dead port 2/2 on $mux $procmux$1168.
+    dead port 2/2 on $mux $procmux$1162.
+    dead port 2/2 on $mux $procmux$1156.
+    dead port 2/2 on $mux $procmux$1030.
+    dead port 2/2 on $mux $procmux$1022.
+    dead port 2/2 on $mux $procmux$1006.
+    dead port 2/2 on $mux $procmux$998.
+    dead port 2/2 on $mux $procmux$990.
+    dead port 2/2 on $mux $procmux$982.
+    dead port 2/2 on $mux $procmux$975.
+    dead port 2/2 on $mux $procmux$967.
+    dead port 2/2 on $mux $procmux$959.
+    dead port 2/2 on $mux $procmux$951.
+    dead port 2/2 on $mux $procmux$935.
+    dead port 2/2 on $mux $procmux$927.
+    dead port 2/2 on $mux $procmux$919.
+    dead port 2/2 on $mux $procmux$911.
+    dead port 2/2 on $mux $procmux$903.
+    dead port 2/2 on $mux $procmux$895.
+    dead port 2/2 on $mux $procmux$887.
+    dead port 2/2 on $mux $procmux$880.
+    dead port 2/2 on $mux $procmux$873.
+    dead port 2/2 on $mux $procmux$866.
+    dead port 2/2 on $mux $procmux$860.
+    dead port 2/2 on $mux $procmux$854.
+    dead port 2/2 on $mux $procmux$848.
+    dead port 2/2 on $mux $procmux$842.
+    dead port 2/2 on $mux $procmux$836.
+    dead port 2/2 on $mux $procmux$830.
+    dead port 2/2 on $mux $procmux$818.
+    dead port 2/2 on $mux $procmux$816.
+    dead port 2/2 on $mux $procmux$809.
+    dead port 2/2 on $mux $procmux$807.
+    dead port 2/2 on $mux $procmux$800.
+    dead port 2/2 on $mux $procmux$1204.
+    dead port 2/2 on $mux $procmux$798.
+    dead port 2/2 on $mux $procmux$782.
+    dead port 2/2 on $mux $procmux$780.
+    dead port 2/2 on $mux $procmux$773.
+    dead port 2/2 on $mux $procmux$1198.
+    dead port 2/2 on $mux $procmux$771.
+    dead port 2/2 on $mux $procmux$764.
+    dead port 2/2 on $mux $procmux$762.
+    dead port 2/2 on $mux $procmux$755.
+    dead port 2/2 on $mux $procmux$1192.
+    dead port 2/2 on $mux $procmux$753.
+Removed 49 multiplexer ports.
+<suppressed ~202 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha3_core.
+    New ctrl vector for $pmux cell $procmux$1055: $procmux$1092_CMP
+  Optimizing cells in module \sha3_core.
+Performed a total of 3 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha3_core'.
+Computing hashes of 169 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+Computing hashes of 158 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+Computing hashes of 150 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+Computing hashes of 148 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+Computing hashes of 147 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+Computing hashes of 146 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+<suppressed ~69 debug messages>
+Removed a total of 23 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha3_core..
+Removed 0 unused cells and 121 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha3_core.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha3_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~144 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha3_core.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha3_core'.
+Computing hashes of 146 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha3_core..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha3_core.
+
+3.7.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+Found FSM state register sha3_core.sha512_ctrl_reg.
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+Extracting FSM `\sha512_ctrl_reg' from module `\sha3_core'.
+  found $adff cell for state register: $procdff$1426
+  root of input selection tree: $0\sha512_ctrl_reg[1:0]
+  found reset state: 2'00 (from async reset)
+  found ctrl input: \sha512_ctrl_we
+  found ctrl input: $procmux$1038_CMP
+  found ctrl input: $procmux$1043_CMP
+  found ctrl input: $procmux$1007_CMP
+  found ctrl input: \work_factor
+  found ctrl input: \work_factor_ctr_done
+  found state code: 2'01
+  found ctrl input: $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:492$747_Y
+  found state code: 2'10
+  found ctrl input: \next
+  found ctrl input: \init
+  found ctrl output: $procmux$1007_CMP
+  found ctrl output: $procmux$1038_CMP
+  found ctrl output: $procmux$1043_CMP
+  ctrl inputs: { $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:492$747_Y \sha512_ctrl_we \work_factor_ctr_done \work_factor \next \init }
+  ctrl outputs: { $procmux$1043_CMP $procmux$1038_CMP $procmux$1007_CMP $0\sha512_ctrl_reg[1:0] }
+  transition:       2'00 6'-0---- ->       2'00 5'00100
+  transition:       2'00 6'-1--00 ->       2'00 5'00100
+  transition:       2'00 6'-1--01 ->       2'01 5'00101
+  transition:       2'00 6'-1--1- ->       2'01 5'00101
+  transition:       2'10 6'---0-- ->       2'00 5'01000
+  transition:       2'10 6'--01-- ->       2'01 5'01001
+  transition:       2'10 6'--11-- ->       2'00 5'01000
+  transition:       2'01 6'-0---- ->       2'01 5'10001
+  transition:       2'01 6'01---- ->       2'00 5'10000
+  transition:       2'01 6'11---- ->       2'10 5'10010
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\sha512_ctrl_reg$1427' from module `\sha3_core'.
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha3_core..
+Removed 11 unused cells and 11 unused wires.
+<suppressed ~13 debug messages>
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\sha512_ctrl_reg$1427' from module `\sha3_core'.
+  Removing unused output signal $0\sha512_ctrl_reg[1:0] [0].
+  Removing unused output signal $0\sha512_ctrl_reg[1:0] [1].
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+Recoding FSM `$fsm$\sha512_ctrl_reg$1427' from module `\sha3_core' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  00 -> --1
+  10 -> -1-
+  01 -> 1--
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+FSM `$fsm$\sha512_ctrl_reg$1427' from module `sha3_core':
+-------------------------------------
+
+  Information on FSM $fsm$\sha512_ctrl_reg$1427 (\sha512_ctrl_reg):
+
+  Number of input signals:    6
+  Number of output signals:   3
+  Number of state bits:       3
+
+  Input signals:
+    0: \init
+    1: \next
+    2: \work_factor
+    3: \work_factor_ctr_done
+    4: \sha512_ctrl_we
+    5: $eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:492$747_Y
+
+  Output signals:
+    0: $procmux$1007_CMP
+    1: $procmux$1038_CMP
+    2: $procmux$1043_CMP
+
+  State encoding:
+    0:      3'--1  <RESET STATE>
+    1:      3'-1-
+    2:      3'1--
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 6'-1--00   ->     0 3'001
+      1:     0 6'-0----   ->     0 3'001
+      2:     0 6'-1--01   ->     2 3'001
+      3:     0 6'-1--1-   ->     2 3'001
+      4:     1 6'---0--   ->     0 3'010
+      5:     1 6'--11--   ->     0 3'010
+      6:     1 6'--01--   ->     2 3'010
+      7:     2 6'01----   ->     0 3'100
+      8:     2 6'11----   ->     1 3'100
+      9:     2 6'-0----   ->     2 3'100
+
+-------------------------------------
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+Mapping FSM `$fsm$\sha512_ctrl_reg$1427' from module `\sha3_core'.
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha3_core.
+<suppressed ~3 debug messages>
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha3_core'.
+Computing hashes of 158 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+Computing hashes of 157 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha3_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~136 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha3_core.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha3_core'.
+Computing hashes of 157 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$1371 ($adff) from module sha3_core (D = \H0_new, Q = \H0_reg).
+Adding EN signal on $procdff$1356 ($adff) from module sha3_core (D = \f_new, Q = \f_reg).
+Adding EN signal on $procdff$1386 ($adff) from module sha3_core (D = \H3_new, Q = \H3_reg).
+Adding EN signal on $procdff$1381 ($adff) from module sha3_core (D = \H2_new, Q = \H2_reg).
+Adding EN signal on $procdff$1351 ($adff) from module sha3_core (D = \e_new, Q = \e_reg).
+Adding EN signal on $procdff$1416 ($adff) from module sha3_core (D = \work_factor_ctr_new, Q = \work_factor_ctr_reg).
+Adding EN signal on $procdff$1361 ($adff) from module sha3_core (D = \g_new, Q = \g_reg).
+Adding EN signal on $procdff$1401 ($adff) from module sha3_core (D = \H6_new, Q = \H6_reg).
+Adding EN signal on $procdff$1421 ($adff) from module sha3_core (D = \digest_update, Q = \digest_valid_reg).
+Adding EN signal on $procdff$1346 ($adff) from module sha3_core (D = \d_new, Q = \d_reg).
+Adding EN signal on $procdff$1396 ($adff) from module sha3_core (D = \H5_new, Q = \H5_reg).
+Adding EN signal on $procdff$1376 ($adff) from module sha3_core (D = \H1_new, Q = \H1_reg).
+Adding EN signal on $procdff$1331 ($adff) from module sha3_core (D = \a_new, Q = \a_reg).
+Adding EN signal on $procdff$1336 ($adff) from module sha3_core (D = \b_new, Q = \b_reg).
+Adding EN signal on $procdff$1406 ($adff) from module sha3_core (D = \H7_new, Q = \H7_reg).
+Adding EN signal on $procdff$1391 ($adff) from module sha3_core (D = \H4_new, Q = \H4_reg).
+Adding EN signal on $procdff$1366 ($adff) from module sha3_core (D = \h_new, Q = \h_reg).
+Adding EN signal on $procdff$1341 ($adff) from module sha3_core (D = \c_new, Q = \c_reg).
+Adding EN signal on $procdff$1411 ($adff) from module sha3_core (D = \t_ctr_new, Q = \t_ctr_reg).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha3_core..
+Removed 19 unused cells and 26 unused wires.
+<suppressed ~20 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha3_core.
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha3_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~116 debug messages>
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha3_core.
+Performed a total of 0 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha3_core'.
+Computing hashes of 138 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+Removed a total of 0 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha3_core..
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha3_core.
+
+3.9.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 2) from port B of cell sha3_core.$auto$fsm_map.cc:77:implement_pattern_cache$1470 ($eq).
+Removed top 1 bits (of 2) from port B of cell sha3_core.$auto$fsm_map.cc:77:implement_pattern_cache$1453 ($eq).
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha3_core..
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module sha3_core:
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:415$745 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:385$742 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:357$740 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:353$739 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:301$737 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:281$728 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:281$727 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:281$726 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:281$725 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:259$717 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:258$716 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:257$715 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:256$714 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:255$713 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:254$712 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:253$711 ($add).
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:252$710 ($add).
+  merging $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:281$725 into $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:281$726.
+  merging $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:281$726 into $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:281$727.
+  merging $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:281$727 into $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:281$728.
+  merging $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:301$737 into $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:353$739.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:256$714.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:257$715.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:258$716.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:259$717.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:255$713.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:254$712.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:253$711.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:252$710.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:357$740.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:385$742.
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:415$745.
+  creating $macc cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:353$739: $auto$alumacc.cc:382:replace_macc$1497
+  creating $macc cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:281$728: $auto$alumacc.cc:382:replace_macc$1498
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:415$745: $auto$alumacc.cc:512:replace_alu$1499
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:385$742: $auto$alumacc.cc:512:replace_alu$1502
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:357$740: $auto$alumacc.cc:512:replace_alu$1505
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:252$710: $auto$alumacc.cc:512:replace_alu$1508
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:253$711: $auto$alumacc.cc:512:replace_alu$1511
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:254$712: $auto$alumacc.cc:512:replace_alu$1514
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:255$713: $auto$alumacc.cc:512:replace_alu$1517
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:259$717: $auto$alumacc.cc:512:replace_alu$1520
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:258$716: $auto$alumacc.cc:512:replace_alu$1523
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:257$715: $auto$alumacc.cc:512:replace_alu$1526
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/asap7/sha3/sha3_core.v:256$714: $auto$alumacc.cc:512:replace_alu$1529
+  created 11 $alu and 2 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha3_core.
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha3_core'.
+Computing hashes of 138 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha3_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~116 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha3_core.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha3_core'.
+Computing hashes of 138 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha3_core..
+Removed 4 unused cells and 4 unused wires.
+<suppressed ~6 debug messages>
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha3_core.
+
+3.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha3_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~116 debug messages>
+
+3.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha3_core.
+Performed a total of 0 changes.
+
+3.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha3_core'.
+Computing hashes of 134 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+Removed a total of 0 cells.
+
+3.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha3_core..
+
+3.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha3_core.
+
+3.15.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha3_core..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha3_core..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha3_core..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha3_core.
+<suppressed ~138 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha3_core'.
+Computing hashes of 125 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+Computing hashes of 118 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+<suppressed ~21 debug messages>
+Removed a total of 7 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha3_core..
+Removed 0 unused cells and 14 unused wires.
+<suppressed ~1 debug messages>
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha3_core.
+<suppressed ~9 debug messages>
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha3_core'.
+Computing hashes of 109 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha3_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~52 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha3_core.
+Performed a total of 0 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha3_core'.
+Computing hashes of 109 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha3_core..
+Removed 0 unused cells and 9 unused wires.
+<suppressed ~1 debug messages>
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha3_core.
+
+3.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \sha3_core..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~52 debug messages>
+
+3.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \sha3_core.
+Performed a total of 0 changes.
+
+3.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha3_core'.
+Computing hashes of 109 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+Removed a total of 0 cells.
+
+3.20.14. Executing OPT_SHARE pass.
+
+3.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha3_core..
+
+3.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha3_core.
+
+3.20.18. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using template $paramod$039520c137afc9cd69dd56c3fb11a4e1fbe5f664\_90_alu for cells of type $alu.
+Using template $paramod$103b4016182df467cceab67bcf3e18e6361ec0fd\_90_alu for cells of type $alu.
+Using template $paramod$6a42b6fefed750f8a1c58eab59479d960557103c\_90_alu for cells of type $alu.
+Using extmapper maccmap for cells of type $macc_v2.
+  add \h_reg (64 bits, unsigned)
+  add 64'x (64 bits, unsigned)
+  add 64'x (64 bits, unsigned)
+  add \t1_logic.ch (64 bits, unsigned)
+  add \t1_logic.sum1 (64 bits, unsigned)
+  add \t1 (64 bits, unsigned)
+  add \t2_logic.sum0 (64 bits, unsigned)
+  add \t2_logic.maj (64 bits, unsigned)
+Using extmapper simplemap for cells of type $adffe.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $adff.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $or.
+Using template $paramod$c5c783b17ab1d780abfad8cfe6563a0a7b47a3b0\_90_pmux for cells of type $pmux.
+Using template $paramod$d629d85c8826a74239b9178d1930215a43b0ceb0\_90_pmux for cells of type $pmux.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000001000000 for cells of type $fa.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000001000000 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000100000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000111 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000111 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~4369 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha3_core.
+<suppressed ~3748 debug messages>
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha3_core'.
+Computing hashes of 10270 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+Computing hashes of 10249 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+<suppressed ~63 debug messages>
+Removed a total of 21 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha3_core..
+Removed 943 unused cells and 892 unused wires.
+<suppressed ~944 debug messages>
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\sha3_core' to `<abc-temp-dir>/input.blif'..
+
+3.23.1.1. Executed ABC.
+Extracted 8239 gates and 9342 wires to a netlist network with 1101 inputs and 1071 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:      437
+ABC RESULTS:            ANDNOT cells:     3445
+ABC RESULTS:               MUX cells:      576
+ABC RESULTS:              NAND cells:      538
+ABC RESULTS:               NOR cells:      486
+ABC RESULTS:               NOT cells:      379
+ABC RESULTS:                OR cells:      205
+ABC RESULTS:             ORNOT cells:      298
+ABC RESULTS:              XNOR cells:      782
+ABC RESULTS:               XOR cells:     1256
+ABC RESULTS:        internal signals:     7170
+ABC RESULTS:           input signals:     1101
+ABC RESULTS:          output signals:     1071
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sha3_core.
+<suppressed ~128 debug messages>
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\sha3_core'.
+Computing hashes of 9469 cells of `\sha3_core'.
+Finding duplicate cells in `\sha3_core'.
+Removed a total of 0 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha3_core..
+Removed 0 unused cells and 4735 unused wires.
+<suppressed ~14 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `sha3_core'. Setting top module to sha3_core.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \sha3_core
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \sha3_core
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== sha3_core ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     7403 wires
+    11691 wire bits
+       69 public wires
+     4357 public wire bits
+       11 ports
+     1577 port bits
+     9469 cells
+     3445   $_ANDNOT_
+      437   $_AND_
+     1064   $_DFFE_PN0P_
+        2   $_DFF_PN0_
+        1   $_DFF_PN1_
+      576   $_MUX_
+      538   $_NAND_
+      486   $_NOR_
+      379   $_NOT_
+      298   $_ORNOT_
+      205   $_OR_
+      782   $_XNOR_
+     1256   $_XOR_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module sha3_core...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\sha3_core':
+  mapped 1066 $_DFF_PN0_ cells to \DFFR_X1 cells.
+  mapped 1 $_DFF_PN1_ cells to \DFFS_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\sha3_core' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 9466 gates and 10576 wires to a netlist network with 1110 inputs and 1067 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.07 sec
+ABC: Memory =   11.38 MB. Time =     0.07 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:      360
+ABC RESULTS:           AND3_X1 cells:       87
+ABC RESULTS:           AND4_X1 cells:        1
+ABC RESULTS:         AOI211_X1 cells:       69
+ABC RESULTS:          AOI21_X1 cells:      716
+ABC RESULTS:         AOI221_X1 cells:      344
+ABC RESULTS:          AOI22_X1 cells:      101
+ABC RESULTS:            INV_X1 cells:     1204
+ABC RESULTS:           MUX2_X1 cells:       78
+ABC RESULTS:          NAND2_X1 cells:     1074
+ABC RESULTS:          NAND3_X1 cells:      169
+ABC RESULTS:          NAND4_X1 cells:        5
+ABC RESULTS:           NOR2_X1 cells:      762
+ABC RESULTS:           NOR3_X1 cells:      494
+ABC RESULTS:           NOR4_X1 cells:        4
+ABC RESULTS:         OAI211_X1 cells:       19
+ABC RESULTS:          OAI21_X1 cells:      632
+ABC RESULTS:         OAI221_X1 cells:       34
+ABC RESULTS:          OAI22_X1 cells:      370
+ABC RESULTS:          OAI33_X1 cells:        9
+ABC RESULTS:            OR2_X1 cells:      128
+ABC RESULTS:            OR3_X1 cells:       30
+ABC RESULTS:          XNOR2_X1 cells:      654
+ABC RESULTS:           XOR2_X1 cells:      574
+ABC RESULTS:        internal signals:     8399
+ABC RESULTS:           input signals:     1110
+ABC RESULTS:          output signals:     1067
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \sha3_core..
+Removed 0 unused cells and 11743 unused wires.
+<suppressed ~2228 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\sha3_core'.
+
+11. Printing statistics.
+
+=== sha3_core ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     9549        - wires
+    11115        - wire bits
+      564        - public wires
+     2130        - public wire bits
+       11        - ports
+     1577        - port bits
+     8985 1.41E+04 cells
+      360   383.04   AND2_X1
+       87   115.71   AND3_X1
+        1    1.596   AND4_X1
+       69    91.77   AOI211_X1
+      716  761.824   AOI21_X1
+      344  549.024   AOI221_X1
+      101   134.33   AOI22_X1
+     1066  5671.12   DFFR_X1
+        1     5.32   DFFS_X1
+     1204  640.528   INV_X1
+       78  145.236   MUX2_X1
+     1074  857.052   NAND2_X1
+      169  179.816   NAND3_X1
+        5     6.65   NAND4_X1
+      762  608.076   NOR2_X1
+      494  525.616   NOR3_X1
+        4     5.32   NOR4_X1
+       19    25.27   OAI211_X1
+      632  672.448   OAI21_X1
+       34   54.264   OAI221_X1
+      370    492.1   OAI22_X1
+        9   16.758   OAI33_X1
+      128  136.192   OR2_X1
+       30     39.9   OR3_X1
+      654 1.04E+03   XNOR2_X1
+      574  916.104   XOR2_X1
+
+   Chip area for module '\sha3_core': 14078.848000
+     of which used for sequential elements: 5676.440000 (40.32%)
+
+Warnings: 640 unique messages, 640 total
+End of script. Logfile hash: 2e417d3351, CPU: user 1.98s system 0.04s, MEM: 58.52 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 50% 2x abc (1 sec), 12% 2x write_verilog (0 sec), ...

@@ -1,0 +1,304 @@
+OpenROAD 26Q1-2754-gce7ee82f49 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.tech.lef, created 22 layers, 27 vias
+[INFO ODB-0227] LEF file: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lef/NangateOpenCellLibrary.macro.mod.lef, created 135 library cells
+[INFO IFP-0107] Defining die area using utilization: 30.00% and aspect ratio: 2.
+[WARNING IFP-0028] Core area lower left (2.000, 2.000) snapped to (2.090, 2.800).
+[INFO IFP-0001] Added 165 rows of 612 site FreePDK45_38x28_10R_NP_162NW_34O.
+[INFO IFP-0100] Die BBox:  (  0.000  0.000 ) ( 120.380 236.760 ) um
+[INFO IFP-0101] Core BBox: (  2.090  2.800 ) ( 118.370 233.800 ) um
+[INFO IFP-0102] Core area:                        26860.680 um^2
+[INFO IFP-0103] Total instances area:              8126.566 um^2
+[INFO IFP-0104] Effective utilization:                0.303
+[INFO IFP-0105] Number of instances:                   6498
+Found 0 macro blocks.
+Using 2 tracks default min distance between IO pins.
+[INFO PPL-0001] Number of available slots 2098
+[INFO PPL-0002] Number of I/O             214
+[INFO PPL-0003] Number of I/O w/sink      214
+[INFO PPL-0004] Number of I/O w/o sink    0
+[INFO PPL-0005] Slots per section         200
+[INFO PPL-0008] Successfully assigned pins to sections.
+[INFO PPL-0012] I/O nets HPWL: 17529.84 um.
+[INFO IFP-0030] Inserted 0 tiecells using LOGIC1_X1/Z.
+[INFO IFP-0030] Inserted 0 tiecells using LOGIC0_X1/Z.
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 2000
+[INFO GPL-0003] SiteSize: (  0.190  1.400 ) um
+[INFO GPL-0004] CoreBBox: (  2.090  2.800 ) ( 118.370 233.800 ) um
+[INFO GPL-0036] Movable instances area:      11583.502 um^2
+[INFO GPL-0037] Total instances area:        11583.502 um^2
+[INFO GPL-0035] Pin density area adjust:      1019.403 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:              6498
+[INFO GPL-0007] Movable instances:                6498
+[INFO GPL-0008] Fixed instances:                     0
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                   6855
+[INFO GPL-0011] Number of pins:                  22824
+[INFO GPL-0012] Die BBox:  (  0.000  0.000 ) ( 120.380 236.760 ) um
+[INFO GPL-0013] Core BBox: (  2.090  2.800 ) ( 118.370 233.800 ) um
+[INFO GPL-0016] Core area:                   26860.680 um^2
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                 26860.680 um^2
+[INFO GPL-0017] Fixed instances area:            0.000 um^2
+[INFO GPL-0018] Movable instances area:      12602.905 um^2
+[INFO GPL-0019] Utilization:                    46.920 %
+[INFO GPL-0020] Standard cells area:         12602.905 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 0	Core center = 6498	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00000166 HPWL: 142684900
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00000035 HPWL: 52139533
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00000012 HPWL: 48435354
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00000010 HPWL: 47979247
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00000011 HPWL: 47659323
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.7000
+[INFO GPL-0024] Movable insts average area:      1.940 um^2
+[INFO GPL-0025] Ideal bin area:                  2.771 um^2
+[INFO GPL-0026] Ideal bin count:                  9694
+[INFO GPL-0027] Total bin area:              26860.680 um^2
+[INFO GPL-0028] Bin count (X, Y):          64 ,     64
+[INFO GPL-0029] Bin size (W * H):       1.817 *  3.609 um
+[INFO GPL-0030] Number of bins:                   4096
+[INFO GPL-0007] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9916 |  1.053592e+04 |   +0.00% |  9.01e-16 |      
+       10 |   0.9794 |  1.191715e+04 |  +13.11% |  1.47e-15 |      
+       20 |   0.9748 |  1.221288e+04 |   +2.48% |  2.39e-15 |      
+       30 |   0.9744 |  1.225578e+04 |   +0.35% |  3.89e-15 |      
+       40 |   0.9749 |  1.220647e+04 |   -0.40% |  6.34e-15 |      
+       50 |   0.9748 |  1.215320e+04 |   -0.44% |  1.03e-14 |      
+       60 |   0.9745 |  1.213876e+04 |   -0.12% |  1.68e-14 |      
+       70 |   0.9744 |  1.215085e+04 |   +0.10% |  2.74e-14 |      
+       80 |   0.9742 |  1.217030e+04 |   +0.16% |  4.46e-14 |      
+       90 |   0.9742 |  1.218433e+04 |   +0.12% |  7.27e-14 |      
+      100 |   0.9741 |  1.220167e+04 |   +0.14% |  1.18e-13 |      
+      110 |   0.9740 |  1.224173e+04 |   +0.33% |  1.93e-13 |      
+      120 |   0.9738 |  1.232464e+04 |   +0.68% |  3.14e-13 |      
+      130 |   0.9736 |  1.247791e+04 |   +1.24% |  5.12e-13 |      
+      140 |   0.9732 |  1.274684e+04 |   +2.16% |  8.34e-13 |      
+      150 |   0.9725 |  1.323530e+04 |   +3.83% |  1.36e-12 |      
+      160 |   0.9707 |  1.411276e+04 |   +6.63% |  2.21e-12 |      
+      170 |   0.9675 |  1.544576e+04 |   +9.45% |  3.60e-12 |      
+      180 |   0.9642 |  1.707221e+04 |  +10.53% |  5.86e-12 |      
+      190 |   0.9585 |  1.908446e+04 |  +11.79% |  9.55e-12 |      
+      200 |   0.9498 |  2.156416e+04 |  +12.99% |  1.55e-11 |      
+      210 |   0.9372 |  2.453335e+04 |  +13.77% |  2.53e-11 |      
+      220 |   0.9198 |  2.796624e+04 |  +13.99% |  4.12e-11 |      
+      230 |   0.8995 |  3.192080e+04 |  +14.14% |  6.70e-11 |      
+      240 |   0.8717 |  3.570556e+04 |  +11.86% |  1.09e-10 |      
+      250 |   0.8403 |  3.942928e+04 |  +10.43% |  1.78e-10 |      
+      260 |   0.7999 |  4.266530e+04 |   +8.21% |  2.89e-10 |      
+      270 |   0.7553 |  4.605336e+04 |   +7.94% |  4.70e-10 |      
+      280 |   0.7050 |  4.963475e+04 |   +7.78% |  7.66e-10 |      
+      290 |   0.6555 |  5.322482e+04 |   +7.23% |  1.25e-09 |      
+      300 |   0.6050 |  5.651690e+04 |   +6.19% |  2.03e-09 |      
+[INFO GPL-0038] Routability snapshot saved at iter = 302
+      301 |   0.5988 |  5.682483e+04 |          |           |      
+      310 |   0.5513 |  5.990854e+04 |   +6.00% |  3.30e-09 |      
+      320 |   0.4959 |  6.440438e+04 |   +7.50% |  5.37e-09 |      
+      330 |   0.4491 |  6.891217e+04 |   +7.00% |  8.74e-09 |      
+      340 |   0.3952 |  7.326846e+04 |   +6.32% |  1.42e-08 |      
+      350 |   0.3427 |  7.691131e+04 |   +4.97% |  2.32e-08 |      
+      360 |   0.3056 |  7.869198e+04 |   +2.32% |  3.41e-08 |      
+[INFO GPL-0040] Routability iteration: 1
+[INFO GPL-0041] Total routing overflow: 0.0000
+[INFO GPL-0042] Number of overflowed tiles: 0 (0.00%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 0.6015
+[INFO GPL-0044] Average top 1.0% routing congestion: 0.5842
+[INFO GPL-0045] Average top 2.0% routing congestion: 0.5623
+[INFO GPL-0046] Average top 5.0% routing congestion: 0.5210
+[INFO GPL-0047] Routability iteration weighted routing congestion: 0.5928
+[INFO GPL-0050] Weighted routing congestion is lower than target routing congestion(1.0100), end routability optimization.
+[INFO GPL-0090] Routability finished. Target routing congestion achieved succesfully.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      370 |   0.2763 |  7.906205e+04 |   +0.47% |  5.02e-08 |      
+      380 |   0.2489 |  7.987968e+04 |   +1.03% |  7.40e-08 |      
+      390 |   0.2196 |  8.074049e+04 |   +1.08% |  1.09e-07 |      
+      400 |   0.1962 |  8.078809e+04 |   +0.06% |  1.61e-07 |      
+      410 |   0.1685 |  8.128036e+04 |   +0.61% |  2.36e-07 |      
+      420 |   0.1510 |  8.157652e+04 |   +0.36% |  3.48e-07 |      
+      430 |   0.1341 |  8.187222e+04 |   +0.36% |  5.13e-07 |      
+      440 |   0.1152 |  8.211682e+04 |   +0.30% |  7.56e-07 |      
+      450 |   0.1001 |  8.211743e+04 |   +0.00% |  1.11e-06 |      
+      451 |   0.0990 |  8.214294e+04 |          |  1.20e-06 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 451
+[INFO GPL-1003] Routability mode iteration count: 60
+[INFO GPL-1005] Routability final weighted congestion: 0.5647
+[INFO GPL-1002] Placed Cell Area            12602.9048
+[INFO GPL-1003] Available Free Area         26860.6800
+[INFO GPL-1004] Minimum Feasible Density        0.4700 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.5213
+[INFO GPL-1008]     - For 80% usage of free space: 0.5865
+[INFO GPL-1009]     - For 50% usage of free space: 0.9384
+[INFO GPL-1011] Original area (um^2): 12602.90
+[INFO GPL-1012] Total routability artificial inflation: 0.00 (+0.00%)
+[INFO GPL-1014] Final placement area: 12602.90 (+0.00%)
+NUM_CELLS: 6498
+NUM_NETS: 6855
+Startpoint: _12774_ (rising edge-triggered flip-flop clocked by core_clk)
+Endpoint: _12887_ (rising edge-triggered flip-flop clocked by core_clk)
+Path Group: core_clk
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core_clk (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   0.000    0.000 ^ _12774_/CK (DFF_X1)
+   0.175    0.175 ^ _12774_/Q (DFF_X1)
+   0.068    0.243 ^ _06811_/Z (XOR2_X1)
+   0.019    0.262 v _06812_/ZN (AOI21_X1)
+   0.060    0.322 ^ _06813_/ZN (AOI21_X1)
+   0.030    0.352 v _06814_/ZN (OAI21_X1)
+   0.046    0.397 ^ _06815_/ZN (OAI21_X1)
+   0.029    0.426 v _06816_/ZN (OAI21_X1)
+   0.045    0.471 ^ _06817_/ZN (OAI21_X1)
+   0.028    0.500 v _06818_/ZN (OAI21_X1)
+   0.045    0.545 ^ _06819_/ZN (OAI21_X1)
+   0.029    0.574 v _06820_/ZN (OAI21_X1)
+   0.044    0.618 ^ _06821_/ZN (OAI21_X1)
+   0.028    0.645 v _06822_/ZN (OAI21_X1)
+   0.047    0.693 ^ _06823_/ZN (OAI21_X1)
+   0.029    0.722 v _06824_/ZN (OAI21_X1)
+   0.045    0.766 ^ _06825_/ZN (OAI21_X1)
+   0.028    0.794 v _06826_/ZN (OAI21_X1)
+   0.050    0.844 ^ _06827_/ZN (OAI21_X1)
+   0.030    0.875 v _06828_/ZN (OAI21_X1)
+   0.047    0.922 ^ _06829_/ZN (OAI21_X1)
+   0.030    0.951 v _06830_/ZN (OAI21_X1)
+   0.048    0.999 ^ _06831_/ZN (OAI21_X1)
+   0.032    1.031 v _06832_/ZN (OAI21_X1)
+   0.045    1.075 ^ _06833_/ZN (OAI21_X1)
+   0.029    1.104 v _06834_/ZN (OAI21_X1)
+   0.046    1.150 ^ _06835_/ZN (OAI21_X1)
+   0.031    1.181 v _06836_/ZN (OAI21_X1)
+   0.045    1.225 ^ _06837_/ZN (OAI21_X1)
+   0.034    1.259 v _06838_/ZN (OAI21_X1)
+   0.043    1.302 ^ _06840_/ZN (OAI211_X1)
+   0.037    1.340 v _06842_/ZN (OAI211_X1)
+   0.031    1.371 ^ _06844_/ZN (NAND3_X1)
+   0.026    1.397 v _06845_/ZN (OAI21_X1)
+   0.048    1.445 ^ _06846_/ZN (OAI21_X1)
+   0.033    1.478 v _06847_/ZN (OAI21_X1)
+   0.043    1.521 ^ _06849_/ZN (OAI211_X1)
+   0.037    1.558 v _06851_/ZN (OAI211_X1)
+   0.030    1.588 ^ _06853_/ZN (NAND3_X1)
+   0.032    1.619 v _06854_/ZN (OAI21_X1)
+   0.049    1.669 ^ _06856_/ZN (OAI211_X1)
+   0.029    1.697 v _06858_/ZN (AOI22_X1)
+   0.060    1.757 ^ _06859_/ZN (OAI21_X1)
+   0.037    1.794 v _06861_/ZN (OAI211_X1)
+   0.030    1.824 ^ _06863_/ZN (NAND3_X1)
+   0.025    1.850 v _06864_/ZN (OAI21_X1)
+   0.053    1.902 ^ _06865_/ZN (OAI21_X1)
+   0.031    1.933 v _06866_/ZN (OAI21_X1)
+   0.050    1.983 ^ _06867_/ZN (OAI21_X1)
+   0.035    2.018 v _06868_/ZN (OAI21_X1)
+   0.045    2.064 ^ _06870_/ZN (OAI211_X1)
+   0.028    2.092 v _06872_/ZN (AOI22_X1)
+   0.071    2.163 ^ _06873_/ZN (OAI21_X1)
+   0.039    2.202 v _06875_/ZN (OAI211_X1)
+   0.038    2.240 ^ _06877_/ZN (OAI211_X1)
+   0.028    2.268 v _06879_/ZN (AOI22_X1)
+   0.065    2.333 ^ _06880_/ZN (OAI21_X1)
+   0.026    2.359 v _06883_/ZN (AOI21_X1)
+   0.046    2.405 ^ _06885_/ZN (OAI21_X1)
+   0.035    2.439 v _06896_/ZN (AOI221_X1)
+   0.052    2.492 ^ _06916_/ZN (OAI21_X1)
+   0.134    2.625 v _06926_/ZN (AOI21_X1)
+   2.240    4.865 ^ _10269_/ZN (NOR4_X1)
+   0.139    5.004 v _11032_/ZN (AOI221_X1)
+   0.089    5.093 ^ _11033_/ZN (OAI211_X1)
+   0.000    5.093 ^ _12887_/D (DFF_X1)
+            5.093   data arrival time
+
+  10.000   10.000   clock core_clk (rise edge)
+   0.000   10.000   clock network delay (ideal)
+   0.000   10.000   clock reconvergence pessimism
+           10.000 ^ _12887_/CK (DFF_X1)
+  -0.043    9.957   library setup time
+            9.957   data required time
+-----------------------------------------------------------
+            9.957   data required time
+           -5.093   data arrival time
+-----------------------------------------------------------
+            4.864   slack (MET)
+
+
+tns max 0.00
+wns max 0.00
+Design area 8127 um^2 30% utilization.
+[INFO GRT-0020] Min routing layer: metal2
+[INFO GRT-0021] Max routing layer: metal10
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer metal1  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1350
+[INFO GRT-0088] Layer metal2  Track-Pitch = 0.1900  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal3  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal4  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal5  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal6  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal7  Track-Pitch = 0.8000  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal8  Track-Pitch = 0.8000  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal9  Track-Pitch = 1.6000  line-2-Via Pitch: 1.6000
+[INFO GRT-0088] Layer metal10 Track-Pitch = 1.6000  line-2-Via Pitch: 1.6000
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 0
+[INFO GRT-0019] Found 1 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 215
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+metal1     Horizontal          0             0          0.00%
+metal2     Vertical        51906         24272          53.24%
+metal3     Horizontal      69331         34071          50.86%
+metal4     Vertical        35260         24846          29.53%
+metal5     Horizontal      34686         24477          29.43%
+metal6     Vertical        35260         24846          29.53%
+metal7     Horizontal      12095          8692          28.14%
+metal8     Vertical        12300          8774          28.67%
+metal9     Horizontal       6027          3403          43.54%
+metal10    Vertical         6068          3444          43.24%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove overflow.
+[INFO GRT-0102] Start extra iteration 1/50
+[INFO GRT-0197] Via related to pin nodes: 32038
+[INFO GRT-0198] Via related Steiner nodes: 755
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 40793
+[INFO GRT-0112] Final usage 3D: 157475
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+metal1               0             0            0.00%             0 /  0 /  0
+metal2           24272         12019           49.52%             0 /  0 /  0
+metal3           34071          9662           28.36%             0 /  0 /  0
+metal4           24846          6547           26.35%             0 /  0 /  0
+metal5           24477          2040            8.33%             0 /  0 /  0
+metal6           24846          4050           16.30%             0 /  0 /  0
+metal7            8692           178            2.05%             0 /  0 /  0
+metal8            8774           454            5.17%             0 /  0 /  0
+metal9            3403            23            0.68%             0 /  0 /  0
+metal10           3444           123            3.57%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total           156825         35096           22.38%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 139048 um
+[INFO GRT-0014] Routed nets: 6717
+[INFO GRT-0303] Global routing runtime = 00:00:00

@@ -1,0 +1,1770 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/coyote/bsg_nasti_client_req/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v' to AST representation.
+Generating RTLIL representation for module `\bsg_nasti_client_req'.
+Warning: reg '\nasti_b_data_o' is assigned in a continuous assignment at /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:58.10-58.34.
+Warning: reg '\nasti_b_data_o' is assigned in a continuous assignment at /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:59.10-59.34.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \bsg_nasti_client_req
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \bsg_nasti_client_req
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~85 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:679$821'.
+     1/1: $0\nasti_b_data_o[0:0]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:672$820'.
+     1/1: $0\nasti_b_data_o[1:1]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:665$819'.
+     1/1: $0\nasti_b_data_o[2:2]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:658$818'.
+     1/1: $0\nasti_b_data_o[3:3]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:651$817'.
+     1/1: $0\nasti_b_data_o[4:4]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:644$816'.
+     1/1: $0\nasti_b_data_o[5:5]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:637$815'.
+     1/1: $0\req_data_o[0:0]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:630$814'.
+     1/1: $0\req_data_o[1:1]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:623$813'.
+     1/1: $0\req_data_o[2:2]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:616$812'.
+     1/1: $0\req_data_o[3:3]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:609$811'.
+     1/1: $0\req_data_o[4:4]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:602$810'.
+     1/1: $0\req_data_o[5:5]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:595$809'.
+     1/1: $0\req_data_o[6:6]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:588$808'.
+     1/1: $0\req_data_o[7:7]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:581$807'.
+     1/1: $0\req_data_o[8:8]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:574$806'.
+     1/1: $0\req_data_o[9:9]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:567$805'.
+     1/1: $0\req_data_o[10:10]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:560$804'.
+     1/1: $0\req_data_o[11:11]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:553$803'.
+     1/1: $0\req_data_o[12:12]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:546$802'.
+     1/1: $0\req_data_o[13:13]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:539$801'.
+     1/1: $0\req_data_o[14:14]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:532$800'.
+     1/1: $0\req_data_o[15:15]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:525$799'.
+     1/1: $0\req_data_o[16:16]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:518$798'.
+     1/1: $0\req_data_o[17:17]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:511$797'.
+     1/1: $0\req_data_o[18:18]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:504$796'.
+     1/1: $0\req_data_o[19:19]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:497$795'.
+     1/1: $0\req_data_o[20:20]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:490$794'.
+     1/1: $0\req_data_o[21:21]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:483$793'.
+     1/1: $0\req_data_o[22:22]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:476$792'.
+     1/1: $0\req_data_o[23:23]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:469$791'.
+     1/1: $0\req_data_o[24:24]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:462$790'.
+     1/1: $0\req_data_o[25:25]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:455$789'.
+     1/1: $0\req_data_o[26:26]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:448$788'.
+     1/1: $0\req_data_o[27:27]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:441$787'.
+     1/1: $0\req_data_o[28:28]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:434$786'.
+     1/1: $0\req_data_o[29:29]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:427$785'.
+     1/1: $0\req_data_o[30:30]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:420$784'.
+     1/1: $0\req_data_o[31:31]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:413$783'.
+     1/1: $0\req_data_o[32:32]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:406$782'.
+     1/1: $0\req_data_o[33:33]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:399$781'.
+     1/1: $0\req_data_o[34:34]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:392$780'.
+     1/1: $0\req_data_o[35:35]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:385$779'.
+     1/1: $0\req_data_o[36:36]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:378$778'.
+     1/1: $0\req_data_o[37:37]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:371$777'.
+     1/1: $0\req_data_o[38:38]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:364$776'.
+     1/1: $0\req_data_o[39:39]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:357$775'.
+     1/1: $0\req_data_o[40:40]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:350$774'.
+     1/1: $0\req_data_o[41:41]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:343$773'.
+     1/1: $0\req_data_o[42:42]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:336$772'.
+     1/1: $0\req_data_o[43:43]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:329$771'.
+     1/1: $0\req_data_o[44:44]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:322$770'.
+     1/1: $0\req_data_o[45:45]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:315$769'.
+     1/1: $0\req_data_o[46:46]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:308$768'.
+     1/1: $0\req_data_o[47:47]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:301$767'.
+     1/1: $0\req_data_o[48:48]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:294$766'.
+     1/1: $0\req_data_o[49:49]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:287$765'.
+     1/1: $0\req_data_o[50:50]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:280$764'.
+     1/1: $0\req_data_o[51:51]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:273$763'.
+     1/1: $0\req_data_o[52:52]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:266$762'.
+     1/1: $0\req_data_o[53:53]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:259$761'.
+     1/1: $0\req_data_o[54:54]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:252$760'.
+     1/1: $0\req_data_o[55:55]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:245$759'.
+     1/1: $0\req_data_o[56:56]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:238$758'.
+     1/1: $0\req_data_o[57:57]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:231$757'.
+     1/1: $0\req_data_o[58:58]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:224$756'.
+     1/1: $0\req_data_o[59:59]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:217$755'.
+     1/1: $0\req_data_o[60:60]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:210$754'.
+     1/1: $0\req_data_o[61:61]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:203$753'.
+     1/1: $0\req_data_o[62:62]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:196$752'.
+     1/1: $0\req_data_o[63:63]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:189$751'.
+     1/1: $0\req_data_o[64:64]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:182$750'.
+     1/1: $0\req_data_o[65:65]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:175$749'.
+     1/1: $0\req_data_o[66:66]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:168$748'.
+     1/1: $0\req_data_o[67:67]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:161$747'.
+     1/1: $0\req_data_o[68:68]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:154$746'.
+     1/1: $0\req_data_o[69:69]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:147$745'.
+     1/1: $0\req_data_o[70:70]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:140$744'.
+     1/1: $0\req_data_o[71:71]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:133$743'.
+     1/1: $0\req_data_o[72:72]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:96$712'.
+     1/1: $0\state_r[0:0]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:89$711'.
+     1/1: $0\state_r[1:1]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:82$710'.
+     1/1: $0\state_r[2:2]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:75$709'.
+     1/1: $0\state_r[3:3]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:68$708'.
+     1/1: $0\state_r[4:4]
+Creating decoders for process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:61$707'.
+     1/1: $0\state_r[5:5]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\bsg_nasti_client_req.\nasti_b_data_o [0]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:679$821'.
+  created $dff cell `$procdff$1145' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\nasti_b_data_o [1]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:672$820'.
+  created $dff cell `$procdff$1146' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\nasti_b_data_o [2]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:665$819'.
+  created $dff cell `$procdff$1147' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\nasti_b_data_o [3]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:658$818'.
+  created $dff cell `$procdff$1148' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\nasti_b_data_o [4]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:651$817'.
+  created $dff cell `$procdff$1149' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\nasti_b_data_o [5]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:644$816'.
+  created $dff cell `$procdff$1150' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [0]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:637$815'.
+  created $dff cell `$procdff$1151' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [1]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:630$814'.
+  created $dff cell `$procdff$1152' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [2]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:623$813'.
+  created $dff cell `$procdff$1153' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [3]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:616$812'.
+  created $dff cell `$procdff$1154' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [4]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:609$811'.
+  created $dff cell `$procdff$1155' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [5]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:602$810'.
+  created $dff cell `$procdff$1156' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [6]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:595$809'.
+  created $dff cell `$procdff$1157' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [7]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:588$808'.
+  created $dff cell `$procdff$1158' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [8]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:581$807'.
+  created $dff cell `$procdff$1159' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [9]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:574$806'.
+  created $dff cell `$procdff$1160' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [10]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:567$805'.
+  created $dff cell `$procdff$1161' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [11]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:560$804'.
+  created $dff cell `$procdff$1162' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [12]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:553$803'.
+  created $dff cell `$procdff$1163' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [13]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:546$802'.
+  created $dff cell `$procdff$1164' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [14]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:539$801'.
+  created $dff cell `$procdff$1165' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [15]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:532$800'.
+  created $dff cell `$procdff$1166' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [16]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:525$799'.
+  created $dff cell `$procdff$1167' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [17]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:518$798'.
+  created $dff cell `$procdff$1168' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [18]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:511$797'.
+  created $dff cell `$procdff$1169' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [19]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:504$796'.
+  created $dff cell `$procdff$1170' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [20]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:497$795'.
+  created $dff cell `$procdff$1171' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [21]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:490$794'.
+  created $dff cell `$procdff$1172' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [22]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:483$793'.
+  created $dff cell `$procdff$1173' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [23]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:476$792'.
+  created $dff cell `$procdff$1174' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [24]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:469$791'.
+  created $dff cell `$procdff$1175' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [25]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:462$790'.
+  created $dff cell `$procdff$1176' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [26]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:455$789'.
+  created $dff cell `$procdff$1177' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [27]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:448$788'.
+  created $dff cell `$procdff$1178' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [28]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:441$787'.
+  created $dff cell `$procdff$1179' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [29]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:434$786'.
+  created $dff cell `$procdff$1180' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [30]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:427$785'.
+  created $dff cell `$procdff$1181' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [31]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:420$784'.
+  created $dff cell `$procdff$1182' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [32]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:413$783'.
+  created $dff cell `$procdff$1183' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [33]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:406$782'.
+  created $dff cell `$procdff$1184' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [34]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:399$781'.
+  created $dff cell `$procdff$1185' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [35]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:392$780'.
+  created $dff cell `$procdff$1186' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [36]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:385$779'.
+  created $dff cell `$procdff$1187' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [37]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:378$778'.
+  created $dff cell `$procdff$1188' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [38]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:371$777'.
+  created $dff cell `$procdff$1189' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [39]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:364$776'.
+  created $dff cell `$procdff$1190' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [40]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:357$775'.
+  created $dff cell `$procdff$1191' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [41]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:350$774'.
+  created $dff cell `$procdff$1192' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [42]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:343$773'.
+  created $dff cell `$procdff$1193' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [43]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:336$772'.
+  created $dff cell `$procdff$1194' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [44]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:329$771'.
+  created $dff cell `$procdff$1195' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [45]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:322$770'.
+  created $dff cell `$procdff$1196' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [46]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:315$769'.
+  created $dff cell `$procdff$1197' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [47]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:308$768'.
+  created $dff cell `$procdff$1198' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [48]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:301$767'.
+  created $dff cell `$procdff$1199' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [49]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:294$766'.
+  created $dff cell `$procdff$1200' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [50]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:287$765'.
+  created $dff cell `$procdff$1201' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [51]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:280$764'.
+  created $dff cell `$procdff$1202' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [52]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:273$763'.
+  created $dff cell `$procdff$1203' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [53]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:266$762'.
+  created $dff cell `$procdff$1204' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [54]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:259$761'.
+  created $dff cell `$procdff$1205' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [55]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:252$760'.
+  created $dff cell `$procdff$1206' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [56]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:245$759'.
+  created $dff cell `$procdff$1207' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [57]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:238$758'.
+  created $dff cell `$procdff$1208' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [58]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:231$757'.
+  created $dff cell `$procdff$1209' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [59]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:224$756'.
+  created $dff cell `$procdff$1210' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [60]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:217$755'.
+  created $dff cell `$procdff$1211' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [61]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:210$754'.
+  created $dff cell `$procdff$1212' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [62]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:203$753'.
+  created $dff cell `$procdff$1213' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [63]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:196$752'.
+  created $dff cell `$procdff$1214' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [64]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:189$751'.
+  created $dff cell `$procdff$1215' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [65]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:182$750'.
+  created $dff cell `$procdff$1216' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [66]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:175$749'.
+  created $dff cell `$procdff$1217' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [67]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:168$748'.
+  created $dff cell `$procdff$1218' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [68]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:161$747'.
+  created $dff cell `$procdff$1219' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [69]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:154$746'.
+  created $dff cell `$procdff$1220' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [70]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:147$745'.
+  created $dff cell `$procdff$1221' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [71]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:140$744'.
+  created $dff cell `$procdff$1222' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\req_data_o [72]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:133$743'.
+  created $dff cell `$procdff$1223' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\state_r [0]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:96$712'.
+  created $dff cell `$procdff$1224' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\state_r [1]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:89$711'.
+  created $dff cell `$procdff$1225' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\state_r [2]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:82$710'.
+  created $dff cell `$procdff$1226' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\state_r [3]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:75$709'.
+  created $dff cell `$procdff$1227' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\state_r [4]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:68$708'.
+  created $dff cell `$procdff$1228' with positive edge clock.
+Creating register for signal `\bsg_nasti_client_req.\state_r [5]' using process `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:61$707'.
+  created $dff cell `$procdff$1229' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:679$821'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:679$821'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:672$820'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:672$820'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:665$819'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:665$819'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:658$818'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:658$818'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:651$817'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:651$817'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:644$816'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:644$816'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:637$815'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:637$815'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:630$814'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:630$814'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:623$813'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:623$813'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:616$812'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:616$812'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:609$811'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:609$811'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:602$810'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:602$810'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:595$809'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:595$809'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:588$808'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:588$808'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:581$807'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:581$807'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:574$806'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:574$806'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:567$805'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:567$805'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:560$804'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:560$804'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:553$803'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:553$803'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:546$802'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:546$802'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:539$801'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:539$801'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:532$800'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:532$800'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:525$799'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:525$799'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:518$798'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:518$798'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:511$797'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:511$797'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:504$796'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:504$796'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:497$795'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:497$795'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:490$794'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:490$794'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:483$793'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:483$793'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:476$792'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:476$792'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:469$791'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:469$791'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:462$790'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:462$790'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:455$789'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:455$789'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:448$788'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:448$788'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:441$787'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:441$787'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:434$786'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:434$786'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:427$785'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:427$785'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:420$784'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:420$784'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:413$783'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:413$783'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:406$782'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:406$782'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:399$781'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:399$781'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:392$780'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:392$780'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:385$779'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:385$779'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:378$778'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:378$778'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:371$777'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:371$777'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:364$776'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:364$776'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:357$775'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:357$775'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:350$774'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:350$774'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:343$773'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:343$773'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:336$772'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:336$772'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:329$771'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:329$771'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:322$770'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:322$770'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:315$769'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:315$769'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:308$768'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:308$768'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:301$767'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:301$767'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:294$766'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:294$766'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:287$765'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:287$765'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:280$764'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:280$764'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:273$763'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:273$763'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:266$762'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:266$762'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:259$761'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:259$761'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:252$760'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:252$760'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:245$759'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:245$759'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:238$758'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:238$758'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:231$757'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:231$757'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:224$756'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:224$756'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:217$755'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:217$755'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:210$754'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:210$754'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:203$753'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:203$753'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:196$752'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:196$752'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:189$751'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:189$751'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:182$750'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:182$750'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:175$749'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:175$749'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:168$748'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:168$748'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:161$747'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:161$747'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:154$746'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:154$746'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:147$745'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:147$745'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:140$744'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:140$744'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:133$743'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:133$743'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:96$712'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:96$712'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:89$711'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:89$711'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:82$710'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:82$710'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:75$709'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:75$709'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:68$708'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:68$708'.
+Found and cleaned up 1 empty switch in `\bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:61$707'.
+Removing empty process `bsg_nasti_client_req.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:61$707'.
+Cleaned up 85 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_nasti_client_req.
+<suppressed ~21 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_nasti_client_req.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+Removed 5 unused cells and 345 unused wires.
+<suppressed ~11 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module bsg_nasti_client_req...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_nasti_client_req.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_nasti_client_req'.
+Computing hashes of 342 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Computing hashes of 322 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Computing hashes of 314 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Computing hashes of 308 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Computing hashes of 303 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Computing hashes of 298 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Computing hashes of 293 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Computing hashes of 292 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+<suppressed ~150 debug messages>
+Removed a total of 50 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_nasti_client_req..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:758$895.
+Removed 1 multiplexer ports.
+<suppressed ~465 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_nasti_client_req.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_nasti_client_req'.
+Computing hashes of 291 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Removed a total of 0 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_nasti_client_req.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_nasti_client_req..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~458 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_nasti_client_req.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_nasti_client_req'.
+Computing hashes of 291 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_nasti_client_req.
+
+3.7.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_nasti_client_req.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_nasti_client_req'.
+Computing hashes of 291 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_nasti_client_req..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~458 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_nasti_client_req.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_nasti_client_req'.
+Computing hashes of 291 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$1199 ($dff) from module bsg_nasti_client_req (D = \N130, Q = \req_data_o [48]).
+Adding SRST signal on $auto$ff.cc:337:slice$1230 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [48], Q = \req_data_o [48], rval = 1'0).
+Adding EN signal on $procdff$1200 ($dff) from module bsg_nasti_client_req (D = \N131, Q = \req_data_o [49]).
+Adding SRST signal on $auto$ff.cc:337:slice$1232 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [49], Q = \req_data_o [49], rval = 1'0).
+Adding EN signal on $procdff$1191 ($dff) from module bsg_nasti_client_req (D = \N122, Q = \req_data_o [40]).
+Adding SRST signal on $auto$ff.cc:337:slice$1234 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [40], Q = \req_data_o [40], rval = 1'0).
+Adding EN signal on $procdff$1201 ($dff) from module bsg_nasti_client_req (D = \N132, Q = \req_data_o [50]).
+Adding SRST signal on $auto$ff.cc:337:slice$1236 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [50], Q = \req_data_o [50], rval = 1'0).
+Adding EN signal on $procdff$1202 ($dff) from module bsg_nasti_client_req (D = \N133, Q = \req_data_o [51]).
+Adding SRST signal on $auto$ff.cc:337:slice$1238 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [51], Q = \req_data_o [51], rval = 1'0).
+Adding EN signal on $procdff$1203 ($dff) from module bsg_nasti_client_req (D = \N134, Q = \req_data_o [52]).
+Adding SRST signal on $auto$ff.cc:337:slice$1240 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [52], Q = \req_data_o [52], rval = 1'0).
+Adding EN signal on $procdff$1204 ($dff) from module bsg_nasti_client_req (D = \N135, Q = \req_data_o [53]).
+Adding SRST signal on $auto$ff.cc:337:slice$1242 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [53], Q = \req_data_o [53], rval = 1'0).
+Adding EN signal on $procdff$1205 ($dff) from module bsg_nasti_client_req (D = \N136, Q = \req_data_o [54]).
+Adding SRST signal on $auto$ff.cc:337:slice$1244 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [54], Q = \req_data_o [54], rval = 1'0).
+Adding EN signal on $procdff$1206 ($dff) from module bsg_nasti_client_req (D = \N137, Q = \req_data_o [55]).
+Adding SRST signal on $auto$ff.cc:337:slice$1246 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [55], Q = \req_data_o [55], rval = 1'0).
+Adding EN signal on $procdff$1207 ($dff) from module bsg_nasti_client_req (D = \N138, Q = \req_data_o [56]).
+Adding SRST signal on $auto$ff.cc:337:slice$1248 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [56], Q = \req_data_o [56], rval = 1'0).
+Adding EN signal on $procdff$1208 ($dff) from module bsg_nasti_client_req (D = \N139, Q = \req_data_o [57]).
+Adding SRST signal on $auto$ff.cc:337:slice$1250 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [57], Q = \req_data_o [57], rval = 1'0).
+Adding EN signal on $procdff$1209 ($dff) from module bsg_nasti_client_req (D = \N140, Q = \req_data_o [58]).
+Adding SRST signal on $auto$ff.cc:337:slice$1252 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [58], Q = \req_data_o [58], rval = 1'0).
+Adding EN signal on $procdff$1210 ($dff) from module bsg_nasti_client_req (D = \N141, Q = \req_data_o [59]).
+Adding SRST signal on $auto$ff.cc:337:slice$1254 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [59], Q = \req_data_o [59], rval = 1'0).
+Adding EN signal on $procdff$1211 ($dff) from module bsg_nasti_client_req (D = \N142, Q = \req_data_o [60]).
+Adding SRST signal on $auto$ff.cc:337:slice$1256 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [60], Q = \req_data_o [60], rval = 1'0).
+Adding EN signal on $procdff$1192 ($dff) from module bsg_nasti_client_req (D = \N123, Q = \req_data_o [41]).
+Adding SRST signal on $auto$ff.cc:337:slice$1258 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [41], Q = \req_data_o [41], rval = 1'0).
+Adding EN signal on $procdff$1185 ($dff) from module bsg_nasti_client_req (D = \N116, Q = \req_data_o [34]).
+Adding EN signal on $procdff$1180 ($dff) from module bsg_nasti_client_req (D = \N111, Q = \req_data_o [29]).
+Adding EN signal on $procdff$1175 ($dff) from module bsg_nasti_client_req (D = \N106, Q = \req_data_o [24]).
+Adding EN signal on $procdff$1170 ($dff) from module bsg_nasti_client_req (D = \N101, Q = \req_data_o [19]).
+Adding EN signal on $procdff$1212 ($dff) from module bsg_nasti_client_req (D = \N143, Q = \req_data_o [61]).
+Adding SRST signal on $auto$ff.cc:337:slice$1264 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [61], Q = \req_data_o [61], rval = 1'0).
+Adding EN signal on $procdff$1193 ($dff) from module bsg_nasti_client_req (D = \N124, Q = \req_data_o [42]).
+Adding SRST signal on $auto$ff.cc:337:slice$1266 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [42], Q = \req_data_o [42], rval = 1'0).
+Adding EN signal on $procdff$1186 ($dff) from module bsg_nasti_client_req (D = \N117, Q = \req_data_o [35]).
+Adding EN signal on $procdff$1181 ($dff) from module bsg_nasti_client_req (D = \N112, Q = \req_data_o [30]).
+Adding EN signal on $procdff$1176 ($dff) from module bsg_nasti_client_req (D = \N107, Q = \req_data_o [25]).
+Adding EN signal on $procdff$1171 ($dff) from module bsg_nasti_client_req (D = \N102, Q = \req_data_o [20]).
+Adding EN signal on $procdff$1213 ($dff) from module bsg_nasti_client_req (D = \N144, Q = \req_data_o [62]).
+Adding SRST signal on $auto$ff.cc:337:slice$1272 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [62], Q = \req_data_o [62], rval = 1'0).
+Adding EN signal on $procdff$1194 ($dff) from module bsg_nasti_client_req (D = \N125, Q = \req_data_o [43]).
+Adding SRST signal on $auto$ff.cc:337:slice$1274 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [43], Q = \req_data_o [43], rval = 1'0).
+Adding EN signal on $procdff$1187 ($dff) from module bsg_nasti_client_req (D = \N118, Q = \req_data_o [36]).
+Adding EN signal on $procdff$1182 ($dff) from module bsg_nasti_client_req (D = \N113, Q = \req_data_o [31]).
+Adding EN signal on $procdff$1177 ($dff) from module bsg_nasti_client_req (D = \N108, Q = \req_data_o [26]).
+Adding EN signal on $procdff$1172 ($dff) from module bsg_nasti_client_req (D = \N103, Q = \req_data_o [21]).
+Adding EN signal on $procdff$1214 ($dff) from module bsg_nasti_client_req (D = \N145, Q = \req_data_o [63]).
+Adding SRST signal on $auto$ff.cc:337:slice$1280 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [63], Q = \req_data_o [63], rval = 1'0).
+Adding EN signal on $procdff$1195 ($dff) from module bsg_nasti_client_req (D = \N126, Q = \req_data_o [44]).
+Adding SRST signal on $auto$ff.cc:337:slice$1282 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [44], Q = \req_data_o [44], rval = 1'0).
+Adding EN signal on $procdff$1188 ($dff) from module bsg_nasti_client_req (D = \N119, Q = \req_data_o [37]).
+Adding EN signal on $procdff$1215 ($dff) from module bsg_nasti_client_req (D = \N146, Q = \req_data_o [64]).
+Adding SRST signal on $auto$ff.cc:337:slice$1285 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [64], Q = \req_data_o [64], rval = 1'0).
+Adding EN signal on $procdff$1196 ($dff) from module bsg_nasti_client_req (D = \N127, Q = \req_data_o [45]).
+Adding SRST signal on $auto$ff.cc:337:slice$1287 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [45], Q = \req_data_o [45], rval = 1'0).
+Adding EN signal on $procdff$1216 ($dff) from module bsg_nasti_client_req (D = 1'0, Q = \req_data_o [65]).
+Adding EN signal on $procdff$1197 ($dff) from module bsg_nasti_client_req (D = \N128, Q = \req_data_o [46]).
+Adding SRST signal on $auto$ff.cc:337:slice$1290 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [46], Q = \req_data_o [46], rval = 1'0).
+Adding EN signal on $procdff$1189 ($dff) from module bsg_nasti_client_req (D = \N120, Q = \req_data_o [38]).
+Adding EN signal on $procdff$1183 ($dff) from module bsg_nasti_client_req (D = \N114, Q = \req_data_o [32]).
+Adding EN signal on $procdff$1178 ($dff) from module bsg_nasti_client_req (D = \N109, Q = \req_data_o [27]).
+Adding EN signal on $procdff$1173 ($dff) from module bsg_nasti_client_req (D = \N104, Q = \req_data_o [22]).
+Adding EN signal on $procdff$1217 ($dff) from module bsg_nasti_client_req (D = 1'0, Q = \req_data_o [66]).
+Adding EN signal on $procdff$1198 ($dff) from module bsg_nasti_client_req (D = \N129, Q = \req_data_o [47]).
+Adding SRST signal on $auto$ff.cc:337:slice$1297 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [47], Q = \req_data_o [47], rval = 1'0).
+Adding EN signal on $procdff$1190 ($dff) from module bsg_nasti_client_req (D = \N121, Q = \req_data_o [39]).
+Adding SRST signal on $auto$ff.cc:337:slice$1299 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [39], Q = \req_data_o [39], rval = 1'0).
+Adding EN signal on $procdff$1184 ($dff) from module bsg_nasti_client_req (D = \N115, Q = \req_data_o [33]).
+Adding EN signal on $procdff$1179 ($dff) from module bsg_nasti_client_req (D = \N110, Q = \req_data_o [28]).
+Adding EN signal on $procdff$1174 ($dff) from module bsg_nasti_client_req (D = \N105, Q = \req_data_o [23]).
+Adding EN signal on $procdff$1218 ($dff) from module bsg_nasti_client_req (D = 1'0, Q = \req_data_o [67]).
+Adding EN signal on $procdff$1229 ($dff) from module bsg_nasti_client_req (D = \N17, Q = \state_r [5]).
+Adding SRST signal on $auto$ff.cc:337:slice$1305 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:771$906_Y [5], Q = \state_r [5], rval = 1'0).
+Adding EN signal on $procdff$1168 ($dff) from module bsg_nasti_client_req (D = \N99, Q = \req_data_o [17]).
+Adding EN signal on $procdff$1228 ($dff) from module bsg_nasti_client_req (D = \N16, Q = \state_r [4]).
+Adding SRST signal on $auto$ff.cc:337:slice$1318 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:770$907_Y [4], Q = \state_r [4], rval = 1'0).
+Adding EN signal on $procdff$1227 ($dff) from module bsg_nasti_client_req (D = \N15, Q = \state_r [3]).
+Adding SRST signal on $auto$ff.cc:337:slice$1328 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:769$908_Y [3], Q = \state_r [3], rval = 1'0).
+Adding EN signal on $procdff$1226 ($dff) from module bsg_nasti_client_req (D = \N14, Q = \state_r [2]).
+Adding SRST signal on $auto$ff.cc:337:slice$1336 ($dffe) from module bsg_nasti_client_req (D = \state_n [2], Q = \state_r [2], rval = 1'0).
+Adding EN signal on $procdff$1224 ($dff) from module bsg_nasti_client_req (D = \N12, Q = \state_r [0]).
+Adding SRST signal on $auto$ff.cc:337:slice$1338 ($dffe) from module bsg_nasti_client_req (D = \state_n [0], Q = \state_r [0], rval = 1'1).
+Adding EN signal on $procdff$1225 ($dff) from module bsg_nasti_client_req (D = \N13, Q = \state_r [1]).
+Adding SRST signal on $auto$ff.cc:337:slice$1340 ($dffe) from module bsg_nasti_client_req (D = \state_n [1], Q = \state_r [1], rval = 1'0).
+Adding EN signal on $procdff$1223 ($dff) from module bsg_nasti_client_req (D = 1'0, Q = \req_data_o [72]).
+Adding EN signal on $procdff$1169 ($dff) from module bsg_nasti_client_req (D = \N100, Q = \req_data_o [18]).
+Adding EN signal on $procdff$1222 ($dff) from module bsg_nasti_client_req (D = 1'0, Q = \req_data_o [71]).
+Adding EN signal on $procdff$1221 ($dff) from module bsg_nasti_client_req (D = 1'0, Q = \req_data_o [70]).
+Adding EN signal on $procdff$1220 ($dff) from module bsg_nasti_client_req (D = 1'0, Q = \req_data_o [69]).
+Adding EN signal on $procdff$1219 ($dff) from module bsg_nasti_client_req (D = 1'0, Q = \req_data_o [68]).
+Adding EN signal on $procdff$1145 ($dff) from module bsg_nasti_client_req (D = \nasti_aw_data_i [0], Q = \nasti_b_data_o [0]).
+Adding EN signal on $procdff$1146 ($dff) from module bsg_nasti_client_req (D = \nasti_aw_data_i [1], Q = \nasti_b_data_o [1]).
+Adding EN signal on $procdff$1147 ($dff) from module bsg_nasti_client_req (D = \nasti_aw_data_i [2], Q = \nasti_b_data_o [2]).
+Adding EN signal on $procdff$1148 ($dff) from module bsg_nasti_client_req (D = \nasti_aw_data_i [3], Q = \nasti_b_data_o [3]).
+Adding EN signal on $procdff$1149 ($dff) from module bsg_nasti_client_req (D = \nasti_aw_data_i [4], Q = \nasti_b_data_o [4]).
+Adding EN signal on $procdff$1150 ($dff) from module bsg_nasti_client_req (D = \nasti_aw_data_i [5], Q = \nasti_b_data_o [5]).
+Adding EN signal on $procdff$1151 ($dff) from module bsg_nasti_client_req (D = \N82, Q = \req_data_o [0]).
+Adding SRST signal on $auto$ff.cc:337:slice$1354 ($dffe) from module bsg_nasti_client_req (D = $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:786$917_Y [0], Q = \req_data_o [0], rval = 1'1).
+Adding EN signal on $procdff$1152 ($dff) from module bsg_nasti_client_req (D = \N83, Q = \req_data_o [1]).
+Adding EN signal on $procdff$1153 ($dff) from module bsg_nasti_client_req (D = \N84, Q = \req_data_o [2]).
+Adding EN signal on $procdff$1154 ($dff) from module bsg_nasti_client_req (D = \N85, Q = \req_data_o [3]).
+Adding EN signal on $procdff$1155 ($dff) from module bsg_nasti_client_req (D = \N86, Q = \req_data_o [4]).
+Adding EN signal on $procdff$1156 ($dff) from module bsg_nasti_client_req (D = \N87, Q = \req_data_o [5]).
+Adding EN signal on $procdff$1157 ($dff) from module bsg_nasti_client_req (D = \N88, Q = \req_data_o [6]).
+Adding EN signal on $procdff$1158 ($dff) from module bsg_nasti_client_req (D = \N89, Q = \req_data_o [7]).
+Adding EN signal on $procdff$1159 ($dff) from module bsg_nasti_client_req (D = \N90, Q = \req_data_o [8]).
+Adding EN signal on $procdff$1160 ($dff) from module bsg_nasti_client_req (D = \N91, Q = \req_data_o [9]).
+Adding EN signal on $procdff$1161 ($dff) from module bsg_nasti_client_req (D = \N92, Q = \req_data_o [10]).
+Adding EN signal on $procdff$1162 ($dff) from module bsg_nasti_client_req (D = \N93, Q = \req_data_o [11]).
+Adding EN signal on $procdff$1163 ($dff) from module bsg_nasti_client_req (D = \N94, Q = \req_data_o [12]).
+Adding EN signal on $procdff$1164 ($dff) from module bsg_nasti_client_req (D = \N95, Q = \req_data_o [13]).
+Adding EN signal on $procdff$1165 ($dff) from module bsg_nasti_client_req (D = \N96, Q = \req_data_o [14]).
+Adding EN signal on $procdff$1166 ($dff) from module bsg_nasti_client_req (D = \N97, Q = \req_data_o [15]).
+Adding EN signal on $procdff$1167 ($dff) from module bsg_nasti_client_req (D = \N98, Q = \req_data_o [16]).
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$1347 ($dffe) from module bsg_nasti_client_req.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$1346 ($dffe) from module bsg_nasti_client_req.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$1345 ($dffe) from module bsg_nasti_client_req.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$1344 ($dffe) from module bsg_nasti_client_req.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$1342 ($dffe) from module bsg_nasti_client_req.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$1304 ($dffe) from module bsg_nasti_client_req.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$1296 ($dffe) from module bsg_nasti_client_req.
+Setting constant 0-bit at position 0 on $auto$ff.cc:337:slice$1289 ($dffe) from module bsg_nasti_client_req.
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+Removed 86 unused cells and 91 unused wires.
+<suppressed ~93 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_nasti_client_req.
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_nasti_client_req..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_nasti_client_req.
+Performed a total of 0 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_nasti_client_req'.
+Computing hashes of 209 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Computing hashes of 200 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+<suppressed ~27 debug messages>
+Removed a total of 9 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+Removed 0 unused cells and 9 unused wires.
+<suppressed ~1 debug messages>
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_nasti_client_req.
+
+3.9.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_nasti_client_req..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+3.9.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_nasti_client_req.
+Performed a total of 0 changes.
+
+3.9.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_nasti_client_req'.
+Computing hashes of 200 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Removed a total of 0 cells.
+
+3.9.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+
+3.9.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_nasti_client_req.
+
+3.9.23. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 2) from mux cell bsg_nasti_client_req.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:762$898 ($mux).
+Removed top 1 bits (of 2) from mux cell bsg_nasti_client_req.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:765$901 ($mux).
+Removed top 5 bits (of 6) from mux cell bsg_nasti_client_req.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:773$904 ($mux).
+Removed top 5 bits (of 6) from mux cell bsg_nasti_client_req.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:772$905 ($mux).
+Removed top 3 bits (of 6) from mux cell bsg_nasti_client_req.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:767$910 ($mux).
+Removed top 26 bits (of 65) from mux cell bsg_nasti_client_req.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:787$916 ($mux).
+Removed top 26 bits (of 65) from mux cell bsg_nasti_client_req.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:785$918 ($mux).
+Removed top 3 bits (of 6) from mux cell bsg_nasti_client_req.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:768$909 ($mux).
+Removed top 2 bits (of 6) from mux cell bsg_nasti_client_req.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:769$908 ($mux).
+Removed top 1 bits (of 6) from mux cell bsg_nasti_client_req.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:770$907 ($mux).
+Removed top 5 bits (of 6) from wire bsg_nasti_client_req.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:773$904_Y.
+Removed top 5 bits (of 6) from wire bsg_nasti_client_req.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:772$905_Y.
+Removed top 3 bits (of 6) from wire bsg_nasti_client_req.state_n.
+Removed top 1 bits (of 6) from wire bsg_nasti_client_req.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:770$907_Y.
+Removed top 26 bits (of 65) from wire bsg_nasti_client_req.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:787$916_Y.
+Removed top 2 bits (of 6) from wire bsg_nasti_client_req.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:769$908_Y.
+Removed top 3 bits (of 6) from wire bsg_nasti_client_req.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:768$909_Y.
+Removed top 1 bits (of 2) from wire bsg_nasti_client_req.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:762$898_Y.
+Removed top 1 bits (of 2) from wire bsg_nasti_client_req.$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:765$901_Y.
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+Removed 0 unused cells and 9 unused wires.
+<suppressed ~1 debug messages>
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module bsg_nasti_client_req:
+  created 0 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_nasti_client_req.
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_nasti_client_req'.
+Computing hashes of 200 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_nasti_client_req..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_nasti_client_req.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_nasti_client_req'.
+Computing hashes of 200 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:337:slice$1231 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [57], Q = \req_data_o [48], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1233 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [58], Q = \req_data_o [49], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1235 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [49], Q = \req_data_o [40], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1237 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [59], Q = \req_data_o [50], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1239 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [60], Q = \req_data_o [51], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1241 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [61], Q = \req_data_o [52], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1243 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [62], Q = \req_data_o [53], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1245 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [63], Q = \req_data_o [54], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1247 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [64], Q = \req_data_o [55], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1249 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [65], Q = \req_data_o [56], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1251 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [66], Q = \req_data_o [57], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1253 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [67], Q = \req_data_o [58], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1255 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [68], Q = \req_data_o [59], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1257 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [69], Q = \req_data_o [60], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1259 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [50], Q = \req_data_o [41], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1265 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [70], Q = \req_data_o [61], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1267 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [51], Q = \req_data_o [42], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1273 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [71], Q = \req_data_o [62], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1275 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [52], Q = \req_data_o [43], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1281 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [72], Q = \req_data_o [63], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1283 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [53], Q = \req_data_o [44], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1286 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [8], Q = \req_data_o [64], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1288 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [54], Q = \req_data_o [45], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1291 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [55], Q = \req_data_o [46], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1298 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [56], Q = \req_data_o [47], rval = 1'0).
+Adding SRST signal on $auto$ff.cc:337:slice$1300 ($sdffce) from module bsg_nasti_client_req (D = \nasti_w_data_i [48], Q = \req_data_o [39], rval = 1'0).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_nasti_client_req.
+
+3.15.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.15.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_nasti_client_req..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+3.15.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_nasti_client_req.
+Performed a total of 0 changes.
+
+3.15.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_nasti_client_req'.
+Computing hashes of 252 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Computing hashes of 227 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Computing hashes of 202 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+<suppressed ~150 debug messages>
+Removed a total of 50 cells.
+
+3.15.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+Removed 0 unused cells and 50 unused wires.
+<suppressed ~1 debug messages>
+
+3.15.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_nasti_client_req.
+
+3.15.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.15.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_nasti_client_req..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~24 debug messages>
+
+3.15.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_nasti_client_req.
+Performed a total of 0 changes.
+
+3.15.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_nasti_client_req'.
+Computing hashes of 202 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Removed a total of 0 cells.
+
+3.15.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+
+3.15.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_nasti_client_req.
+
+3.15.23. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_nasti_client_req.
+<suppressed ~6 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_nasti_client_req'.
+Computing hashes of 199 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Removed a total of 0 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_nasti_client_req.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_nasti_client_req'.
+Computing hashes of 199 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_nasti_client_req..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~17 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_nasti_client_req.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:787$916:
+      Old ports: A=39'000000000000000000000000000000000000000, B={ \nasti_ar_data_i [66:35] \nasti_ar_data_i [5:0] 1'0 }, Y=$auto$wreduce.cc:514:run$1376 [38:0]
+      New ports: A=38'00000000000000000000000000000000000000, B={ \nasti_ar_data_i [66:35] \nasti_ar_data_i [5:0] }, Y=$auto$wreduce.cc:514:run$1376 [38:1]
+      New connections: $auto$wreduce.cc:514:run$1376 [0] = 1'0
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:771$906:
+      Old ports: A=6'100000, B={ 5'00000 $auto$wreduce.cc:514:run$1373 [0] }, Y=$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:771$906_Y
+      New ports: A=2'10, B={ 1'0 $auto$wreduce.cc:514:run$1373 [0] }, Y={ $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:771$906_Y [5] $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:771$906_Y [0] }
+      New connections: $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:771$906_Y [4:1] = 4'0000
+  Optimizing cells in module \bsg_nasti_client_req.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:770$907:
+      Old ports: A={ \N68 1'0 \N67 2'00 }, B=$ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:771$906_Y [4:0], Y=$auto$wreduce.cc:514:run$1375 [4:0]
+      New ports: A={ \N68 \N67 1'0 }, B={ 2'00 $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:771$906_Y [0] }, Y={ $auto$wreduce.cc:514:run$1375 [4] $auto$wreduce.cc:514:run$1375 [2] $auto$wreduce.cc:514:run$1375 [0] }
+      New connections: { $auto$wreduce.cc:514:run$1375 [3] $auto$wreduce.cc:514:run$1375 [1] } = 2'00
+  Optimizing cells in module \bsg_nasti_client_req.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:769$908:
+      Old ports: A=4'1000, B=$auto$wreduce.cc:514:run$1375 [3:0], Y=$auto$wreduce.cc:514:run$1377 [3:0]
+      New ports: A=3'100, B={ 1'0 $auto$wreduce.cc:514:run$1375 [2] $auto$wreduce.cc:514:run$1375 [0] }, Y={ $auto$wreduce.cc:514:run$1377 [3:2] $auto$wreduce.cc:514:run$1377 [0] }
+      New connections: $auto$wreduce.cc:514:run$1377 [1] = 1'0
+  Optimizing cells in module \bsg_nasti_client_req.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/bsg_nasti_client_req.v:768$909:
+      Old ports: A=3'001, B=$auto$wreduce.cc:514:run$1377 [2:0], Y=$auto$wreduce.cc:514:run$1378 [2:0]
+      New ports: A=2'01, B={ $auto$wreduce.cc:514:run$1377 [2] $auto$wreduce.cc:514:run$1377 [0] }, Y={ $auto$wreduce.cc:514:run$1378 [2] $auto$wreduce.cc:514:run$1378 [0] }
+      New connections: $auto$wreduce.cc:514:run$1378 [1] = 1'0
+  Optimizing cells in module \bsg_nasti_client_req.
+Performed a total of 5 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_nasti_client_req'.
+Computing hashes of 199 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:337:slice$1319 ($sdffce) from module bsg_nasti_client_req (D = \N68, Q = \state_r [4], rval = 1'0).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_nasti_client_req.
+
+3.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_nasti_client_req..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~17 debug messages>
+
+3.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_nasti_client_req.
+    New input vector for $reduce_or cell $auto$opt_dff.cc:277:combine_resets$1513: { \N40 \N35 \N29 \N23 \reset_i }
+  Optimizing cells in module \bsg_nasti_client_req.
+Performed a total of 1 changes.
+
+3.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_nasti_client_req'.
+Computing hashes of 200 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Removed a total of 0 cells.
+
+3.20.14. Executing OPT_SHARE pass.
+
+3.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:337:slice$1341 ($sdffce) from module bsg_nasti_client_req (D = \N72, Q = \state_r [1], rval = 1'0).
+
+3.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+Removed 1 unused cells and 1 unused wires.
+<suppressed ~2 debug messages>
+
+3.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_nasti_client_req.
+
+3.20.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_nasti_client_req..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~17 debug messages>
+
+3.20.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_nasti_client_req.
+Performed a total of 0 changes.
+
+3.20.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_nasti_client_req'.
+Computing hashes of 200 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Removed a total of 0 cells.
+
+3.20.22. Executing OPT_SHARE pass.
+
+3.20.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+
+3.20.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_nasti_client_req.
+
+3.20.26. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $sdffce.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $and.
+No more expansions possible.
+<suppressed ~277 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_nasti_client_req.
+<suppressed ~2 debug messages>
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_nasti_client_req'.
+Computing hashes of 355 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Computing hashes of 350 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Computing hashes of 349 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+<suppressed ~18 debug messages>
+Removed a total of 6 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+Removed 30 unused cells and 10 unused wires.
+<suppressed ~33 debug messages>
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\bsg_nasti_client_req' to `<abc-temp-dir>/input.blif'..
+
+3.23.1.1. Executed ABC.
+Extracted 242 gates and 372 wires to a netlist network with 128 inputs and 57 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        2
+ABC RESULTS:            ANDNOT cells:       59
+ABC RESULTS:               MUX cells:       77
+ABC RESULTS:              NAND cells:        2
+ABC RESULTS:               NOR cells:        8
+ABC RESULTS:               NOT cells:        8
+ABC RESULTS:                OR cells:       46
+ABC RESULTS:             ORNOT cells:       17
+ABC RESULTS:        internal signals:      187
+ABC RESULTS:           input signals:      128
+ABC RESULTS:          output signals:       57
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_nasti_client_req.
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_nasti_client_req'.
+Computing hashes of 296 cells of `\bsg_nasti_client_req'.
+Finding duplicate cells in `\bsg_nasti_client_req'.
+Removed a total of 0 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+Removed 0 unused cells and 340 unused wires.
+<suppressed ~144 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `bsg_nasti_client_req'. Setting top module to bsg_nasti_client_req.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \bsg_nasti_client_req
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \bsg_nasti_client_req
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== bsg_nasti_client_req ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      276 wires
+      566 wire bits
+      108 public wires
+      398 public wire bits
+       17 ports
+      300 port bits
+      296 cells
+       59   $_ANDNOT_
+        2   $_AND_
+       44   $_DFFE_PP_
+       77   $_MUX_
+        2   $_NAND_
+        8   $_NOR_
+        8   $_NOT_
+       17   $_ORNOT_
+       46   $_OR_
+        5   $_SDFFCE_PP0N_
+       26   $_SDFFCE_PP0P_
+        1   $_SDFFCE_PP1N_
+        1   $_SDFFCE_PP1P_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module bsg_nasti_client_req...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\bsg_nasti_client_req':
+  mapped 77 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\bsg_nasti_client_req' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 329 gates and 556 wires to a netlist network with 225 inputs and 81 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.07 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.13 sec
+ABC: Memory =   11.38 MB. Time =     0.13 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:        2
+ABC RESULTS:           AND3_X1 cells:        1
+ABC RESULTS:           AND4_X1 cells:        2
+ABC RESULTS:         AOI211_X1 cells:        1
+ABC RESULTS:          AOI21_X1 cells:        3
+ABC RESULTS:         AOI222_X1 cells:       26
+ABC RESULTS:          AOI22_X1 cells:       24
+ABC RESULTS:            INV_X1 cells:       61
+ABC RESULTS:           MUX2_X1 cells:        6
+ABC RESULTS:          NAND2_X1 cells:       39
+ABC RESULTS:          NAND3_X1 cells:        4
+ABC RESULTS:          NAND4_X1 cells:        2
+ABC RESULTS:           NOR2_X1 cells:        3
+ABC RESULTS:           NOR3_X1 cells:        6
+ABC RESULTS:           NOR4_X1 cells:        5
+ABC RESULTS:          OAI21_X1 cells:       56
+ABC RESULTS:          OAI22_X1 cells:        4
+ABC RESULTS:          OAI33_X1 cells:        2
+ABC RESULTS:            OR2_X1 cells:        2
+ABC RESULTS:            OR3_X1 cells:        2
+ABC RESULTS:            OR4_X1 cells:        3
+ABC RESULTS:        internal signals:      250
+ABC RESULTS:           input signals:      225
+ABC RESULTS:          output signals:       81
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_nasti_client_req..
+Removed 0 unused cells and 600 unused wires.
+<suppressed ~93 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\bsg_nasti_client_req'.
+
+11. Printing statistics.
+
+=== bsg_nasti_client_req ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      360        - wires
+      643        - wire bits
+       23        - public wires
+      306        - public wire bits
+       17        - ports
+      300        - port bits
+      341  627.228 cells
+        2    2.128   AND2_X1
+        1     1.33   AND3_X1
+        2    3.192   AND4_X1
+        1     1.33   AOI211_X1
+        3    3.192   AOI21_X1
+       26   55.328   AOI222_X1
+       24    31.92   AOI22_X1
+       77  348.194   DFF_X1
+       61   32.452   INV_X1
+       10     5.32   LOGIC0_X1
+        6   11.172   MUX2_X1
+       39   31.122   NAND2_X1
+        4    4.256   NAND3_X1
+        2     2.66   NAND4_X1
+        3    2.394   NOR2_X1
+        6    6.384   NOR3_X1
+        5     6.65   NOR4_X1
+       56   59.584   OAI21_X1
+        4     5.32   OAI22_X1
+        2    3.724   OAI33_X1
+        2    2.128   OR2_X1
+        2     2.66   OR3_X1
+        3    4.788   OR4_X1
+
+   Chip area for module '\bsg_nasti_client_req': 627.228000
+     of which used for sequential elements: 348.194000 (55.51%)
+
+Warnings: 2 unique messages, 2 total
+End of script. Logfile hash: f8b2c88e25, CPU: user 0.34s system 0.00s, MEM: 38.95 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 59% 2x abc (0 sec), 6% 2x stat (0 sec), ...

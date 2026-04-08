@@ -1,0 +1,1295 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/bp_quad/bsg_dff_en_width_p78/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v' to AST representation.
+Generating RTLIL representation for module `\bsg_dff_en_width_p78'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \bsg_dff_en_width_p78
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \bsg_dff_en_width_p78
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~78 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:651$784'.
+     1/1: $0\data_o_0_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:644$783'.
+     1/1: $0\data_o_1_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:637$782'.
+     1/1: $0\data_o_2_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:630$781'.
+     1/1: $0\data_o_3_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:623$780'.
+     1/1: $0\data_o_4_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:616$779'.
+     1/1: $0\data_o_5_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:609$778'.
+     1/1: $0\data_o_6_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:602$777'.
+     1/1: $0\data_o_7_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:595$776'.
+     1/1: $0\data_o_8_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:588$775'.
+     1/1: $0\data_o_9_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:581$774'.
+     1/1: $0\data_o_10_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:574$773'.
+     1/1: $0\data_o_11_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:567$772'.
+     1/1: $0\data_o_12_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:560$771'.
+     1/1: $0\data_o_13_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:553$770'.
+     1/1: $0\data_o_14_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:546$769'.
+     1/1: $0\data_o_15_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:539$768'.
+     1/1: $0\data_o_16_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:532$767'.
+     1/1: $0\data_o_17_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:525$766'.
+     1/1: $0\data_o_18_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:518$765'.
+     1/1: $0\data_o_19_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:511$764'.
+     1/1: $0\data_o_20_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:504$763'.
+     1/1: $0\data_o_21_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:497$762'.
+     1/1: $0\data_o_22_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:490$761'.
+     1/1: $0\data_o_23_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:483$760'.
+     1/1: $0\data_o_24_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:476$759'.
+     1/1: $0\data_o_25_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:469$758'.
+     1/1: $0\data_o_26_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:462$757'.
+     1/1: $0\data_o_27_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:455$756'.
+     1/1: $0\data_o_28_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:448$755'.
+     1/1: $0\data_o_29_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:441$754'.
+     1/1: $0\data_o_30_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:434$753'.
+     1/1: $0\data_o_31_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:427$752'.
+     1/1: $0\data_o_32_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:420$751'.
+     1/1: $0\data_o_33_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:413$750'.
+     1/1: $0\data_o_34_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:406$749'.
+     1/1: $0\data_o_35_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:399$748'.
+     1/1: $0\data_o_36_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:392$747'.
+     1/1: $0\data_o_37_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:385$746'.
+     1/1: $0\data_o_38_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:378$745'.
+     1/1: $0\data_o_39_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:371$744'.
+     1/1: $0\data_o_40_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:364$743'.
+     1/1: $0\data_o_41_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:357$742'.
+     1/1: $0\data_o_42_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:350$741'.
+     1/1: $0\data_o_43_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:343$740'.
+     1/1: $0\data_o_44_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:336$739'.
+     1/1: $0\data_o_45_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:329$738'.
+     1/1: $0\data_o_46_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:322$737'.
+     1/1: $0\data_o_47_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:315$736'.
+     1/1: $0\data_o_48_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:308$735'.
+     1/1: $0\data_o_49_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:301$734'.
+     1/1: $0\data_o_50_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:294$733'.
+     1/1: $0\data_o_51_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:287$732'.
+     1/1: $0\data_o_52_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:280$731'.
+     1/1: $0\data_o_53_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:273$730'.
+     1/1: $0\data_o_54_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:266$729'.
+     1/1: $0\data_o_55_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:259$728'.
+     1/1: $0\data_o_56_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:252$727'.
+     1/1: $0\data_o_57_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:245$726'.
+     1/1: $0\data_o_58_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:238$725'.
+     1/1: $0\data_o_59_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:231$724'.
+     1/1: $0\data_o_60_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:224$723'.
+     1/1: $0\data_o_61_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:217$722'.
+     1/1: $0\data_o_62_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:210$721'.
+     1/1: $0\data_o_63_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:203$720'.
+     1/1: $0\data_o_64_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:196$719'.
+     1/1: $0\data_o_65_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:189$718'.
+     1/1: $0\data_o_66_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:182$717'.
+     1/1: $0\data_o_67_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:175$716'.
+     1/1: $0\data_o_68_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:168$715'.
+     1/1: $0\data_o_69_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:161$714'.
+     1/1: $0\data_o_70_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:154$713'.
+     1/1: $0\data_o_71_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:147$712'.
+     1/1: $0\data_o_72_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:140$711'.
+     1/1: $0\data_o_73_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:133$710'.
+     1/1: $0\data_o_74_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:126$709'.
+     1/1: $0\data_o_75_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:119$708'.
+     1/1: $0\data_o_76_sv2v_reg[0:0]
+Creating decoders for process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:112$707'.
+     1/1: $0\data_o_77_sv2v_reg[0:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_0_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:651$784'.
+  created $dff cell `$procdff$941' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_1_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:644$783'.
+  created $dff cell `$procdff$942' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_2_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:637$782'.
+  created $dff cell `$procdff$943' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_3_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:630$781'.
+  created $dff cell `$procdff$944' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_4_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:623$780'.
+  created $dff cell `$procdff$945' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_5_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:616$779'.
+  created $dff cell `$procdff$946' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_6_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:609$778'.
+  created $dff cell `$procdff$947' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_7_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:602$777'.
+  created $dff cell `$procdff$948' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_8_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:595$776'.
+  created $dff cell `$procdff$949' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_9_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:588$775'.
+  created $dff cell `$procdff$950' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_10_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:581$774'.
+  created $dff cell `$procdff$951' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_11_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:574$773'.
+  created $dff cell `$procdff$952' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_12_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:567$772'.
+  created $dff cell `$procdff$953' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_13_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:560$771'.
+  created $dff cell `$procdff$954' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_14_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:553$770'.
+  created $dff cell `$procdff$955' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_15_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:546$769'.
+  created $dff cell `$procdff$956' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_16_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:539$768'.
+  created $dff cell `$procdff$957' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_17_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:532$767'.
+  created $dff cell `$procdff$958' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_18_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:525$766'.
+  created $dff cell `$procdff$959' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_19_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:518$765'.
+  created $dff cell `$procdff$960' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_20_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:511$764'.
+  created $dff cell `$procdff$961' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_21_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:504$763'.
+  created $dff cell `$procdff$962' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_22_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:497$762'.
+  created $dff cell `$procdff$963' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_23_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:490$761'.
+  created $dff cell `$procdff$964' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_24_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:483$760'.
+  created $dff cell `$procdff$965' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_25_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:476$759'.
+  created $dff cell `$procdff$966' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_26_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:469$758'.
+  created $dff cell `$procdff$967' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_27_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:462$757'.
+  created $dff cell `$procdff$968' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_28_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:455$756'.
+  created $dff cell `$procdff$969' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_29_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:448$755'.
+  created $dff cell `$procdff$970' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_30_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:441$754'.
+  created $dff cell `$procdff$971' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_31_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:434$753'.
+  created $dff cell `$procdff$972' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_32_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:427$752'.
+  created $dff cell `$procdff$973' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_33_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:420$751'.
+  created $dff cell `$procdff$974' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_34_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:413$750'.
+  created $dff cell `$procdff$975' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_35_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:406$749'.
+  created $dff cell `$procdff$976' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_36_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:399$748'.
+  created $dff cell `$procdff$977' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_37_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:392$747'.
+  created $dff cell `$procdff$978' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_38_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:385$746'.
+  created $dff cell `$procdff$979' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_39_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:378$745'.
+  created $dff cell `$procdff$980' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_40_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:371$744'.
+  created $dff cell `$procdff$981' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_41_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:364$743'.
+  created $dff cell `$procdff$982' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_42_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:357$742'.
+  created $dff cell `$procdff$983' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_43_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:350$741'.
+  created $dff cell `$procdff$984' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_44_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:343$740'.
+  created $dff cell `$procdff$985' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_45_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:336$739'.
+  created $dff cell `$procdff$986' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_46_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:329$738'.
+  created $dff cell `$procdff$987' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_47_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:322$737'.
+  created $dff cell `$procdff$988' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_48_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:315$736'.
+  created $dff cell `$procdff$989' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_49_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:308$735'.
+  created $dff cell `$procdff$990' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_50_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:301$734'.
+  created $dff cell `$procdff$991' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_51_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:294$733'.
+  created $dff cell `$procdff$992' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_52_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:287$732'.
+  created $dff cell `$procdff$993' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_53_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:280$731'.
+  created $dff cell `$procdff$994' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_54_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:273$730'.
+  created $dff cell `$procdff$995' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_55_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:266$729'.
+  created $dff cell `$procdff$996' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_56_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:259$728'.
+  created $dff cell `$procdff$997' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_57_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:252$727'.
+  created $dff cell `$procdff$998' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_58_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:245$726'.
+  created $dff cell `$procdff$999' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_59_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:238$725'.
+  created $dff cell `$procdff$1000' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_60_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:231$724'.
+  created $dff cell `$procdff$1001' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_61_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:224$723'.
+  created $dff cell `$procdff$1002' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_62_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:217$722'.
+  created $dff cell `$procdff$1003' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_63_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:210$721'.
+  created $dff cell `$procdff$1004' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_64_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:203$720'.
+  created $dff cell `$procdff$1005' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_65_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:196$719'.
+  created $dff cell `$procdff$1006' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_66_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:189$718'.
+  created $dff cell `$procdff$1007' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_67_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:182$717'.
+  created $dff cell `$procdff$1008' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_68_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:175$716'.
+  created $dff cell `$procdff$1009' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_69_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:168$715'.
+  created $dff cell `$procdff$1010' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_70_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:161$714'.
+  created $dff cell `$procdff$1011' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_71_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:154$713'.
+  created $dff cell `$procdff$1012' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_72_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:147$712'.
+  created $dff cell `$procdff$1013' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_73_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:140$711'.
+  created $dff cell `$procdff$1014' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_74_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:133$710'.
+  created $dff cell `$procdff$1015' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_75_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:126$709'.
+  created $dff cell `$procdff$1016' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_76_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:119$708'.
+  created $dff cell `$procdff$1017' with positive edge clock.
+Creating register for signal `\bsg_dff_en_width_p78.\data_o_77_sv2v_reg' using process `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:112$707'.
+  created $dff cell `$procdff$1018' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:651$784'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:651$784'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:644$783'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:644$783'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:637$782'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:637$782'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:630$781'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:630$781'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:623$780'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:623$780'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:616$779'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:616$779'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:609$778'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:609$778'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:602$777'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:602$777'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:595$776'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:595$776'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:588$775'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:588$775'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:581$774'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:581$774'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:574$773'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:574$773'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:567$772'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:567$772'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:560$771'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:560$771'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:553$770'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:553$770'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:546$769'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:546$769'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:539$768'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:539$768'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:532$767'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:532$767'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:525$766'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:525$766'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:518$765'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:518$765'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:511$764'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:511$764'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:504$763'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:504$763'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:497$762'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:497$762'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:490$761'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:490$761'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:483$760'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:483$760'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:476$759'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:476$759'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:469$758'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:469$758'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:462$757'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:462$757'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:455$756'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:455$756'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:448$755'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:448$755'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:441$754'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:441$754'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:434$753'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:434$753'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:427$752'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:427$752'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:420$751'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:420$751'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:413$750'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:413$750'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:406$749'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:406$749'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:399$748'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:399$748'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:392$747'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:392$747'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:385$746'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:385$746'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:378$745'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:378$745'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:371$744'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:371$744'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:364$743'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:364$743'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:357$742'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:357$742'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:350$741'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:350$741'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:343$740'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:343$740'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:336$739'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:336$739'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:329$738'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:329$738'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:322$737'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:322$737'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:315$736'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:315$736'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:308$735'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:308$735'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:301$734'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:301$734'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:294$733'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:294$733'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:287$732'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:287$732'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:280$731'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:280$731'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:273$730'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:273$730'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:266$729'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:266$729'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:259$728'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:259$728'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:252$727'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:252$727'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:245$726'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:245$726'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:238$725'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:238$725'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:231$724'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:231$724'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:224$723'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:224$723'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:217$722'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:217$722'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:210$721'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:210$721'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:203$720'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:203$720'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:196$719'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:196$719'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:189$718'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:189$718'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:182$717'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:182$717'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:175$716'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:175$716'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:168$715'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:168$715'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:161$714'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:161$714'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:154$713'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:154$713'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:147$712'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:147$712'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:140$711'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:140$711'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:133$710'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:133$710'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:126$709'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:126$709'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:119$708'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:119$708'.
+Found and cleaned up 1 empty switch in `\bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:112$707'.
+Removing empty process `bsg_dff_en_width_p78.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/nangate45/bp_quad/bsg_dff_en_width_p78.v:112$707'.
+Cleaned up 78 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_en_width_p78.
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_en_width_p78.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_en_width_p78..
+Removed 0 unused cells and 156 unused wires.
+<suppressed ~1 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module bsg_dff_en_width_p78...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_en_width_p78.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_en_width_p78'.
+Computing hashes of 156 cells of `\bsg_dff_en_width_p78'.
+Finding duplicate cells in `\bsg_dff_en_width_p78'.
+Removed a total of 0 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_dff_en_width_p78..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~156 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_dff_en_width_p78.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_en_width_p78'.
+Computing hashes of 156 cells of `\bsg_dff_en_width_p78'.
+Finding duplicate cells in `\bsg_dff_en_width_p78'.
+Removed a total of 0 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_en_width_p78..
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_en_width_p78.
+
+3.7.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_en_width_p78..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_en_width_p78.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_en_width_p78'.
+Computing hashes of 156 cells of `\bsg_dff_en_width_p78'.
+Finding duplicate cells in `\bsg_dff_en_width_p78'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_dff_en_width_p78..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~156 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_dff_en_width_p78.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_en_width_p78'.
+Computing hashes of 156 cells of `\bsg_dff_en_width_p78'.
+Finding duplicate cells in `\bsg_dff_en_width_p78'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$941 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [0], Q = \data_o_0_sv2v_reg).
+Adding EN signal on $procdff$942 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [1], Q = \data_o_1_sv2v_reg).
+Adding EN signal on $procdff$943 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [2], Q = \data_o_2_sv2v_reg).
+Adding EN signal on $procdff$944 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [3], Q = \data_o_3_sv2v_reg).
+Adding EN signal on $procdff$945 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [4], Q = \data_o_4_sv2v_reg).
+Adding EN signal on $procdff$946 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [5], Q = \data_o_5_sv2v_reg).
+Adding EN signal on $procdff$947 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [6], Q = \data_o_6_sv2v_reg).
+Adding EN signal on $procdff$948 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [7], Q = \data_o_7_sv2v_reg).
+Adding EN signal on $procdff$949 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [8], Q = \data_o_8_sv2v_reg).
+Adding EN signal on $procdff$950 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [9], Q = \data_o_9_sv2v_reg).
+Adding EN signal on $procdff$951 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [10], Q = \data_o_10_sv2v_reg).
+Adding EN signal on $procdff$952 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [11], Q = \data_o_11_sv2v_reg).
+Adding EN signal on $procdff$953 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [12], Q = \data_o_12_sv2v_reg).
+Adding EN signal on $procdff$954 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [13], Q = \data_o_13_sv2v_reg).
+Adding EN signal on $procdff$955 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [14], Q = \data_o_14_sv2v_reg).
+Adding EN signal on $procdff$956 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [15], Q = \data_o_15_sv2v_reg).
+Adding EN signal on $procdff$957 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [16], Q = \data_o_16_sv2v_reg).
+Adding EN signal on $procdff$958 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [17], Q = \data_o_17_sv2v_reg).
+Adding EN signal on $procdff$959 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [18], Q = \data_o_18_sv2v_reg).
+Adding EN signal on $procdff$960 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [19], Q = \data_o_19_sv2v_reg).
+Adding EN signal on $procdff$961 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [20], Q = \data_o_20_sv2v_reg).
+Adding EN signal on $procdff$962 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [21], Q = \data_o_21_sv2v_reg).
+Adding EN signal on $procdff$963 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [22], Q = \data_o_22_sv2v_reg).
+Adding EN signal on $procdff$964 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [23], Q = \data_o_23_sv2v_reg).
+Adding EN signal on $procdff$965 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [24], Q = \data_o_24_sv2v_reg).
+Adding EN signal on $procdff$966 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [25], Q = \data_o_25_sv2v_reg).
+Adding EN signal on $procdff$967 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [26], Q = \data_o_26_sv2v_reg).
+Adding EN signal on $procdff$968 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [27], Q = \data_o_27_sv2v_reg).
+Adding EN signal on $procdff$969 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [28], Q = \data_o_28_sv2v_reg).
+Adding EN signal on $procdff$970 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [29], Q = \data_o_29_sv2v_reg).
+Adding EN signal on $procdff$971 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [30], Q = \data_o_30_sv2v_reg).
+Adding EN signal on $procdff$972 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [31], Q = \data_o_31_sv2v_reg).
+Adding EN signal on $procdff$973 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [32], Q = \data_o_32_sv2v_reg).
+Adding EN signal on $procdff$974 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [33], Q = \data_o_33_sv2v_reg).
+Adding EN signal on $procdff$975 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [34], Q = \data_o_34_sv2v_reg).
+Adding EN signal on $procdff$976 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [35], Q = \data_o_35_sv2v_reg).
+Adding EN signal on $procdff$977 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [36], Q = \data_o_36_sv2v_reg).
+Adding EN signal on $procdff$978 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [37], Q = \data_o_37_sv2v_reg).
+Adding EN signal on $procdff$979 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [38], Q = \data_o_38_sv2v_reg).
+Adding EN signal on $procdff$980 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [39], Q = \data_o_39_sv2v_reg).
+Adding EN signal on $procdff$981 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [40], Q = \data_o_40_sv2v_reg).
+Adding EN signal on $procdff$982 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [41], Q = \data_o_41_sv2v_reg).
+Adding EN signal on $procdff$983 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [42], Q = \data_o_42_sv2v_reg).
+Adding EN signal on $procdff$984 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [43], Q = \data_o_43_sv2v_reg).
+Adding EN signal on $procdff$985 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [44], Q = \data_o_44_sv2v_reg).
+Adding EN signal on $procdff$986 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [45], Q = \data_o_45_sv2v_reg).
+Adding EN signal on $procdff$987 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [46], Q = \data_o_46_sv2v_reg).
+Adding EN signal on $procdff$988 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [47], Q = \data_o_47_sv2v_reg).
+Adding EN signal on $procdff$989 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [48], Q = \data_o_48_sv2v_reg).
+Adding EN signal on $procdff$990 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [49], Q = \data_o_49_sv2v_reg).
+Adding EN signal on $procdff$991 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [50], Q = \data_o_50_sv2v_reg).
+Adding EN signal on $procdff$992 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [51], Q = \data_o_51_sv2v_reg).
+Adding EN signal on $procdff$993 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [52], Q = \data_o_52_sv2v_reg).
+Adding EN signal on $procdff$994 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [53], Q = \data_o_53_sv2v_reg).
+Adding EN signal on $procdff$995 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [54], Q = \data_o_54_sv2v_reg).
+Adding EN signal on $procdff$996 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [55], Q = \data_o_55_sv2v_reg).
+Adding EN signal on $procdff$997 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [56], Q = \data_o_56_sv2v_reg).
+Adding EN signal on $procdff$998 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [57], Q = \data_o_57_sv2v_reg).
+Adding EN signal on $procdff$999 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [58], Q = \data_o_58_sv2v_reg).
+Adding EN signal on $procdff$1000 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [59], Q = \data_o_59_sv2v_reg).
+Adding EN signal on $procdff$1001 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [60], Q = \data_o_60_sv2v_reg).
+Adding EN signal on $procdff$1002 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [61], Q = \data_o_61_sv2v_reg).
+Adding EN signal on $procdff$1003 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [62], Q = \data_o_62_sv2v_reg).
+Adding EN signal on $procdff$1004 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [63], Q = \data_o_63_sv2v_reg).
+Adding EN signal on $procdff$1005 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [64], Q = \data_o_64_sv2v_reg).
+Adding EN signal on $procdff$1006 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [65], Q = \data_o_65_sv2v_reg).
+Adding EN signal on $procdff$1007 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [66], Q = \data_o_66_sv2v_reg).
+Adding EN signal on $procdff$1008 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [67], Q = \data_o_67_sv2v_reg).
+Adding EN signal on $procdff$1009 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [68], Q = \data_o_68_sv2v_reg).
+Adding EN signal on $procdff$1010 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [69], Q = \data_o_69_sv2v_reg).
+Adding EN signal on $procdff$1011 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [70], Q = \data_o_70_sv2v_reg).
+Adding EN signal on $procdff$1012 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [71], Q = \data_o_71_sv2v_reg).
+Adding EN signal on $procdff$1013 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [72], Q = \data_o_72_sv2v_reg).
+Adding EN signal on $procdff$1014 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [73], Q = \data_o_73_sv2v_reg).
+Adding EN signal on $procdff$1015 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [74], Q = \data_o_74_sv2v_reg).
+Adding EN signal on $procdff$1016 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [75], Q = \data_o_75_sv2v_reg).
+Adding EN signal on $procdff$1017 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [76], Q = \data_o_76_sv2v_reg).
+Adding EN signal on $procdff$1018 ($dff) from module bsg_dff_en_width_p78 (D = \data_i [77], Q = \data_o_77_sv2v_reg).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_en_width_p78..
+Removed 78 unused cells and 78 unused wires.
+<suppressed ~79 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_en_width_p78.
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_dff_en_width_p78..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_dff_en_width_p78.
+Performed a total of 0 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_en_width_p78'.
+Computing hashes of 78 cells of `\bsg_dff_en_width_p78'.
+Finding duplicate cells in `\bsg_dff_en_width_p78'.
+Removed a total of 0 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_en_width_p78..
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_en_width_p78.
+
+3.9.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_en_width_p78..
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module bsg_dff_en_width_p78:
+  created 0 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_en_width_p78.
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_en_width_p78'.
+Computing hashes of 78 cells of `\bsg_dff_en_width_p78'.
+Finding duplicate cells in `\bsg_dff_en_width_p78'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_dff_en_width_p78..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_dff_en_width_p78.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_en_width_p78'.
+Computing hashes of 78 cells of `\bsg_dff_en_width_p78'.
+Finding duplicate cells in `\bsg_dff_en_width_p78'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_en_width_p78..
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_en_width_p78.
+
+3.15.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_en_width_p78..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_en_width_p78..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_en_width_p78..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_en_width_p78.
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_en_width_p78'.
+Computing hashes of 78 cells of `\bsg_dff_en_width_p78'.
+Finding duplicate cells in `\bsg_dff_en_width_p78'.
+Removed a total of 0 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_en_width_p78..
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_en_width_p78.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_en_width_p78'.
+Computing hashes of 78 cells of `\bsg_dff_en_width_p78'.
+Finding duplicate cells in `\bsg_dff_en_width_p78'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \bsg_dff_en_width_p78..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \bsg_dff_en_width_p78.
+Performed a total of 0 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_en_width_p78'.
+Computing hashes of 78 cells of `\bsg_dff_en_width_p78'.
+Finding duplicate cells in `\bsg_dff_en_width_p78'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_en_width_p78..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_en_width_p78.
+
+3.20.10. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $dffe.
+No more expansions possible.
+<suppressed ~155 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_en_width_p78.
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_en_width_p78'.
+Computing hashes of 78 cells of `\bsg_dff_en_width_p78'.
+Finding duplicate cells in `\bsg_dff_en_width_p78'.
+Removed a total of 0 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_en_width_p78..
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\bsg_dff_en_width_p78' to `<abc-temp-dir>/input.blif'..
+Don't call ABC as there is nothing to map.
+
+3.23.1.1. Executed ABC.
+Extracted 0 gates and 0 wires to a netlist network with 0 inputs and 0 outputs.
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module bsg_dff_en_width_p78.
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\bsg_dff_en_width_p78'.
+Computing hashes of 78 cells of `\bsg_dff_en_width_p78'.
+Finding duplicate cells in `\bsg_dff_en_width_p78'.
+Removed a total of 0 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_en_width_p78..
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `bsg_dff_en_width_p78'. Setting top module to bsg_dff_en_width_p78.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \bsg_dff_en_width_p78
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \bsg_dff_en_width_p78
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== bsg_dff_en_width_p78 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       82 wires
+      236 wire bits
+       82 public wires
+      236 public wire bits
+        4 ports
+      158 port bits
+       78 cells
+       78   $_DFFE_PP_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module bsg_dff_en_width_p78...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\bsg_dff_en_width_p78':
+  mapped 78 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\bsg_dff_en_width_p78' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 78 gates and 235 wires to a netlist network with 157 inputs and 78 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.07 sec
+ABC: Memory =   11.38 MB. Time =     0.07 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           MUX2_X1 cells:       78
+ABC RESULTS:        internal signals:        0
+ABC RESULTS:           input signals:      157
+ABC RESULTS:          output signals:       78
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \bsg_dff_en_width_p78..
+Removed 0 unused cells and 313 unused wires.
+<suppressed ~79 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\bsg_dff_en_width_p78'.
+
+11. Printing statistics.
+
+=== bsg_dff_en_width_p78 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      160        - wires
+      314        - wire bits
+        4        - public wires
+      158        - public wire bits
+        4        - ports
+      158        - port bits
+      156  497.952 cells
+       78  352.716   DFF_X1
+       78  145.236   MUX2_X1
+
+   Chip area for module '\bsg_dff_en_width_p78': 497.952000
+     of which used for sequential elements: 352.716000 (70.83%)
+
+End of script. Logfile hash: f0f304504f, CPU: user 0.22s system 0.01s, MEM: 37.73 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 43% 2x abc (0 sec), 13% 2x stat (0 sec), ...

@@ -1,0 +1,1106 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/microwatt/wishbone_debug_master/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v' to AST representation.
+Generating RTLIL representation for module `\wishbone_debug_master'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \wishbone_debug_master
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \wishbone_debug_master
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:238$794 in module wishbone_debug_master.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:221$788 in module wishbone_debug_master.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:204$782 in module wishbone_debug_master.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:143$777 in module wishbone_debug_master.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:120$771 in module wishbone_debug_master.
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 25 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~5 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:238$794'.
+     1/1: $1\6094$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:238$716.$result[0:0]$799
+Creating decoders for process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:221$788'.
+     1/1: $1\6091$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:221$715.$result[1:0]$793
+Creating decoders for process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:204$782'.
+     1/1: $1\6089$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:204$714.$result[0:0]$787
+Creating decoders for process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:143$777'.
+     1/1: $1\6000$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:143$713.$result[3:0]$781
+Creating decoders for process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:120$771'.
+     1/1: $1\5977$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:120$712.$result[63:0]$776
+Creating decoders for process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:246$770'.
+Creating decoders for process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:244$769'.
+Creating decoders for process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:242$768'.
+Creating decoders for process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:172$750'.
+Creating decoders for process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:159$738'.
+Creating decoders for process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:157$737'.
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\wishbone_debug_master.\6094$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:238$711.$result' from process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:238$794'.
+No latch inferred for signal `\wishbone_debug_master.\6094$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:238$716.$result' from process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:238$794'.
+No latch inferred for signal `\wishbone_debug_master.\6094$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:238$716.b' from process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:238$794'.
+No latch inferred for signal `\wishbone_debug_master.\6094$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:238$716.s' from process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:238$794'.
+No latch inferred for signal `\wishbone_debug_master.\6091$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:221$710.$result' from process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:221$788'.
+No latch inferred for signal `\wishbone_debug_master.\6091$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:221$715.$result' from process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:221$788'.
+No latch inferred for signal `\wishbone_debug_master.\6091$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:221$715.b' from process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:221$788'.
+No latch inferred for signal `\wishbone_debug_master.\6091$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:221$715.s' from process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:221$788'.
+No latch inferred for signal `\wishbone_debug_master.\6089$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:204$709.$result' from process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:204$782'.
+No latch inferred for signal `\wishbone_debug_master.\6089$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:204$714.$result' from process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:204$782'.
+No latch inferred for signal `\wishbone_debug_master.\6089$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:204$714.b' from process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:204$782'.
+No latch inferred for signal `\wishbone_debug_master.\6089$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:204$714.s' from process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:204$782'.
+No latch inferred for signal `\wishbone_debug_master.\6000$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:143$708.$result' from process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:143$777'.
+No latch inferred for signal `\wishbone_debug_master.\6000$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:143$713.$result' from process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:143$777'.
+No latch inferred for signal `\wishbone_debug_master.\6000$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:143$713.s' from process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:143$777'.
+No latch inferred for signal `\wishbone_debug_master.\5977$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:120$707.$result' from process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:120$771'.
+No latch inferred for signal `\wishbone_debug_master.\5977$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:120$712.$result' from process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:120$771'.
+No latch inferred for signal `\wishbone_debug_master.\5977$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:120$712.b' from process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:120$771'.
+No latch inferred for signal `\wishbone_debug_master.\5977$func$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:120$712.s' from process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:120$771'.
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\wishbone_debug_master.\_58_' using process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:246$770'.
+  created $dff cell `$procdff$826' with positive edge clock.
+Creating register for signal `\wishbone_debug_master.\_57_' using process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:244$769'.
+  created $dff cell `$procdff$827' with positive edge clock.
+Creating register for signal `\wishbone_debug_master.\_56_' using process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:242$768'.
+  created $dff cell `$procdff$828' with positive edge clock.
+Creating register for signal `\wishbone_debug_master.\_35_' using process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:172$750'.
+  created $dff cell `$procdff$829' with positive edge clock.
+Creating register for signal `\wishbone_debug_master.\_23_' using process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:159$738'.
+  created $dff cell `$procdff$830' with positive edge clock.
+Creating register for signal `\wishbone_debug_master.\_22_' using process `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:157$737'.
+  created $dff cell `$procdff$831' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:238$794'.
+Removing empty process `wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:238$794'.
+Found and cleaned up 1 empty switch in `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:221$788'.
+Removing empty process `wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:221$788'.
+Found and cleaned up 1 empty switch in `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:204$782'.
+Removing empty process `wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:204$782'.
+Found and cleaned up 1 empty switch in `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:143$777'.
+Removing empty process `wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:143$777'.
+Found and cleaned up 1 empty switch in `\wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:120$771'.
+Removing empty process `wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:120$771'.
+Removing empty process `wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:246$770'.
+Removing empty process `wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:244$769'.
+Removing empty process `wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:242$768'.
+Removing empty process `wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:172$750'.
+Removing empty process `wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:159$738'.
+Removing empty process `wishbone_debug_master.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:157$737'.
+Cleaned up 5 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module wishbone_debug_master.
+<suppressed ~6 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module wishbone_debug_master.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \wishbone_debug_master..
+Removed 3 unused cells and 114 unused wires.
+<suppressed ~4 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module wishbone_debug_master...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module wishbone_debug_master.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\wishbone_debug_master'.
+Computing hashes of 56 cells of `\wishbone_debug_master'.
+Finding duplicate cells in `\wishbone_debug_master'.
+Computing hashes of 50 cells of `\wishbone_debug_master'.
+Finding duplicate cells in `\wishbone_debug_master'.
+<suppressed ~18 debug messages>
+Removed a total of 6 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \wishbone_debug_master..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~36 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \wishbone_debug_master.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\wishbone_debug_master'.
+Computing hashes of 50 cells of `\wishbone_debug_master'.
+Finding duplicate cells in `\wishbone_debug_master'.
+Removed a total of 0 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \wishbone_debug_master..
+Removed 0 unused cells and 6 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module wishbone_debug_master.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \wishbone_debug_master..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~36 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \wishbone_debug_master.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\wishbone_debug_master'.
+Computing hashes of 50 cells of `\wishbone_debug_master'.
+Finding duplicate cells in `\wishbone_debug_master'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \wishbone_debug_master..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module wishbone_debug_master.
+
+3.7.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+Found FSM state register wishbone_debug_master._57_.
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+Extracting FSM `\_57_' from module `\wishbone_debug_master'.
+  found $dff cell for state register: $procdff$827
+  root of input selection tree: \_54_
+  found reset state: 2'00 (guessed from mux tree)
+  found ctrl input: \rst
+  found ctrl input: \_25_
+  found ctrl input: \_28_
+  found ctrl input: \_40_
+  found ctrl input: \dmi_req
+  found state code: 2'00
+  found ctrl input: \wb_in.ack
+  found state code: 2'10
+  found ctrl input: \_37_
+  found state code: 2'01
+  found ctrl output: \_40_
+  found ctrl output: \_28_
+  found ctrl output: \_25_
+  ctrl inputs: { \wb_in.ack \rst \dmi_req \_37_ }
+  ctrl outputs: { \_54_ \_40_ \_28_ \_25_ }
+  transition:       2'00 4'-0-0 ->       2'00 5'00100
+  transition:       2'00 4'-0-1 ->       2'01 5'01100
+  transition:       2'00 4'-1-- ->       2'00 5'00100
+  transition:       2'10 4'-00- ->       2'00 5'00001
+  transition:       2'10 4'-01- ->       2'10 5'10001
+  transition:       2'10 4'-1-- ->       2'00 5'00001
+  transition:       2'01 4'00-- ->       2'01 5'01010
+  transition:       2'01 4'10-- ->       2'10 5'10010
+  transition:       2'01 4'-1-- ->       2'00 5'00010
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\_57_$832' from module `\wishbone_debug_master'.
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \wishbone_debug_master..
+Removed 9 unused cells and 10 unused wires.
+<suppressed ~11 debug messages>
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+Optimizing FSM `$fsm$\_57_$832' from module `\wishbone_debug_master'.
+  Removing unused output signal \_54_ [0].
+  Removing unused output signal \_54_ [1].
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+Recoding FSM `$fsm$\_57_$832' from module `\wishbone_debug_master' using `auto' encoding:
+  mapping auto encoding to `one-hot` for this FSM.
+  00 -> --1
+  10 -> -1-
+  01 -> 1--
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+FSM `$fsm$\_57_$832' from module `wishbone_debug_master':
+-------------------------------------
+
+  Information on FSM $fsm$\_57_$832 (\_57_):
+
+  Number of input signals:    4
+  Number of output signals:   3
+  Number of state bits:       3
+
+  Input signals:
+    0: \_37_
+    1: \dmi_req
+    2: \rst
+    3: \wb_in.ack
+
+  Output signals:
+    0: \_25_
+    1: \_28_
+    2: \_40_
+
+  State encoding:
+    0:      3'--1  <RESET STATE>
+    1:      3'-1-
+    2:      3'1--
+
+  Transition Table (state_in, ctrl_in, state_out, ctrl_out):
+      0:     0 4'-0-0   ->     0 3'100
+      1:     0 4'-1--   ->     0 3'100
+      2:     0 4'-0-1   ->     2 3'100
+      3:     1 4'-00-   ->     0 3'001
+      4:     1 4'-1--   ->     0 3'001
+      5:     1 4'-01-   ->     1 3'001
+      6:     2 4'-1--   ->     0 3'010
+      7:     2 4'10--   ->     1 3'010
+      8:     2 4'00--   ->     2 3'010
+
+-------------------------------------
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+Mapping FSM `$fsm$\_57_$832' from module `\wishbone_debug_master'.
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module wishbone_debug_master.
+<suppressed ~4 debug messages>
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\wishbone_debug_master'.
+Computing hashes of 57 cells of `\wishbone_debug_master'.
+Finding duplicate cells in `\wishbone_debug_master'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \wishbone_debug_master..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~30 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \wishbone_debug_master.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\wishbone_debug_master'.
+Computing hashes of 57 cells of `\wishbone_debug_master'.
+Finding duplicate cells in `\wishbone_debug_master'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$831 ($dff) from module wishbone_debug_master (D = \_18_, Q = \_22_, rval = 64'0000000000000000000000000000000000000000000000000000000000000000).
+Adding EN signal on $auto$ff.cc:337:slice$870 ($sdff) from module wishbone_debug_master (D = \_18_, Q = \_22_).
+Adding SRST signal on $procdff$826 ($dff) from module wishbone_debug_master (D = \_52_, Q = \_58_, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$874 ($sdff) from module wishbone_debug_master (D = \_52_, Q = \_58_).
+Adding EN signal on $procdff$829 ($dff) from module wishbone_debug_master (D = \wb_in.dat, Q = \_35_).
+Adding SRST signal on $procdff$828 ($dff) from module wishbone_debug_master (D = \_50_, Q = \_56_, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$883 ($sdff) from module wishbone_debug_master (D = \_50_, Q = \_56_).
+Adding SRST signal on $procdff$830 ($dff) from module wishbone_debug_master (D = \_19_, Q = \_23_, rval = 11'00000000000).
+Adding EN signal on $auto$ff.cc:337:slice$893 ($sdff) from module wishbone_debug_master (D = \dmi_din [10:0], Q = \_23_).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \wishbone_debug_master..
+Removed 9 unused cells and 16 unused wires.
+<suppressed ~10 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module wishbone_debug_master.
+<suppressed ~3 debug messages>
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \wishbone_debug_master..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~19 debug messages>
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \wishbone_debug_master.
+    New ctrl vector for $pmux cell $procmux$801: \_57_ [2:1]
+    New ctrl vector for $pmux cell $procmux$811: { \_57_ [0] \_57_ [2] }
+  Optimizing cells in module \wishbone_debug_master.
+Performed a total of 2 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\wishbone_debug_master'.
+Computing hashes of 59 cells of `\wishbone_debug_master'.
+Finding duplicate cells in `\wishbone_debug_master'.
+Removed a total of 0 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \wishbone_debug_master..
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module wishbone_debug_master.
+
+3.9.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \wishbone_debug_master..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~19 debug messages>
+
+3.9.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \wishbone_debug_master.
+Performed a total of 0 changes.
+
+3.9.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\wishbone_debug_master'.
+Computing hashes of 59 cells of `\wishbone_debug_master'.
+Finding duplicate cells in `\wishbone_debug_master'.
+Removed a total of 0 cells.
+
+3.9.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \wishbone_debug_master..
+
+3.9.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module wishbone_debug_master.
+
+3.9.23. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 2) from port B of cell wishbone_debug_master.$auto$opt_dff.cc:235:make_patterns_logic$879 ($ne).
+Removed top 1 bits (of 2) from port B of cell wishbone_debug_master.$auto$fsm_map.cc:77:implement_pattern_cache$862 ($eq).
+Removed top 1 bits (of 2) from port B of cell wishbone_debug_master.$auto$fsm_map.cc:77:implement_pattern_cache$853 ($eq).
+Removed top 1 bits (of 2) from port B of cell wishbone_debug_master.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:122$721 ($eq).
+Removed top 60 bits (of 64) from port B of cell wishbone_debug_master.$add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:144$724 ($add).
+Removed top 1 bits (of 2) from port B of cell wishbone_debug_master.$ne$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:161$739 ($ne).
+Removed top 1 bits (of 2) from port B of cell wishbone_debug_master.$eq$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:174$751 ($eq).
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \wishbone_debug_master..
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module wishbone_debug_master:
+  creating $macc model for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:144$724 ($add).
+  creating $alu model for $macc $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:144$724.
+  creating $alu cell for $add$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/wishbone_debug_master.v:144$724: $auto$alumacc.cc:512:replace_alu$901
+  created 1 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module wishbone_debug_master.
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\wishbone_debug_master'.
+Computing hashes of 59 cells of `\wishbone_debug_master'.
+Finding duplicate cells in `\wishbone_debug_master'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \wishbone_debug_master..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~19 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \wishbone_debug_master.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\wishbone_debug_master'.
+Computing hashes of 59 cells of `\wishbone_debug_master'.
+Finding duplicate cells in `\wishbone_debug_master'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \wishbone_debug_master..
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module wishbone_debug_master.
+
+3.15.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \wishbone_debug_master..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \wishbone_debug_master..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \wishbone_debug_master..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module wishbone_debug_master.
+<suppressed ~9 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\wishbone_debug_master'.
+Computing hashes of 53 cells of `\wishbone_debug_master'.
+Finding duplicate cells in `\wishbone_debug_master'.
+Removed a total of 0 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \wishbone_debug_master..
+Removed 0 unused cells and 5 unused wires.
+<suppressed ~1 debug messages>
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module wishbone_debug_master.
+<suppressed ~1 debug messages>
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\wishbone_debug_master'.
+Computing hashes of 53 cells of `\wishbone_debug_master'.
+Finding duplicate cells in `\wishbone_debug_master'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \wishbone_debug_master..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~8 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \wishbone_debug_master.
+Performed a total of 0 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\wishbone_debug_master'.
+Computing hashes of 53 cells of `\wishbone_debug_master'.
+Finding duplicate cells in `\wishbone_debug_master'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \wishbone_debug_master..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module wishbone_debug_master.
+
+3.20.10. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using template $paramod$c2e415ef15bc3ccd2723772353a6b450d3d76206\_90_pmux for cells of type $pmux.
+Using template $paramod$998cf7bc9d7210191f713bc4d6d4662cd93b2388\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $sdffe.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $dff.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $or.
+Using template $paramod$b76f0c7d813c9b9e201e1c450cfd00106058a636\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000001000000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000001000000 for cells of type $lcu.
+Using extmapper simplemap for cells of type $xor.
+No more expansions possible.
+<suppressed ~746 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module wishbone_debug_master.
+<suppressed ~702 debug messages>
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\wishbone_debug_master'.
+Computing hashes of 825 cells of `\wishbone_debug_master'.
+Finding duplicate cells in `\wishbone_debug_master'.
+Computing hashes of 821 cells of `\wishbone_debug_master'.
+Finding duplicate cells in `\wishbone_debug_master'.
+Computing hashes of 819 cells of `\wishbone_debug_master'.
+Finding duplicate cells in `\wishbone_debug_master'.
+<suppressed ~18 debug messages>
+Removed a total of 6 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \wishbone_debug_master..
+Removed 70 unused cells and 533 unused wires.
+<suppressed ~71 debug messages>
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\wishbone_debug_master' to `<abc-temp-dir>/input.blif'..
+
+3.23.1.1. Executed ABC.
+Extracted 605 gates and 820 wires to a netlist network with 214 inputs and 139 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       68
+ABC RESULTS:            ANDNOT cells:      211
+ABC RESULTS:               MUX cells:       64
+ABC RESULTS:              NAND cells:       32
+ABC RESULTS:               NOR cells:       15
+ABC RESULTS:               NOT cells:       19
+ABC RESULTS:                OR cells:       48
+ABC RESULTS:             ORNOT cells:       69
+ABC RESULTS:              XNOR cells:        5
+ABC RESULTS:               XOR cells:       62
+ABC RESULTS:        internal signals:      467
+ABC RESULTS:           input signals:      214
+ABC RESULTS:          output signals:      139
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module wishbone_debug_master.
+<suppressed ~64 debug messages>
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\wishbone_debug_master'.
+Computing hashes of 737 cells of `\wishbone_debug_master'.
+Finding duplicate cells in `\wishbone_debug_master'.
+Removed a total of 0 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \wishbone_debug_master..
+Removed 0 unused cells and 483 unused wires.
+<suppressed ~1 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `wishbone_debug_master'. Setting top module to wishbone_debug_master.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \wishbone_debug_master
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \wishbone_debug_master
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== wishbone_debug_master ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      502 wires
+     1401 wire bits
+       41 public wires
+      940 public wire bits
+       17 ports
+      305 port bits
+      737 cells
+      211   $_ANDNOT_
+       68   $_AND_
+       64   $_DFFE_PP_
+        3   $_DFF_P_
+       64   $_MUX_
+       32   $_NAND_
+       15   $_NOR_
+       19   $_NOT_
+       69   $_ORNOT_
+       48   $_OR_
+       77   $_SDFFE_PP0P_
+        5   $_XNOR_
+       62   $_XOR_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module wishbone_debug_master...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\wishbone_debug_master':
+  mapped 144 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\wishbone_debug_master' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 811 gates and 1109 wires to a netlist network with 297 inputs and 209 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.08 sec
+ABC: Memory =   11.38 MB. Time =     0.08 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:        9
+ABC RESULTS:           AND3_X1 cells:        6
+ABC RESULTS:           AND4_X1 cells:        8
+ABC RESULTS:         AOI211_X1 cells:       24
+ABC RESULTS:          AOI21_X1 cells:       90
+ABC RESULTS:         AOI221_X1 cells:        3
+ABC RESULTS:         AOI222_X1 cells:       19
+ABC RESULTS:          AOI22_X1 cells:       64
+ABC RESULTS:            INV_X1 cells:       99
+ABC RESULTS:           MUX2_X1 cells:       64
+ABC RESULTS:          NAND2_X1 cells:       43
+ABC RESULTS:          NAND3_X1 cells:       11
+ABC RESULTS:          NAND4_X1 cells:        8
+ABC RESULTS:           NOR2_X1 cells:       79
+ABC RESULTS:           NOR3_X1 cells:       14
+ABC RESULTS:           NOR4_X1 cells:        6
+ABC RESULTS:         OAI211_X1 cells:        7
+ABC RESULTS:          OAI21_X1 cells:       32
+ABC RESULTS:          OAI33_X1 cells:        1
+ABC RESULTS:            OR2_X1 cells:        5
+ABC RESULTS:            OR3_X1 cells:        6
+ABC RESULTS:            OR4_X1 cells:        1
+ABC RESULTS:          XNOR2_X1 cells:       24
+ABC RESULTS:           XOR2_X1 cells:       13
+ABC RESULTS:        internal signals:      603
+ABC RESULTS:           input signals:      297
+ABC RESULTS:          output signals:      209
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \wishbone_debug_master..
+Removed 0 unused cells and 1589 unused wires.
+<suppressed ~425 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\wishbone_debug_master'.
+
+11. Printing statistics.
+
+=== wishbone_debug_master ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      837        - wires
+     1125        - wire bits
+      123        - public wires
+      411        - public wire bits
+       17        - ports
+      305        - port bits
+      780 1.37E+03 cells
+        9    9.576   AND2_X1
+        6     7.98   AND3_X1
+        8   12.768   AND4_X1
+       24    31.92   AOI211_X1
+       90    95.76   AOI21_X1
+        3    4.788   AOI221_X1
+       19   40.432   AOI222_X1
+       64    85.12   AOI22_X1
+      144  651.168   DFF_X1
+       99   52.668   INV_X1
+       64  119.168   MUX2_X1
+       43   34.314   NAND2_X1
+       11   11.704   NAND3_X1
+        8    10.64   NAND4_X1
+       79   63.042   NOR2_X1
+       14   14.896   NOR3_X1
+        6     7.98   NOR4_X1
+        7     9.31   OAI211_X1
+       32   34.048   OAI21_X1
+        1    1.862   OAI33_X1
+        5     5.32   OR2_X1
+        6     7.98   OR3_X1
+        1    1.596   OR4_X1
+       24   38.304   XNOR2_X1
+       13   20.748   XOR2_X1
+
+   Chip area for module '\wishbone_debug_master': 1373.092000
+     of which used for sequential elements: 651.168000 (47.42%)
+
+End of script. Logfile hash: e36f3ea7a1, CPU: user 0.37s system 0.02s, MEM: 39.67 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 48% 2x abc (0 sec), 6% 2x stat (0 sec), ...

@@ -1,0 +1,1765 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/ariane/instr_realigner/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v' to AST representation.
+Generating RTLIL representation for module `\instr_realigner'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \instr_realigner
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \instr_realigner
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1027$788'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1018$787'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1009$786'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1000$785'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:991$784'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:982$783'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:973$782'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:964$781'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:955$780'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:946$779'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:937$778'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:928$777'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:919$776'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:910$775'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:901$774'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:892$773'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:883$772'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:874$771'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:865$770'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:856$769'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:847$768'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:838$767'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:829$766'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:820$765'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:811$764'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:802$763'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:793$762'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:784$761'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:775$760'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:766$759'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:757$758'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:748$757'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:739$756'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:730$755'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:721$754'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:712$753'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:703$752'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:694$751'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:685$750'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:676$749'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:667$748'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:658$747'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:649$746'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:640$745'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:631$744'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:622$743'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:613$742'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:604$741'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:595$740'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:586$739'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:577$738'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:568$737'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:559$736'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:550$735'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:541$734'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:532$733'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:523$732'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:514$731'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:505$730'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:496$729'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:487$728'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:478$727'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:469$726'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:460$725'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:451$724'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:442$723'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:433$722'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:424$721'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:415$720'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:406$719'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:397$718'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:388$717'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:379$716'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:370$715'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:361$714'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:352$713'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:343$712'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:334$711'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:325$710'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:316$709'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:307$708'.
+Found and cleaned up 1 empty switch in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:298$707'.
+Cleaned up 82 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1027$788 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1018$787 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1009$786 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1000$785 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:991$784 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:982$783 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:973$782 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:964$781 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:955$780 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:946$779 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:937$778 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:928$777 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:919$776 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:910$775 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:901$774 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:892$773 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:883$772 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:874$771 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:865$770 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:856$769 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:847$768 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:838$767 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:829$766 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:820$765 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:811$764 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:802$763 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:793$762 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:784$761 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:775$760 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:766$759 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:757$758 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:748$757 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:739$756 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:730$755 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:721$754 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:712$753 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:703$752 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:694$751 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:685$750 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:676$749 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:667$748 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:658$747 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:649$746 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:640$745 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:631$744 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:622$743 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:613$742 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:604$741 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:595$740 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:586$739 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:577$738 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:568$737 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:559$736 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:550$735 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:541$734 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:532$733 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:523$732 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:514$731 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:505$730 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:496$729 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:487$728 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:478$727 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:469$726 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:460$725 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:451$724 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:442$723 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:433$722 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:424$721 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:415$720 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:406$719 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:397$718 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:388$717 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:379$716 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:370$715 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:361$714 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:352$713 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:343$712 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:334$711 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:325$710 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:316$709 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:307$708 in module instr_realigner.
+Marked 1 switch rules as full_case in process $proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:298$707 in module instr_realigner.
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 82 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1027$788'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1018$787'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1009$786'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1000$785'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:991$784'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:982$783'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:973$782'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:964$781'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:955$780'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:946$779'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:937$778'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:928$777'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:919$776'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:910$775'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:901$774'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:892$773'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:883$772'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:874$771'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:865$770'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:856$769'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:847$768'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:838$767'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:829$766'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:820$765'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:811$764'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:802$763'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:793$762'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:784$761'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:775$760'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:766$759'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:757$758'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:748$757'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:739$756'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:730$755'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:721$754'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:712$753'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:703$752'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:694$751'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:685$750'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:676$749'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:667$748'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:658$747'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:649$746'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:640$745'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:631$744'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:622$743'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:613$742'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:604$741'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:595$740'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:586$739'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:577$738'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:568$737'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:559$736'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:550$735'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:541$734'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:532$733'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:523$732'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:514$731'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:505$730'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:496$729'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:487$728'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:478$727'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:469$726'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:460$725'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:451$724'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:442$723'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:433$722'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:424$721'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:415$720'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:406$719'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:397$718'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:388$717'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:379$716'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:370$715'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:361$714'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:352$713'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:343$712'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:334$711'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:325$710'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:316$709'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:307$708'.
+Found async reset \N1129 in `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:298$707'.
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1027$788'.
+     1/1: $0\unaligned_address_q[0:0]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1018$787'.
+     1/1: $0\unaligned_address_q[1:1]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1009$786'.
+     1/1: $0\unaligned_address_q[2:2]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1000$785'.
+     1/1: $0\unaligned_address_q[3:3]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:991$784'.
+     1/1: $0\unaligned_address_q[4:4]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:982$783'.
+     1/1: $0\unaligned_address_q[5:5]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:973$782'.
+     1/1: $0\unaligned_address_q[6:6]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:964$781'.
+     1/1: $0\unaligned_address_q[7:7]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:955$780'.
+     1/1: $0\unaligned_address_q[8:8]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:946$779'.
+     1/1: $0\unaligned_address_q[9:9]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:937$778'.
+     1/1: $0\unaligned_address_q[10:10]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:928$777'.
+     1/1: $0\unaligned_address_q[11:11]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:919$776'.
+     1/1: $0\unaligned_address_q[12:12]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:910$775'.
+     1/1: $0\unaligned_address_q[13:13]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:901$774'.
+     1/1: $0\unaligned_address_q[14:14]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:892$773'.
+     1/1: $0\unaligned_address_q[15:15]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:883$772'.
+     1/1: $0\unaligned_address_q[16:16]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:874$771'.
+     1/1: $0\unaligned_address_q[17:17]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:865$770'.
+     1/1: $0\unaligned_address_q[18:18]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:856$769'.
+     1/1: $0\unaligned_address_q[19:19]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:847$768'.
+     1/1: $0\unaligned_address_q[20:20]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:838$767'.
+     1/1: $0\unaligned_address_q[21:21]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:829$766'.
+     1/1: $0\unaligned_address_q[22:22]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:820$765'.
+     1/1: $0\unaligned_address_q[23:23]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:811$764'.
+     1/1: $0\unaligned_address_q[24:24]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:802$763'.
+     1/1: $0\unaligned_address_q[25:25]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:793$762'.
+     1/1: $0\unaligned_address_q[26:26]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:784$761'.
+     1/1: $0\unaligned_address_q[27:27]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:775$760'.
+     1/1: $0\unaligned_address_q[28:28]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:766$759'.
+     1/1: $0\unaligned_address_q[29:29]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:757$758'.
+     1/1: $0\unaligned_address_q[30:30]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:748$757'.
+     1/1: $0\unaligned_address_q[31:31]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:739$756'.
+     1/1: $0\unaligned_address_q[32:32]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:730$755'.
+     1/1: $0\unaligned_address_q[33:33]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:721$754'.
+     1/1: $0\unaligned_address_q[34:34]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:712$753'.
+     1/1: $0\unaligned_address_q[35:35]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:703$752'.
+     1/1: $0\unaligned_address_q[36:36]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:694$751'.
+     1/1: $0\unaligned_address_q[37:37]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:685$750'.
+     1/1: $0\unaligned_address_q[38:38]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:676$749'.
+     1/1: $0\unaligned_address_q[39:39]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:667$748'.
+     1/1: $0\unaligned_address_q[40:40]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:658$747'.
+     1/1: $0\unaligned_address_q[41:41]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:649$746'.
+     1/1: $0\unaligned_address_q[42:42]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:640$745'.
+     1/1: $0\unaligned_address_q[43:43]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:631$744'.
+     1/1: $0\unaligned_address_q[44:44]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:622$743'.
+     1/1: $0\unaligned_address_q[45:45]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:613$742'.
+     1/1: $0\unaligned_address_q[46:46]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:604$741'.
+     1/1: $0\unaligned_address_q[47:47]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:595$740'.
+     1/1: $0\unaligned_address_q[48:48]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:586$739'.
+     1/1: $0\unaligned_address_q[49:49]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:577$738'.
+     1/1: $0\unaligned_address_q[50:50]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:568$737'.
+     1/1: $0\unaligned_address_q[51:51]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:559$736'.
+     1/1: $0\unaligned_address_q[52:52]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:550$735'.
+     1/1: $0\unaligned_address_q[53:53]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:541$734'.
+     1/1: $0\unaligned_address_q[54:54]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:532$733'.
+     1/1: $0\unaligned_address_q[55:55]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:523$732'.
+     1/1: $0\unaligned_address_q[56:56]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:514$731'.
+     1/1: $0\unaligned_address_q[57:57]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:505$730'.
+     1/1: $0\unaligned_address_q[58:58]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:496$729'.
+     1/1: $0\unaligned_address_q[59:59]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:487$728'.
+     1/1: $0\unaligned_address_q[60:60]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:478$727'.
+     1/1: $0\unaligned_address_q[61:61]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:469$726'.
+     1/1: $0\unaligned_address_q[62:62]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:460$725'.
+     1/1: $0\unaligned_address_q[63:63]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:451$724'.
+     1/1: $0\unaligned_instr_q[0:0]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:442$723'.
+     1/1: $0\unaligned_instr_q[1:1]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:433$722'.
+     1/1: $0\unaligned_instr_q[2:2]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:424$721'.
+     1/1: $0\unaligned_instr_q[3:3]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:415$720'.
+     1/1: $0\unaligned_instr_q[4:4]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:406$719'.
+     1/1: $0\unaligned_instr_q[5:5]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:397$718'.
+     1/1: $0\unaligned_instr_q[6:6]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:388$717'.
+     1/1: $0\unaligned_instr_q[7:7]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:379$716'.
+     1/1: $0\unaligned_instr_q[8:8]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:370$715'.
+     1/1: $0\unaligned_instr_q[9:9]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:361$714'.
+     1/1: $0\unaligned_instr_q[10:10]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:352$713'.
+     1/1: $0\unaligned_instr_q[11:11]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:343$712'.
+     1/1: $0\unaligned_instr_q[12:12]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:334$711'.
+     1/1: $0\unaligned_instr_q[13:13]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:325$710'.
+     1/1: $0\unaligned_instr_q[14:14]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:316$709'.
+     1/1: $0\unaligned_instr_q[15:15]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:307$708'.
+     1/1: $0\unaligned_q[0:0]
+Creating decoders for process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:298$707'.
+     1/1: $0\compressed_q[0:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\instr_realigner.\unaligned_address_q [0]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1027$788'.
+  created $adff cell `$procdff$1000' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [1]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1018$787'.
+  created $adff cell `$procdff$1003' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [2]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1009$786'.
+  created $adff cell `$procdff$1006' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [3]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1000$785'.
+  created $adff cell `$procdff$1009' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [4]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:991$784'.
+  created $adff cell `$procdff$1012' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [5]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:982$783'.
+  created $adff cell `$procdff$1015' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [6]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:973$782'.
+  created $adff cell `$procdff$1018' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [7]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:964$781'.
+  created $adff cell `$procdff$1021' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [8]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:955$780'.
+  created $adff cell `$procdff$1024' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [9]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:946$779'.
+  created $adff cell `$procdff$1027' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [10]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:937$778'.
+  created $adff cell `$procdff$1030' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [11]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:928$777'.
+  created $adff cell `$procdff$1033' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [12]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:919$776'.
+  created $adff cell `$procdff$1036' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [13]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:910$775'.
+  created $adff cell `$procdff$1039' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [14]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:901$774'.
+  created $adff cell `$procdff$1042' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [15]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:892$773'.
+  created $adff cell `$procdff$1045' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [16]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:883$772'.
+  created $adff cell `$procdff$1048' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [17]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:874$771'.
+  created $adff cell `$procdff$1051' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [18]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:865$770'.
+  created $adff cell `$procdff$1054' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [19]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:856$769'.
+  created $adff cell `$procdff$1057' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [20]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:847$768'.
+  created $adff cell `$procdff$1060' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [21]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:838$767'.
+  created $adff cell `$procdff$1063' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [22]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:829$766'.
+  created $adff cell `$procdff$1066' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [23]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:820$765'.
+  created $adff cell `$procdff$1069' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [24]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:811$764'.
+  created $adff cell `$procdff$1072' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [25]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:802$763'.
+  created $adff cell `$procdff$1075' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [26]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:793$762'.
+  created $adff cell `$procdff$1078' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [27]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:784$761'.
+  created $adff cell `$procdff$1081' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [28]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:775$760'.
+  created $adff cell `$procdff$1084' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [29]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:766$759'.
+  created $adff cell `$procdff$1087' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [30]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:757$758'.
+  created $adff cell `$procdff$1090' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [31]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:748$757'.
+  created $adff cell `$procdff$1093' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [32]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:739$756'.
+  created $adff cell `$procdff$1096' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [33]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:730$755'.
+  created $adff cell `$procdff$1099' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [34]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:721$754'.
+  created $adff cell `$procdff$1102' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [35]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:712$753'.
+  created $adff cell `$procdff$1105' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [36]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:703$752'.
+  created $adff cell `$procdff$1108' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [37]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:694$751'.
+  created $adff cell `$procdff$1111' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [38]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:685$750'.
+  created $adff cell `$procdff$1114' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [39]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:676$749'.
+  created $adff cell `$procdff$1117' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [40]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:667$748'.
+  created $adff cell `$procdff$1120' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [41]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:658$747'.
+  created $adff cell `$procdff$1123' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [42]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:649$746'.
+  created $adff cell `$procdff$1126' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [43]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:640$745'.
+  created $adff cell `$procdff$1129' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [44]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:631$744'.
+  created $adff cell `$procdff$1132' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [45]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:622$743'.
+  created $adff cell `$procdff$1135' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [46]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:613$742'.
+  created $adff cell `$procdff$1138' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [47]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:604$741'.
+  created $adff cell `$procdff$1141' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [48]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:595$740'.
+  created $adff cell `$procdff$1144' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [49]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:586$739'.
+  created $adff cell `$procdff$1147' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [50]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:577$738'.
+  created $adff cell `$procdff$1150' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [51]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:568$737'.
+  created $adff cell `$procdff$1153' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [52]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:559$736'.
+  created $adff cell `$procdff$1156' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [53]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:550$735'.
+  created $adff cell `$procdff$1159' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [54]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:541$734'.
+  created $adff cell `$procdff$1162' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [55]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:532$733'.
+  created $adff cell `$procdff$1165' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [56]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:523$732'.
+  created $adff cell `$procdff$1168' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [57]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:514$731'.
+  created $adff cell `$procdff$1171' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [58]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:505$730'.
+  created $adff cell `$procdff$1174' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [59]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:496$729'.
+  created $adff cell `$procdff$1177' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [60]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:487$728'.
+  created $adff cell `$procdff$1180' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [61]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:478$727'.
+  created $adff cell `$procdff$1183' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [62]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:469$726'.
+  created $adff cell `$procdff$1186' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_address_q [63]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:460$725'.
+  created $adff cell `$procdff$1189' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_instr_q [0]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:451$724'.
+  created $adff cell `$procdff$1192' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_instr_q [1]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:442$723'.
+  created $adff cell `$procdff$1195' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_instr_q [2]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:433$722'.
+  created $adff cell `$procdff$1198' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_instr_q [3]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:424$721'.
+  created $adff cell `$procdff$1201' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_instr_q [4]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:415$720'.
+  created $adff cell `$procdff$1204' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_instr_q [5]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:406$719'.
+  created $adff cell `$procdff$1207' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_instr_q [6]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:397$718'.
+  created $adff cell `$procdff$1210' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_instr_q [7]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:388$717'.
+  created $adff cell `$procdff$1213' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_instr_q [8]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:379$716'.
+  created $adff cell `$procdff$1216' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_instr_q [9]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:370$715'.
+  created $adff cell `$procdff$1219' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_instr_q [10]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:361$714'.
+  created $adff cell `$procdff$1222' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_instr_q [11]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:352$713'.
+  created $adff cell `$procdff$1225' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_instr_q [12]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:343$712'.
+  created $adff cell `$procdff$1228' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_instr_q [13]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:334$711'.
+  created $adff cell `$procdff$1231' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_instr_q [14]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:325$710'.
+  created $adff cell `$procdff$1234' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_instr_q [15]' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:316$709'.
+  created $adff cell `$procdff$1237' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\unaligned_q' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:307$708'.
+  created $adff cell `$procdff$1240' with positive edge clock and positive level reset.
+Creating register for signal `\instr_realigner.\compressed_q' using process `\instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:298$707'.
+  created $adff cell `$procdff$1243' with positive edge clock and positive level reset.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1027$788'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1018$787'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1009$786'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1000$785'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:991$784'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:982$783'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:973$782'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:964$781'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:955$780'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:946$779'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:937$778'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:928$777'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:919$776'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:910$775'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:901$774'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:892$773'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:883$772'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:874$771'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:865$770'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:856$769'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:847$768'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:838$767'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:829$766'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:820$765'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:811$764'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:802$763'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:793$762'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:784$761'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:775$760'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:766$759'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:757$758'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:748$757'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:739$756'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:730$755'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:721$754'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:712$753'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:703$752'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:694$751'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:685$750'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:676$749'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:667$748'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:658$747'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:649$746'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:640$745'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:631$744'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:622$743'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:613$742'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:604$741'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:595$740'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:586$739'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:577$738'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:568$737'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:559$736'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:550$735'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:541$734'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:532$733'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:523$732'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:514$731'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:505$730'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:496$729'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:487$728'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:478$727'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:469$726'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:460$725'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:451$724'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:442$723'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:433$722'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:424$721'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:415$720'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:406$719'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:397$718'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:388$717'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:379$716'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:370$715'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:361$714'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:352$713'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:343$712'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:334$711'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:325$710'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:316$709'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:307$708'.
+Removing empty process `instr_realigner.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:298$707'.
+Cleaned up 0 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instr_realigner.
+<suppressed ~284 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instr_realigner.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instr_realigner..
+Removed 10 unused cells and 321 unused wires.
+<suppressed ~25 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module instr_realigner...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instr_realigner.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\instr_realigner'.
+Computing hashes of 231 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+Removed a total of 0 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \instr_realigner..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+      Replacing known input bits on port B of cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1161$924: \compressed_q -> 1'0
+      Replacing known input bits on port B of cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1102$858: \compressed_q -> 1'0
+      Replacing known input bits on port B of cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1080$834: \compressed_q -> 1'0
+      Replacing known input bits on port B of cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1074$826: \compressed_q -> 1'0
+      Replacing known input bits on port B of cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1058$808: \compressed_q -> 1'0
+      Replacing known input bits on port B of cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1044$796: \compressed_q -> 1'0
+      Replacing known input bits on port A of cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1183$947: \compressed_q -> 1'0
+      Replacing known input bits on port A of cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1109$863: \unaligned_q -> 1'1
+      Replacing known input bits on port A of cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1088$839: \unaligned_q -> 1'1
+      Replacing known input bits on port B of cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1152$913: { \fetch_entry_i [166:103] \fetch_entry_i [70] } -> { \fetch_entry_i [166:105] 1'1 \fetch_entry_i [103] \fetch_entry_i [70] }
+  Analyzing evaluation results.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1210$972.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1206$970.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1204$968.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1202$965.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1200$963.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1197$960.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1195$958.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1193$956.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1191$953.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1187$951.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1183$947.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1181$945.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1179$942.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1177$939.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1175$936.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1173$934.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1170$932.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1167$930.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1164$927.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1161$924.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1158$921.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1155$917.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1152$913.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1149$909.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1146$905.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1141$902.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1139$899.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1135$895.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1133$892.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1131$889.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1129$886.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1127$884.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1125$882.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1123$879.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1121$876.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1117$873.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1114$871.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1111$867.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1105$861.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1102$858.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1099$855.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1090$843.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1084$837.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1080$834.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1078$831.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1076$828.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1074$826.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1070$822.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1066$819.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1064$816.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1062$813.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1060$810.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1058$808.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1052$804.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1050$801.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1048$798.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1044$796.
+    dead port 1/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1041$794.
+Removed 58 multiplexer ports.
+<suppressed ~171 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \instr_realigner.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\instr_realigner'.
+Computing hashes of 173 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+Computing hashes of 169 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+Computing hashes of 167 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+<suppressed ~18 debug messages>
+Removed a total of 6 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instr_realigner..
+Removed 0 unused cells and 58 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instr_realigner.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \instr_realigner..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~109 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \instr_realigner.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\instr_realigner'.
+Computing hashes of 167 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instr_realigner..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instr_realigner.
+
+3.7.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instr_realigner..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instr_realigner.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\instr_realigner'.
+Computing hashes of 167 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \instr_realigner..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~109 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \instr_realigner.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\instr_realigner'.
+Computing hashes of 167 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$1045 ($adff) from module instr_realigner (D = \N888, Q = \unaligned_address_q [15]).
+Adding EN signal on $procdff$1144 ($adff) from module instr_realigner (D = \N921, Q = \unaligned_address_q [48]).
+Adding EN signal on $procdff$1147 ($adff) from module instr_realigner (D = \N922, Q = \unaligned_address_q [49]).
+Adding EN signal on $procdff$1024 ($adff) from module instr_realigner (D = \N881, Q = \unaligned_address_q [8]).
+Adding EN signal on $procdff$1021 ($adff) from module instr_realigner (D = \N880, Q = \unaligned_address_q [7]).
+Adding EN signal on $procdff$1120 ($adff) from module instr_realigner (D = \N913, Q = \unaligned_address_q [40]).
+Adding EN signal on $procdff$1135 ($adff) from module instr_realigner (D = \N918, Q = \unaligned_address_q [45]).
+Adding EN signal on $procdff$1189 ($adff) from module instr_realigner (D = \N936, Q = \unaligned_address_q [63]).
+Adding EN signal on $procdff$1213 ($adff) from module instr_realigner (D = \N767, Q = \unaligned_instr_q [7]).
+Adding EN signal on $procdff$1117 ($adff) from module instr_realigner (D = \N912, Q = \unaligned_address_q [39]).
+Adding EN signal on $procdff$1048 ($adff) from module instr_realigner (D = \N889, Q = \unaligned_address_q [16]).
+Adding EN signal on $procdff$1132 ($adff) from module instr_realigner (D = \N917, Q = \unaligned_address_q [44]).
+Adding EN signal on $procdff$1027 ($adff) from module instr_realigner (D = \N882, Q = \unaligned_address_q [9]).
+Adding EN signal on $procdff$1180 ($adff) from module instr_realigner (D = \N933, Q = \unaligned_address_q [60]).
+Adding EN signal on $procdff$1114 ($adff) from module instr_realigner (D = \N911, Q = \unaligned_address_q [38]).
+Adding EN signal on $procdff$1231 ($adff) from module instr_realigner (D = \N773, Q = \unaligned_instr_q [13]).
+Adding EN signal on $procdff$1228 ($adff) from module instr_realigner (D = \N772, Q = \unaligned_instr_q [12]).
+Adding EN signal on $procdff$1111 ($adff) from module instr_realigner (D = \N910, Q = \unaligned_address_q [37]).
+Adding EN signal on $procdff$1030 ($adff) from module instr_realigner (D = \N883, Q = \unaligned_address_q [10]).
+Adding EN signal on $procdff$1177 ($adff) from module instr_realigner (D = \N932, Q = \unaligned_address_q [59]).
+Adding EN signal on $procdff$1108 ($adff) from module instr_realigner (D = \N909, Q = \unaligned_address_q [36]).
+Adding EN signal on $procdff$1210 ($adff) from module instr_realigner (D = \N766, Q = \unaligned_instr_q [6]).
+Adding EN signal on $procdff$1105 ($adff) from module instr_realigner (D = \N908, Q = \unaligned_address_q [35]).
+Adding EN signal on $procdff$1174 ($adff) from module instr_realigner (D = \N931, Q = \unaligned_address_q [58]).
+Adding EN signal on $procdff$1102 ($adff) from module instr_realigner (D = \N907, Q = \unaligned_address_q [34]).
+Adding EN signal on $procdff$1240 ($adff) from module instr_realigner (D = \unaligned_n, Q = \unaligned_q).
+Adding EN signal on $procdff$1099 ($adff) from module instr_realigner (D = \N906, Q = \unaligned_address_q [33]).
+Adding EN signal on $procdff$1171 ($adff) from module instr_realigner (D = \N930, Q = \unaligned_address_q [57]).
+Adding EN signal on $procdff$1096 ($adff) from module instr_realigner (D = \N905, Q = \unaligned_address_q [32]).
+Adding EN signal on $procdff$1207 ($adff) from module instr_realigner (D = \N765, Q = \unaligned_instr_q [5]).
+Adding EN signal on $procdff$1042 ($adff) from module instr_realigner (D = \N887, Q = \unaligned_address_q [14]).
+Adding EN signal on $procdff$1093 ($adff) from module instr_realigner (D = \N904, Q = \unaligned_address_q [31]).
+Adding EN signal on $procdff$1078 ($adff) from module instr_realigner (D = \N899, Q = \unaligned_address_q [26]).
+Adding EN signal on $procdff$1168 ($adff) from module instr_realigner (D = \N929, Q = \unaligned_address_q [56]).
+Adding EN signal on $procdff$1090 ($adff) from module instr_realigner (D = \N903, Q = \unaligned_address_q [30]).
+Adding EN signal on $procdff$1234 ($adff) from module instr_realigner (D = \N774, Q = \unaligned_instr_q [14]).
+Adding EN signal on $procdff$1219 ($adff) from module instr_realigner (D = \N769, Q = \unaligned_instr_q [9]).
+Adding EN signal on $procdff$1225 ($adff) from module instr_realigner (D = \N771, Q = \unaligned_instr_q [11]).
+Adding EN signal on $procdff$1039 ($adff) from module instr_realigner (D = \N886, Q = \unaligned_address_q [13]).
+Adding EN signal on $procdff$1087 ($adff) from module instr_realigner (D = \N902, Q = \unaligned_address_q [29]).
+Adding EN signal on $procdff$1165 ($adff) from module instr_realigner (D = \N928, Q = \unaligned_address_q [55]).
+Adding EN signal on $procdff$1141 ($adff) from module instr_realigner (D = \N920, Q = \unaligned_address_q [47]).
+Adding EN signal on $procdff$1036 ($adff) from module instr_realigner (D = \N885, Q = \unaligned_address_q [12]).
+Adding EN signal on $procdff$1084 ($adff) from module instr_realigner (D = \N901, Q = \unaligned_address_q [28]).
+Adding EN signal on $procdff$1204 ($adff) from module instr_realigner (D = \N764, Q = \unaligned_instr_q [4]).
+Adding EN signal on $procdff$1081 ($adff) from module instr_realigner (D = \N900, Q = \unaligned_address_q [27]).
+Adding EN signal on $procdff$1162 ($adff) from module instr_realigner (D = \N927, Q = \unaligned_address_q [54]).
+Adding EN signal on $procdff$1192 ($adff) from module instr_realigner (D = \N760, Q = \unaligned_instr_q [0]).
+Adding EN signal on $procdff$1075 ($adff) from module instr_realigner (D = \N898, Q = \unaligned_address_q [25]).
+Adding EN signal on $procdff$1033 ($adff) from module instr_realigner (D = \N884, Q = \unaligned_address_q [11]).
+Adding EN signal on $procdff$1159 ($adff) from module instr_realigner (D = \N926, Q = \unaligned_address_q [53]).
+Adding EN signal on $procdff$1072 ($adff) from module instr_realigner (D = \N897, Q = \unaligned_address_q [24]).
+Adding EN signal on $procdff$1201 ($adff) from module instr_realigner (D = \N763, Q = \unaligned_instr_q [3]).
+Adding EN signal on $procdff$1069 ($adff) from module instr_realigner (D = \N896, Q = \unaligned_address_q [23]).
+Adding EN signal on $procdff$1156 ($adff) from module instr_realigner (D = \N925, Q = \unaligned_address_q [52]).
+Adding EN signal on $procdff$1138 ($adff) from module instr_realigner (D = \N919, Q = \unaligned_address_q [46]).
+Adding EN signal on $procdff$1066 ($adff) from module instr_realigner (D = \N895, Q = \unaligned_address_q [22]).
+Adding EN signal on $procdff$1222 ($adff) from module instr_realigner (D = \N770, Q = \unaligned_instr_q [10]).
+Adding EN signal on $procdff$1183 ($adff) from module instr_realigner (D = \N934, Q = \unaligned_address_q [61]).
+Adding EN signal on $procdff$1063 ($adff) from module instr_realigner (D = \N894, Q = \unaligned_address_q [21]).
+Adding EN signal on $procdff$1153 ($adff) from module instr_realigner (D = \N924, Q = \unaligned_address_q [51]).
+Adding EN signal on $procdff$1000 ($adff) from module instr_realigner (D = \N873, Q = \unaligned_address_q [0]).
+Adding EN signal on $procdff$1060 ($adff) from module instr_realigner (D = \N893, Q = \unaligned_address_q [20]).
+Adding EN signal on $procdff$1123 ($adff) from module instr_realigner (D = \N914, Q = \unaligned_address_q [41]).
+Adding EN signal on $procdff$1198 ($adff) from module instr_realigner (D = \N762, Q = \unaligned_instr_q [2]).
+Adding EN signal on $procdff$1003 ($adff) from module instr_realigner (D = \N874, Q = \unaligned_address_q [1]).
+Adding EN signal on $procdff$1057 ($adff) from module instr_realigner (D = \N892, Q = \unaligned_address_q [19]).
+Adding EN signal on $procdff$1237 ($adff) from module instr_realigner (D = \N775, Q = \unaligned_instr_q [15]).
+Adding EN signal on $procdff$1006 ($adff) from module instr_realigner (D = \N875, Q = \unaligned_address_q [2]).
+Adding EN signal on $procdff$1126 ($adff) from module instr_realigner (D = \N915, Q = \unaligned_address_q [42]).
+Adding EN signal on $procdff$1009 ($adff) from module instr_realigner (D = \N876, Q = \unaligned_address_q [3]).
+Adding EN signal on $procdff$1150 ($adff) from module instr_realigner (D = \N923, Q = \unaligned_address_q [50]).
+Adding EN signal on $procdff$1186 ($adff) from module instr_realigner (D = \N935, Q = \unaligned_address_q [62]).
+Adding EN signal on $procdff$1054 ($adff) from module instr_realigner (D = \N891, Q = \unaligned_address_q [18]).
+Adding EN signal on $procdff$1012 ($adff) from module instr_realigner (D = \N877, Q = \unaligned_address_q [4]).
+Adding EN signal on $procdff$1243 ($adff) from module instr_realigner (D = \compressed_n, Q = \compressed_q).
+Adding EN signal on $procdff$1129 ($adff) from module instr_realigner (D = \N916, Q = \unaligned_address_q [43]).
+Adding EN signal on $procdff$1015 ($adff) from module instr_realigner (D = \N878, Q = \unaligned_address_q [5]).
+Adding EN signal on $procdff$1195 ($adff) from module instr_realigner (D = \N761, Q = \unaligned_instr_q [1]).
+Adding EN signal on $procdff$1216 ($adff) from module instr_realigner (D = \N768, Q = \unaligned_instr_q [8]).
+Adding EN signal on $procdff$1018 ($adff) from module instr_realigner (D = \N879, Q = \unaligned_address_q [6]).
+Adding EN signal on $procdff$1051 ($adff) from module instr_realigner (D = \N890, Q = \unaligned_address_q [17]).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instr_realigner..
+Removed 4 unused cells and 82 unused wires.
+<suppressed ~86 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instr_realigner.
+<suppressed ~1 debug messages>
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \instr_realigner..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~105 debug messages>
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \instr_realigner.
+Performed a total of 0 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\instr_realigner'.
+Computing hashes of 727 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+Computing hashes of 252 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+Computing hashes of 173 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+<suppressed ~1662 debug messages>
+Removed a total of 554 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instr_realigner..
+Removed 0 unused cells and 554 unused wires.
+<suppressed ~1 debug messages>
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instr_realigner.
+
+3.9.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \instr_realigner..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~105 debug messages>
+
+3.9.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \instr_realigner.
+Performed a total of 0 changes.
+
+3.9.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\instr_realigner'.
+Computing hashes of 173 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+Removed a total of 0 cells.
+
+3.9.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instr_realigner..
+
+3.9.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instr_realigner.
+
+3.9.23. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 3) from port B of cell instr_realigner.$auto$opt_dff.cc:235:make_patterns_logic$2445 ($ne).
+Removed top 1 bits (of 3) from port B of cell instr_realigner.$auto$opt_dff.cc:235:make_patterns_logic$2441 ($ne).
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instr_realigner..
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module instr_realigner:
+  created 0 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instr_realigner.
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\instr_realigner'.
+Computing hashes of 173 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \instr_realigner..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~105 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \instr_realigner.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\instr_realigner'.
+Computing hashes of 173 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instr_realigner..
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instr_realigner.
+
+3.15.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instr_realigner..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instr_realigner..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instr_realigner..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instr_realigner.
+<suppressed ~24 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\instr_realigner'.
+Computing hashes of 160 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+Computing hashes of 159 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instr_realigner..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instr_realigner.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\instr_realigner'.
+Computing hashes of 159 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \instr_realigner..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~77 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \instr_realigner.
+    Consolidated identical input bits for $mux cell $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/ariane/instr_realigner.v:1096$851:
+      Old ports: A=64'0000000000000000000000000000000000000000000000000000000000000000, B={ \fetch_entry_i [166:105] 2'10 }, Y={ \N443 \N442 \N441 \N440 \N439 \N438 \N437 \N436 \N435 \N434 \N433 \N432 \N431 \N430 \N429 \N428 \N427 \N426 \N425 \N424 \N423 \N422 \N421 \N420 \N419 \N418 \N417 \N416 \N415 \N414 \N413 \N412 \N411 \N410 \N409 \N408 \N407 \N406 \N405 \N404 \N403 \N402 \N401 \N400 \N399 \N398 \N397 \N396 \N395 \N394 \N393 \N392 \N391 \N390 \N389 \N388 \N387 \N386 \N385 \N384 \N383 \N382 \N381 \N380 }
+      New ports: A=63'000000000000000000000000000000000000000000000000000000000000000, B={ \fetch_entry_i [166:105] 1'1 }, Y={ \N443 \N442 \N441 \N440 \N439 \N438 \N437 \N436 \N435 \N434 \N433 \N432 \N431 \N430 \N429 \N428 \N427 \N426 \N425 \N424 \N423 \N422 \N421 \N420 \N419 \N418 \N417 \N416 \N415 \N414 \N413 \N412 \N411 \N410 \N409 \N408 \N407 \N406 \N405 \N404 \N403 \N402 \N401 \N400 \N399 \N398 \N397 \N396 \N395 \N394 \N393 \N392 \N391 \N390 \N389 \N388 \N387 \N386 \N385 \N384 \N383 \N382 \N381 }
+      New connections: \N380 = 1'0
+  Optimizing cells in module \instr_realigner.
+Performed a total of 1 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\instr_realigner'.
+Computing hashes of 159 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instr_realigner..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instr_realigner.
+
+3.20.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.20.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \instr_realigner..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~77 debug messages>
+
+3.20.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \instr_realigner.
+Performed a total of 0 changes.
+
+3.20.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\instr_realigner'.
+Computing hashes of 159 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+Removed a total of 0 cells.
+
+3.20.14. Executing OPT_SHARE pass.
+
+3.20.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instr_realigner..
+
+3.20.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instr_realigner.
+
+3.20.18. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $adffe.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $or.
+No more expansions possible.
+<suppressed ~236 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instr_realigner.
+<suppressed ~19 debug messages>
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\instr_realigner'.
+Computing hashes of 916 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+Computing hashes of 911 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+Computing hashes of 910 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+<suppressed ~18 debug messages>
+Removed a total of 6 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instr_realigner..
+Removed 0 unused cells and 21 unused wires.
+<suppressed ~1 debug messages>
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\instr_realigner' to `<abc-temp-dir>/input.blif'..
+
+3.23.1.1. Executed ABC.
+Extracted 828 gates and 1014 wires to a netlist network with 184 inputs and 184 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       65
+ABC RESULTS:            ANDNOT cells:       53
+ABC RESULTS:               MUX cells:      636
+ABC RESULTS:              NAND cells:       21
+ABC RESULTS:               NOR cells:        1
+ABC RESULTS:               NOT cells:       37
+ABC RESULTS:                OR cells:       34
+ABC RESULTS:             ORNOT cells:        2
+ABC RESULTS:        internal signals:      646
+ABC RESULTS:           input signals:      184
+ABC RESULTS:          output signals:      184
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instr_realigner.
+<suppressed ~213 debug messages>
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\instr_realigner'.
+Computing hashes of 931 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+Computing hashes of 929 cells of `\instr_realigner'.
+Finding duplicate cells in `\instr_realigner'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instr_realigner..
+Removed 0 unused cells and 1347 unused wires.
+<suppressed ~959 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `instr_realigner'. Setting top module to instr_realigner.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \instr_realigner
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \instr_realigner
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== instr_realigner ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      770 wires
+     1306 wire bits
+      104 public wires
+      640 public wire bits
+        9 ports
+      467 port bits
+      929 cells
+       53   $_ANDNOT_
+       65   $_AND_
+       82   $_DFFE_PN0P_
+      636   $_MUX_
+       19   $_NAND_
+        1   $_NOR_
+       37   $_NOT_
+        2   $_ORNOT_
+       34   $_OR_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module instr_realigner...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\instr_realigner':
+  mapped 82 $_DFF_PN0_ cells to \DFFR_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\instr_realigner' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 929 gates and 1115 wires to a netlist network with 186 inputs and 181 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.08 sec
+ABC: Memory =   11.38 MB. Time =     0.08 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:        4
+ABC RESULTS:           AND3_X1 cells:        1
+ABC RESULTS:         AOI211_X1 cells:        5
+ABC RESULTS:          AOI21_X1 cells:       21
+ABC RESULTS:         AOI221_X1 cells:        3
+ABC RESULTS:          AOI22_X1 cells:        2
+ABC RESULTS:            INV_X1 cells:       24
+ABC RESULTS:           MUX2_X1 cells:      138
+ABC RESULTS:          NAND2_X1 cells:       37
+ABC RESULTS:          NAND3_X1 cells:       18
+ABC RESULTS:          NAND4_X1 cells:        1
+ABC RESULTS:           NOR2_X1 cells:        8
+ABC RESULTS:           NOR3_X1 cells:        2
+ABC RESULTS:           NOR4_X1 cells:        2
+ABC RESULTS:         OAI211_X1 cells:       27
+ABC RESULTS:          OAI21_X1 cells:        3
+ABC RESULTS:         OAI221_X1 cells:        3
+ABC RESULTS:            OR2_X1 cells:        5
+ABC RESULTS:            OR3_X1 cells:        1
+ABC RESULTS:        internal signals:      748
+ABC RESULTS:           input signals:      186
+ABC RESULTS:          output signals:      181
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instr_realigner..
+Removed 0 unused cells and 1126 unused wires.
+<suppressed ~92 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\instr_realigner'.
+
+11. Printing statistics.
+
+=== instr_realigner ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      441        - wires
+      899        - wire bits
+       91        - public wires
+      549        - public wire bits
+        9        - ports
+      467        - port bits
+      449  892.696 cells
+        4    4.256   AND2_X1
+        1     1.33   AND3_X1
+        5     6.65   AOI211_X1
+       21   22.344   AOI21_X1
+        3    4.788   AOI221_X1
+        2     2.66   AOI22_X1
+       82   436.24   DFFR_X1
+       24   12.768   INV_X1
+       62   32.984   LOGIC0_X1
+      138  256.956   MUX2_X1
+       37   29.526   NAND2_X1
+       18   19.152   NAND3_X1
+        1     1.33   NAND4_X1
+        8    6.384   NOR2_X1
+        2    2.128   NOR3_X1
+        2     2.66   NOR4_X1
+       27    35.91   OAI211_X1
+        3    3.192   OAI21_X1
+        3    4.788   OAI221_X1
+        5     5.32   OR2_X1
+        1     1.33   OR3_X1
+
+   Chip area for module '\instr_realigner': 892.696000
+     of which used for sequential elements: 436.240000 (48.87%)
+
+End of script. Logfile hash: 3d9ae17e70, CPU: user 0.48s system 0.01s, MEM: 41.90 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 39% 2x abc (0 sec), 9% 18x opt_clean (0 sec), ...

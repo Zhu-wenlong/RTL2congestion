@@ -1,0 +1,1896 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/coyote/Queue_2/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v' to AST representation.
+Generating RTLIL representation for module `\Queue_2'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \Queue_2
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \Queue_2
+Removing unused module `\XOR2_X2'.
+Removing unused module `\XOR2_X1'.
+Removing unused module `\XNOR2_X2'.
+Removing unused module `\XNOR2_X1'.
+Removing unused module `\TLAT_X1'.
+Removing unused module `\TINV_X1'.
+Removing unused module `\TBUF_X16'.
+Removing unused module `\TBUF_X8'.
+Removing unused module `\TBUF_X4'.
+Removing unused module `\TBUF_X2'.
+Removing unused module `\TBUF_X1'.
+Removing unused module `\SDFF_X2'.
+Removing unused module `\SDFF_X1'.
+Removing unused module `\SDFFS_X2'.
+Removing unused module `\SDFFS_X1'.
+Removing unused module `\SDFFR_X2'.
+Removing unused module `\SDFFR_X1'.
+Removing unused module `\SDFFRS_X2'.
+Removing unused module `\SDFFRS_X1'.
+Removing unused module `\OR4_X4'.
+Removing unused module `\OR4_X2'.
+Removing unused module `\OR4_X1'.
+Removing unused module `\OR3_X4'.
+Removing unused module `\OR3_X2'.
+Removing unused module `\OR3_X1'.
+Removing unused module `\OR2_X4'.
+Removing unused module `\OR2_X2'.
+Removing unused module `\OR2_X1'.
+Removing unused module `\OAI222_X4'.
+Removing unused module `\OAI222_X2'.
+Removing unused module `\OAI222_X1'.
+Removing unused module `\OAI221_X4'.
+Removing unused module `\OAI221_X2'.
+Removing unused module `\OAI221_X1'.
+Removing unused module `\OAI211_X4'.
+Removing unused module `\OAI211_X2'.
+Removing unused module `\OAI211_X1'.
+Removing unused module `\OAI33_X1'.
+Removing unused module `\OAI22_X4'.
+Removing unused module `\OAI22_X2'.
+Removing unused module `\OAI22_X1'.
+Removing unused module `\OAI21_X4'.
+Removing unused module `\OAI21_X2'.
+Removing unused module `\OAI21_X1'.
+Removing unused module `\NOR4_X4'.
+Removing unused module `\NOR4_X2'.
+Removing unused module `\NOR4_X1'.
+Removing unused module `\NOR3_X4'.
+Removing unused module `\NOR3_X2'.
+Removing unused module `\NOR3_X1'.
+Removing unused module `\NOR2_X4'.
+Removing unused module `\NOR2_X2'.
+Removing unused module `\NOR2_X1'.
+Removing unused module `\NAND4_X4'.
+Removing unused module `\NAND4_X2'.
+Removing unused module `\NAND4_X1'.
+Removing unused module `\NAND3_X4'.
+Removing unused module `\NAND3_X2'.
+Removing unused module `\NAND3_X1'.
+Removing unused module `\NAND2_X4'.
+Removing unused module `\NAND2_X2'.
+Removing unused module `\NAND2_X1'.
+Removing unused module `\MUX2_X2'.
+Removing unused module `\MUX2_X1'.
+Removing unused module `\LOGIC1_X1'.
+Removing unused module `\LOGIC0_X1'.
+Removing unused module `\INV_X32'.
+Removing unused module `\INV_X16'.
+Removing unused module `\INV_X8'.
+Removing unused module `\INV_X4'.
+Removing unused module `\INV_X2'.
+Removing unused module `\INV_X1'.
+Removing unused module `\HA_X1'.
+Removing unused module `\FILLCELL_X32'.
+Removing unused module `\FILLCELL_X16'.
+Removing unused module `\FILLCELL_X8'.
+Removing unused module `\FILLCELL_X4'.
+Removing unused module `\FILLCELL_X2'.
+Removing unused module `\TAPCELL_X1'.
+Removing unused module `\FILLCELL_X1'.
+Removing unused module `\FA_X1'.
+Removing unused module `\DLL_X2'.
+Removing unused module `\DLL_X1'.
+Removing unused module `\DLH_X2'.
+Removing unused module `\DLH_X1'.
+Removing unused module `\DFF_X2'.
+Removing unused module `\DFF_X1'.
+Removing unused module `\DFFS_X2'.
+Removing unused module `\DFFS_X1'.
+Removing unused module `\DFFR_X2'.
+Removing unused module `\DFFR_X1'.
+Removing unused module `\DFFRS_X2'.
+Removing unused module `\DFFRS_X1'.
+Removing unused module `\CLKBUF_X3'.
+Removing unused module `\CLKBUF_X2'.
+Removing unused module `\CLKBUF_X1'.
+Removing unused module `\BUF_X32'.
+Removing unused module `\BUF_X16'.
+Removing unused module `\BUF_X8'.
+Removing unused module `\BUF_X4'.
+Removing unused module `\BUF_X2'.
+Removing unused module `\BUF_X1'.
+Removing unused module `\AOI222_X4'.
+Removing unused module `\AOI222_X2'.
+Removing unused module `\AOI222_X1'.
+Removing unused module `\AOI221_X4'.
+Removing unused module `\AOI221_X2'.
+Removing unused module `\AOI221_X1'.
+Removing unused module `\AOI211_X4'.
+Removing unused module `\AOI211_X2'.
+Removing unused module `\AOI211_X1'.
+Removing unused module `\AOI22_X4'.
+Removing unused module `\AOI22_X2'.
+Removing unused module `\AOI22_X1'.
+Removing unused module `\AOI21_X4'.
+Removing unused module `\AOI21_X2'.
+Removing unused module `\AOI21_X1'.
+Removing unused module `\ANTENNA_X1'.
+Removing unused module `\AND4_X4'.
+Removing unused module `\AND4_X2'.
+Removing unused module `\AND4_X1'.
+Removing unused module `\AND3_X4'.
+Removing unused module `\AND3_X2'.
+Removing unused module `\AND3_X1'.
+Removing unused module `\AND2_X4'.
+Removing unused module `\AND2_X2'.
+Removing unused module `\AND2_X1'.
+Removed 127 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~139 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1181$984'.
+     1/1: $0\ram[0:0]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1174$983'.
+     1/1: $0\ram[1:1]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1167$982'.
+     1/1: $0\ram[2:2]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1160$981'.
+     1/1: $0\ram[3:3]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1153$980'.
+     1/1: $0\ram[4:4]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1146$979'.
+     1/1: $0\ram[5:5]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1139$978'.
+     1/1: $0\ram[6:6]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1132$977'.
+     1/1: $0\ram[7:7]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1125$976'.
+     1/1: $0\ram[8:8]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1118$975'.
+     1/1: $0\ram[9:9]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1111$974'.
+     1/1: $0\ram[10:10]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1104$973'.
+     1/1: $0\ram[11:11]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1097$972'.
+     1/1: $0\ram[12:12]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1090$971'.
+     1/1: $0\ram[13:13]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1083$970'.
+     1/1: $0\ram[14:14]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1076$969'.
+     1/1: $0\ram[15:15]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1069$968'.
+     1/1: $0\ram[16:16]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1062$967'.
+     1/1: $0\ram[17:17]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1055$966'.
+     1/1: $0\ram[18:18]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1048$965'.
+     1/1: $0\ram[19:19]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1041$964'.
+     1/1: $0\ram[20:20]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1034$963'.
+     1/1: $0\ram[21:21]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1027$962'.
+     1/1: $0\ram[22:22]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1020$961'.
+     1/1: $0\ram[23:23]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1013$960'.
+     1/1: $0\ram[24:24]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1006$959'.
+     1/1: $0\ram[25:25]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:999$958'.
+     1/1: $0\ram[26:26]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:992$957'.
+     1/1: $0\ram[27:27]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:985$956'.
+     1/1: $0\ram[28:28]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:978$955'.
+     1/1: $0\ram[29:29]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:971$954'.
+     1/1: $0\ram[30:30]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:964$953'.
+     1/1: $0\ram[31:31]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:957$952'.
+     1/1: $0\ram[32:32]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:950$951'.
+     1/1: $0\ram[33:33]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:943$950'.
+     1/1: $0\ram[34:34]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:936$949'.
+     1/1: $0\ram[35:35]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:929$948'.
+     1/1: $0\ram[36:36]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:922$947'.
+     1/1: $0\ram[37:37]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:915$946'.
+     1/1: $0\ram[38:38]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:908$945'.
+     1/1: $0\ram[39:39]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:901$944'.
+     1/1: $0\ram[40:40]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:894$943'.
+     1/1: $0\ram[41:41]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:887$942'.
+     1/1: $0\ram[42:42]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:880$941'.
+     1/1: $0\ram[43:43]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:873$940'.
+     1/1: $0\ram[44:44]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:866$939'.
+     1/1: $0\ram[45:45]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:859$938'.
+     1/1: $0\ram[46:46]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:852$937'.
+     1/1: $0\ram[47:47]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:845$936'.
+     1/1: $0\ram[48:48]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:838$935'.
+     1/1: $0\ram[49:49]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:831$934'.
+     1/1: $0\ram[50:50]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:824$933'.
+     1/1: $0\ram[51:51]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:817$932'.
+     1/1: $0\ram[52:52]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:810$931'.
+     1/1: $0\ram[53:53]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:803$930'.
+     1/1: $0\ram[54:54]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:796$929'.
+     1/1: $0\ram[55:55]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:789$928'.
+     1/1: $0\ram[56:56]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:782$927'.
+     1/1: $0\ram[57:57]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:775$926'.
+     1/1: $0\ram[58:58]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:768$925'.
+     1/1: $0\ram[59:59]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:761$924'.
+     1/1: $0\ram[60:60]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:754$923'.
+     1/1: $0\ram[61:61]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:747$922'.
+     1/1: $0\ram[62:62]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:740$921'.
+     1/1: $0\ram[63:63]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:733$920'.
+     1/1: $0\ram[64:64]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:726$919'.
+     1/1: $0\ram[65:65]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:719$918'.
+     1/1: $0\ram[66:66]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:712$917'.
+     1/1: $0\ram[67:67]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:705$916'.
+     1/1: $0\ram[68:68]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:698$915'.
+     1/1: $0\ram[69:69]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:691$914'.
+     1/1: $0\ram[70:70]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:684$913'.
+     1/1: $0\ram[71:71]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:677$912'.
+     1/1: $0\ram[72:72]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:670$911'.
+     1/1: $0\ram[73:73]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:663$910'.
+     1/1: $0\ram[74:74]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:656$909'.
+     1/1: $0\ram[75:75]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:649$908'.
+     1/1: $0\ram[76:76]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:642$907'.
+     1/1: $0\ram[77:77]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:635$906'.
+     1/1: $0\ram[78:78]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:628$905'.
+     1/1: $0\ram[79:79]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:621$904'.
+     1/1: $0\ram[80:80]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:614$903'.
+     1/1: $0\ram[81:81]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:607$902'.
+     1/1: $0\ram[82:82]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:600$901'.
+     1/1: $0\ram[83:83]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:593$900'.
+     1/1: $0\ram[84:84]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:586$899'.
+     1/1: $0\ram[85:85]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:579$898'.
+     1/1: $0\ram[86:86]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:572$897'.
+     1/1: $0\ram[87:87]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:565$896'.
+     1/1: $0\ram[88:88]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:558$895'.
+     1/1: $0\ram[89:89]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:551$894'.
+     1/1: $0\ram[90:90]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:544$893'.
+     1/1: $0\ram[91:91]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:537$892'.
+     1/1: $0\ram[92:92]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:530$891'.
+     1/1: $0\ram[93:93]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:523$890'.
+     1/1: $0\ram[94:94]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:516$889'.
+     1/1: $0\ram[95:95]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:509$888'.
+     1/1: $0\ram[96:96]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:502$887'.
+     1/1: $0\ram[97:97]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:495$886'.
+     1/1: $0\ram[98:98]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:488$885'.
+     1/1: $0\ram[99:99]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:481$884'.
+     1/1: $0\ram[100:100]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:474$883'.
+     1/1: $0\ram[101:101]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:467$882'.
+     1/1: $0\ram[102:102]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:460$881'.
+     1/1: $0\ram[103:103]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:453$880'.
+     1/1: $0\ram[104:104]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:446$879'.
+     1/1: $0\ram[105:105]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:439$878'.
+     1/1: $0\ram[106:106]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:432$877'.
+     1/1: $0\ram[107:107]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:425$876'.
+     1/1: $0\ram[108:108]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:418$875'.
+     1/1: $0\ram[109:109]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:411$874'.
+     1/1: $0\ram[110:110]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:404$873'.
+     1/1: $0\ram[111:111]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:397$872'.
+     1/1: $0\ram[112:112]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:390$871'.
+     1/1: $0\ram[113:113]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:383$870'.
+     1/1: $0\ram[114:114]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:376$869'.
+     1/1: $0\ram[115:115]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:369$868'.
+     1/1: $0\ram[116:116]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:362$867'.
+     1/1: $0\ram[117:117]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:355$866'.
+     1/1: $0\ram[118:118]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:348$865'.
+     1/1: $0\ram[119:119]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:341$864'.
+     1/1: $0\ram[120:120]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:334$863'.
+     1/1: $0\ram[121:121]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:327$862'.
+     1/1: $0\ram[122:122]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:320$861'.
+     1/1: $0\ram[123:123]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:313$860'.
+     1/1: $0\ram[124:124]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:306$859'.
+     1/1: $0\ram[125:125]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:299$858'.
+     1/1: $0\ram[126:126]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:292$857'.
+     1/1: $0\ram[127:127]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:285$856'.
+     1/1: $0\ram[128:128]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:278$855'.
+     1/1: $0\ram[129:129]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:271$854'.
+     1/1: $0\ram[130:130]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:264$853'.
+     1/1: $0\ram[131:131]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:257$852'.
+     1/1: $0\ram[132:132]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:250$851'.
+     1/1: $0\ram[133:133]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:243$850'.
+     1/1: $0\ram[134:134]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:236$849'.
+     1/1: $0\ram[135:135]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:229$848'.
+     1/1: $0\maybe_full[0:0]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:222$847'.
+     1/1: $0\N20[0:0]
+Creating decoders for process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:215$846'.
+     1/1: $0\R1[0:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\Queue_2.\ram [0]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1181$984'.
+  created $dff cell `$procdff$1305' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [1]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1174$983'.
+  created $dff cell `$procdff$1306' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [2]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1167$982'.
+  created $dff cell `$procdff$1307' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [3]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1160$981'.
+  created $dff cell `$procdff$1308' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [4]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1153$980'.
+  created $dff cell `$procdff$1309' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [5]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1146$979'.
+  created $dff cell `$procdff$1310' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [6]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1139$978'.
+  created $dff cell `$procdff$1311' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [7]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1132$977'.
+  created $dff cell `$procdff$1312' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [8]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1125$976'.
+  created $dff cell `$procdff$1313' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [9]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1118$975'.
+  created $dff cell `$procdff$1314' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [10]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1111$974'.
+  created $dff cell `$procdff$1315' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [11]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1104$973'.
+  created $dff cell `$procdff$1316' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [12]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1097$972'.
+  created $dff cell `$procdff$1317' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [13]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1090$971'.
+  created $dff cell `$procdff$1318' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [14]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1083$970'.
+  created $dff cell `$procdff$1319' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [15]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1076$969'.
+  created $dff cell `$procdff$1320' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [16]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1069$968'.
+  created $dff cell `$procdff$1321' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [17]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1062$967'.
+  created $dff cell `$procdff$1322' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [18]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1055$966'.
+  created $dff cell `$procdff$1323' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [19]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1048$965'.
+  created $dff cell `$procdff$1324' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [20]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1041$964'.
+  created $dff cell `$procdff$1325' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [21]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1034$963'.
+  created $dff cell `$procdff$1326' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [22]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1027$962'.
+  created $dff cell `$procdff$1327' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [23]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1020$961'.
+  created $dff cell `$procdff$1328' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [24]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1013$960'.
+  created $dff cell `$procdff$1329' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [25]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1006$959'.
+  created $dff cell `$procdff$1330' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [26]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:999$958'.
+  created $dff cell `$procdff$1331' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [27]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:992$957'.
+  created $dff cell `$procdff$1332' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [28]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:985$956'.
+  created $dff cell `$procdff$1333' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [29]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:978$955'.
+  created $dff cell `$procdff$1334' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [30]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:971$954'.
+  created $dff cell `$procdff$1335' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [31]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:964$953'.
+  created $dff cell `$procdff$1336' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [32]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:957$952'.
+  created $dff cell `$procdff$1337' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [33]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:950$951'.
+  created $dff cell `$procdff$1338' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [34]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:943$950'.
+  created $dff cell `$procdff$1339' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [35]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:936$949'.
+  created $dff cell `$procdff$1340' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [36]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:929$948'.
+  created $dff cell `$procdff$1341' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [37]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:922$947'.
+  created $dff cell `$procdff$1342' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [38]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:915$946'.
+  created $dff cell `$procdff$1343' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [39]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:908$945'.
+  created $dff cell `$procdff$1344' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [40]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:901$944'.
+  created $dff cell `$procdff$1345' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [41]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:894$943'.
+  created $dff cell `$procdff$1346' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [42]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:887$942'.
+  created $dff cell `$procdff$1347' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [43]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:880$941'.
+  created $dff cell `$procdff$1348' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [44]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:873$940'.
+  created $dff cell `$procdff$1349' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [45]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:866$939'.
+  created $dff cell `$procdff$1350' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [46]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:859$938'.
+  created $dff cell `$procdff$1351' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [47]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:852$937'.
+  created $dff cell `$procdff$1352' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [48]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:845$936'.
+  created $dff cell `$procdff$1353' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [49]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:838$935'.
+  created $dff cell `$procdff$1354' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [50]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:831$934'.
+  created $dff cell `$procdff$1355' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [51]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:824$933'.
+  created $dff cell `$procdff$1356' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [52]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:817$932'.
+  created $dff cell `$procdff$1357' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [53]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:810$931'.
+  created $dff cell `$procdff$1358' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [54]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:803$930'.
+  created $dff cell `$procdff$1359' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [55]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:796$929'.
+  created $dff cell `$procdff$1360' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [56]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:789$928'.
+  created $dff cell `$procdff$1361' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [57]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:782$927'.
+  created $dff cell `$procdff$1362' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [58]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:775$926'.
+  created $dff cell `$procdff$1363' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [59]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:768$925'.
+  created $dff cell `$procdff$1364' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [60]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:761$924'.
+  created $dff cell `$procdff$1365' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [61]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:754$923'.
+  created $dff cell `$procdff$1366' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [62]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:747$922'.
+  created $dff cell `$procdff$1367' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [63]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:740$921'.
+  created $dff cell `$procdff$1368' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [64]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:733$920'.
+  created $dff cell `$procdff$1369' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [65]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:726$919'.
+  created $dff cell `$procdff$1370' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [66]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:719$918'.
+  created $dff cell `$procdff$1371' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [67]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:712$917'.
+  created $dff cell `$procdff$1372' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [68]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:705$916'.
+  created $dff cell `$procdff$1373' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [69]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:698$915'.
+  created $dff cell `$procdff$1374' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [70]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:691$914'.
+  created $dff cell `$procdff$1375' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [71]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:684$913'.
+  created $dff cell `$procdff$1376' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [72]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:677$912'.
+  created $dff cell `$procdff$1377' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [73]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:670$911'.
+  created $dff cell `$procdff$1378' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [74]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:663$910'.
+  created $dff cell `$procdff$1379' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [75]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:656$909'.
+  created $dff cell `$procdff$1380' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [76]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:649$908'.
+  created $dff cell `$procdff$1381' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [77]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:642$907'.
+  created $dff cell `$procdff$1382' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [78]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:635$906'.
+  created $dff cell `$procdff$1383' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [79]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:628$905'.
+  created $dff cell `$procdff$1384' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [80]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:621$904'.
+  created $dff cell `$procdff$1385' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [81]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:614$903'.
+  created $dff cell `$procdff$1386' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [82]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:607$902'.
+  created $dff cell `$procdff$1387' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [83]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:600$901'.
+  created $dff cell `$procdff$1388' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [84]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:593$900'.
+  created $dff cell `$procdff$1389' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [85]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:586$899'.
+  created $dff cell `$procdff$1390' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [86]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:579$898'.
+  created $dff cell `$procdff$1391' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [87]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:572$897'.
+  created $dff cell `$procdff$1392' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [88]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:565$896'.
+  created $dff cell `$procdff$1393' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [89]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:558$895'.
+  created $dff cell `$procdff$1394' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [90]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:551$894'.
+  created $dff cell `$procdff$1395' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [91]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:544$893'.
+  created $dff cell `$procdff$1396' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [92]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:537$892'.
+  created $dff cell `$procdff$1397' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [93]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:530$891'.
+  created $dff cell `$procdff$1398' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [94]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:523$890'.
+  created $dff cell `$procdff$1399' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [95]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:516$889'.
+  created $dff cell `$procdff$1400' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [96]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:509$888'.
+  created $dff cell `$procdff$1401' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [97]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:502$887'.
+  created $dff cell `$procdff$1402' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [98]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:495$886'.
+  created $dff cell `$procdff$1403' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [99]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:488$885'.
+  created $dff cell `$procdff$1404' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [100]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:481$884'.
+  created $dff cell `$procdff$1405' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [101]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:474$883'.
+  created $dff cell `$procdff$1406' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [102]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:467$882'.
+  created $dff cell `$procdff$1407' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [103]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:460$881'.
+  created $dff cell `$procdff$1408' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [104]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:453$880'.
+  created $dff cell `$procdff$1409' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [105]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:446$879'.
+  created $dff cell `$procdff$1410' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [106]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:439$878'.
+  created $dff cell `$procdff$1411' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [107]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:432$877'.
+  created $dff cell `$procdff$1412' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [108]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:425$876'.
+  created $dff cell `$procdff$1413' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [109]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:418$875'.
+  created $dff cell `$procdff$1414' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [110]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:411$874'.
+  created $dff cell `$procdff$1415' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [111]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:404$873'.
+  created $dff cell `$procdff$1416' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [112]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:397$872'.
+  created $dff cell `$procdff$1417' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [113]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:390$871'.
+  created $dff cell `$procdff$1418' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [114]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:383$870'.
+  created $dff cell `$procdff$1419' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [115]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:376$869'.
+  created $dff cell `$procdff$1420' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [116]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:369$868'.
+  created $dff cell `$procdff$1421' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [117]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:362$867'.
+  created $dff cell `$procdff$1422' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [118]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:355$866'.
+  created $dff cell `$procdff$1423' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [119]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:348$865'.
+  created $dff cell `$procdff$1424' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [120]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:341$864'.
+  created $dff cell `$procdff$1425' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [121]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:334$863'.
+  created $dff cell `$procdff$1426' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [122]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:327$862'.
+  created $dff cell `$procdff$1427' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [123]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:320$861'.
+  created $dff cell `$procdff$1428' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [124]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:313$860'.
+  created $dff cell `$procdff$1429' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [125]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:306$859'.
+  created $dff cell `$procdff$1430' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [126]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:299$858'.
+  created $dff cell `$procdff$1431' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [127]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:292$857'.
+  created $dff cell `$procdff$1432' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [128]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:285$856'.
+  created $dff cell `$procdff$1433' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [129]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:278$855'.
+  created $dff cell `$procdff$1434' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [130]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:271$854'.
+  created $dff cell `$procdff$1435' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [131]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:264$853'.
+  created $dff cell `$procdff$1436' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [132]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:257$852'.
+  created $dff cell `$procdff$1437' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [133]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:250$851'.
+  created $dff cell `$procdff$1438' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [134]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:243$850'.
+  created $dff cell `$procdff$1439' with positive edge clock.
+Creating register for signal `\Queue_2.\ram [135]' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:236$849'.
+  created $dff cell `$procdff$1440' with positive edge clock.
+Creating register for signal `\Queue_2.\maybe_full' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:229$848'.
+  created $dff cell `$procdff$1441' with positive edge clock.
+Creating register for signal `\Queue_2.\N20' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:222$847'.
+  created $dff cell `$procdff$1442' with positive edge clock.
+Creating register for signal `\Queue_2.\R1' using process `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:215$846'.
+  created $dff cell `$procdff$1443' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1181$984'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1181$984'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1174$983'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1174$983'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1167$982'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1167$982'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1160$981'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1160$981'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1153$980'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1153$980'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1146$979'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1146$979'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1139$978'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1139$978'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1132$977'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1132$977'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1125$976'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1125$976'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1118$975'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1118$975'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1111$974'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1111$974'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1104$973'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1104$973'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1097$972'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1097$972'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1090$971'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1090$971'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1083$970'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1083$970'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1076$969'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1076$969'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1069$968'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1069$968'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1062$967'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1062$967'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1055$966'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1055$966'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1048$965'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1048$965'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1041$964'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1041$964'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1034$963'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1034$963'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1027$962'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1027$962'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1020$961'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1020$961'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1013$960'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1013$960'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1006$959'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:1006$959'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:999$958'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:999$958'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:992$957'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:992$957'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:985$956'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:985$956'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:978$955'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:978$955'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:971$954'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:971$954'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:964$953'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:964$953'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:957$952'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:957$952'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:950$951'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:950$951'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:943$950'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:943$950'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:936$949'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:936$949'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:929$948'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:929$948'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:922$947'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:922$947'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:915$946'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:915$946'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:908$945'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:908$945'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:901$944'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:901$944'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:894$943'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:894$943'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:887$942'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:887$942'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:880$941'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:880$941'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:873$940'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:873$940'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:866$939'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:866$939'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:859$938'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:859$938'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:852$937'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:852$937'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:845$936'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:845$936'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:838$935'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:838$935'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:831$934'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:831$934'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:824$933'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:824$933'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:817$932'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:817$932'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:810$931'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:810$931'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:803$930'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:803$930'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:796$929'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:796$929'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:789$928'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:789$928'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:782$927'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:782$927'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:775$926'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:775$926'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:768$925'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:768$925'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:761$924'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:761$924'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:754$923'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:754$923'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:747$922'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:747$922'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:740$921'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:740$921'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:733$920'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:733$920'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:726$919'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:726$919'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:719$918'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:719$918'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:712$917'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:712$917'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:705$916'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:705$916'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:698$915'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:698$915'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:691$914'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:691$914'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:684$913'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:684$913'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:677$912'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:677$912'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:670$911'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:670$911'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:663$910'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:663$910'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:656$909'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:656$909'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:649$908'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:649$908'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:642$907'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:642$907'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:635$906'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:635$906'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:628$905'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:628$905'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:621$904'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:621$904'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:614$903'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:614$903'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:607$902'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:607$902'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:600$901'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:600$901'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:593$900'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:593$900'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:586$899'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:586$899'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:579$898'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:579$898'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:572$897'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:572$897'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:565$896'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:565$896'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:558$895'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:558$895'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:551$894'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:551$894'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:544$893'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:544$893'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:537$892'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:537$892'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:530$891'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:530$891'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:523$890'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:523$890'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:516$889'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:516$889'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:509$888'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:509$888'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:502$887'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:502$887'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:495$886'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:495$886'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:488$885'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:488$885'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:481$884'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:481$884'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:474$883'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:474$883'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:467$882'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:467$882'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:460$881'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:460$881'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:453$880'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:453$880'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:446$879'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:446$879'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:439$878'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:439$878'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:432$877'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:432$877'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:425$876'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:425$876'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:418$875'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:418$875'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:411$874'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:411$874'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:404$873'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:404$873'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:397$872'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:397$872'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:390$871'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:390$871'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:383$870'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:383$870'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:376$869'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:376$869'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:369$868'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:369$868'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:362$867'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:362$867'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:355$866'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:355$866'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:348$865'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:348$865'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:341$864'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:341$864'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:334$863'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:334$863'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:327$862'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:327$862'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:320$861'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:320$861'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:313$860'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:313$860'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:306$859'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:306$859'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:299$858'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:299$858'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:292$857'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:292$857'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:285$856'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:285$856'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:278$855'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:278$855'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:271$854'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:271$854'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:264$853'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:264$853'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:257$852'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:257$852'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:250$851'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:250$851'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:243$850'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:243$850'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:236$849'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:236$849'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:229$848'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:229$848'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:222$847'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:222$847'.
+Found and cleaned up 1 empty switch in `\Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:215$846'.
+Removing empty process `Queue_2.$proc$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:215$846'.
+Cleaned up 139 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Queue_2.
+<suppressed ~79 debug messages>
+
+3.3. Executing FLATTEN pass (flatten design).
+
+3.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Queue_2.
+
+3.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Queue_2..
+Removed 8 unused cells and 396 unused wires.
+<suppressed ~18 debug messages>
+
+3.6. Executing CHECK pass (checking for obvious problems).
+Checking module Queue_2...
+Found and reported 0 problems.
+
+3.7. Executing OPT pass (performing simple optimizations).
+
+3.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Queue_2.
+
+3.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Queue_2'.
+Computing hashes of 446 cells of `\Queue_2'.
+Finding duplicate cells in `\Queue_2'.
+Computing hashes of 443 cells of `\Queue_2'.
+Finding duplicate cells in `\Queue_2'.
+<suppressed ~9 debug messages>
+Removed a total of 3 cells.
+
+3.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Queue_2..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:213$844.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:211$842.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:209$840.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:207$838.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:205$836.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:203$834.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:201$832.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:199$830.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:197$828.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:195$826.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:193$824.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:191$822.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:189$820.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:187$818.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:185$816.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:183$814.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:181$812.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:179$810.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:177$808.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:175$806.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:173$804.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:171$802.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:169$800.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:167$798.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:165$796.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:163$794.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:161$792.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:159$790.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:157$788.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:155$786.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:153$784.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:151$782.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:149$780.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:147$778.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:145$776.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:143$774.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:141$772.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:139$770.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:137$768.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:135$766.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:133$764.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:131$762.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:129$760.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:127$758.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:125$756.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:123$754.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:121$752.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:119$750.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:117$748.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:115$746.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:113$744.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:111$742.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:109$740.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:107$738.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:105$736.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:103$734.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:101$732.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:99$730.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:97$728.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:95$726.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:93$724.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:91$722.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:89$720.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:87$718.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:85$716.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:83$714.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:81$712.
+    dead port 2/2 on $mux $ternary$/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/gf12/coyote/Queue_2.v:78$710.
+Removed 68 multiplexer ports.
+<suppressed ~499 debug messages>
+
+3.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Queue_2.
+Performed a total of 0 changes.
+
+3.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Queue_2'.
+Computing hashes of 375 cells of `\Queue_2'.
+Finding duplicate cells in `\Queue_2'.
+Removed a total of 0 cells.
+
+3.7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Queue_2..
+Removed 0 unused cells and 68 unused wires.
+<suppressed ~1 debug messages>
+
+3.7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Queue_2.
+
+3.7.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.7.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Queue_2..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~431 debug messages>
+
+3.7.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Queue_2.
+Performed a total of 0 changes.
+
+3.7.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Queue_2'.
+Computing hashes of 375 cells of `\Queue_2'.
+Finding duplicate cells in `\Queue_2'.
+Removed a total of 0 cells.
+
+3.7.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.7.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Queue_2..
+
+3.7.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Queue_2.
+
+3.7.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.8. Executing FSM pass (extract and optimize FSM).
+
+3.8.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.8.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.8.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Queue_2..
+
+3.8.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.8.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.8.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.8.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.9. Executing OPT pass (performing simple optimizations).
+
+3.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Queue_2.
+
+3.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Queue_2'.
+Computing hashes of 375 cells of `\Queue_2'.
+Finding duplicate cells in `\Queue_2'.
+Removed a total of 0 cells.
+
+3.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Queue_2..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~431 debug messages>
+
+3.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Queue_2.
+Performed a total of 0 changes.
+
+3.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Queue_2'.
+Computing hashes of 375 cells of `\Queue_2'.
+Finding duplicate cells in `\Queue_2'.
+Removed a total of 0 cells.
+
+3.9.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$1428 ($dff) from module Queue_2 (D = \io_enq_bits_addr [19], Q = \ram [123]).
+Adding EN signal on $procdff$1360 ($dff) from module Queue_2 (D = \io_enq_bits_addr [19], Q = \ram [55]).
+Adding EN signal on $procdff$1361 ($dff) from module Queue_2 (D = \io_enq_bits_addr [20], Q = \ram [56]).
+Adding EN signal on $procdff$1362 ($dff) from module Queue_2 (D = \io_enq_bits_addr [21], Q = \ram [57]).
+Adding EN signal on $procdff$1363 ($dff) from module Queue_2 (D = \io_enq_bits_addr [22], Q = \ram [58]).
+Adding EN signal on $procdff$1364 ($dff) from module Queue_2 (D = \io_enq_bits_addr [23], Q = \ram [59]).
+Adding EN signal on $procdff$1365 ($dff) from module Queue_2 (D = \io_enq_bits_addr [24], Q = \ram [60]).
+Adding EN signal on $procdff$1366 ($dff) from module Queue_2 (D = \io_enq_bits_addr [25], Q = \ram [61]).
+Adding EN signal on $procdff$1367 ($dff) from module Queue_2 (D = \io_enq_bits_addr [26], Q = \ram [62]).
+Adding EN signal on $procdff$1368 ($dff) from module Queue_2 (D = \io_enq_bits_addr [27], Q = \ram [63]).
+Adding EN signal on $procdff$1369 ($dff) from module Queue_2 (D = \io_enq_bits_addr [28], Q = \ram [64]).
+Adding EN signal on $procdff$1370 ($dff) from module Queue_2 (D = \io_enq_bits_addr [29], Q = \ram [65]).
+Adding EN signal on $procdff$1371 ($dff) from module Queue_2 (D = \io_enq_bits_addr [30], Q = \ram [66]).
+Adding EN signal on $procdff$1372 ($dff) from module Queue_2 (D = \io_enq_bits_addr [31], Q = \ram [67]).
+Adding EN signal on $procdff$1373 ($dff) from module Queue_2 (D = \io_enq_bits_user, Q = \ram [68]).
+Adding EN signal on $procdff$1374 ($dff) from module Queue_2 (D = \io_enq_bits_id [0], Q = \ram [69]).
+Adding EN signal on $procdff$1375 ($dff) from module Queue_2 (D = \io_enq_bits_id [1], Q = \ram [70]).
+Adding EN signal on $procdff$1376 ($dff) from module Queue_2 (D = \io_enq_bits_id [2], Q = \ram [71]).
+Adding EN signal on $procdff$1377 ($dff) from module Queue_2 (D = \io_enq_bits_id [3], Q = \ram [72]).
+Adding EN signal on $procdff$1378 ($dff) from module Queue_2 (D = \io_enq_bits_id [4], Q = \ram [73]).
+Adding EN signal on $procdff$1379 ($dff) from module Queue_2 (D = \io_enq_bits_id [5], Q = \ram [74]).
+Adding EN signal on $procdff$1380 ($dff) from module Queue_2 (D = \io_enq_bits_region [0], Q = \ram [75]).
+Adding EN signal on $procdff$1381 ($dff) from module Queue_2 (D = \io_enq_bits_region [1], Q = \ram [76]).
+Adding EN signal on $procdff$1382 ($dff) from module Queue_2 (D = \io_enq_bits_region [2], Q = \ram [77]).
+Adding EN signal on $procdff$1383 ($dff) from module Queue_2 (D = \io_enq_bits_region [3], Q = \ram [78]).
+Adding EN signal on $procdff$1384 ($dff) from module Queue_2 (D = \io_enq_bits_qos [0], Q = \ram [79]).
+Adding EN signal on $procdff$1385 ($dff) from module Queue_2 (D = \io_enq_bits_qos [1], Q = \ram [80]).
+Adding EN signal on $procdff$1386 ($dff) from module Queue_2 (D = \io_enq_bits_qos [2], Q = \ram [81]).
+Adding EN signal on $procdff$1387 ($dff) from module Queue_2 (D = \io_enq_bits_qos [3], Q = \ram [82]).
+Adding EN signal on $procdff$1388 ($dff) from module Queue_2 (D = \io_enq_bits_prot [0], Q = \ram [83]).
+Adding EN signal on $procdff$1389 ($dff) from module Queue_2 (D = \io_enq_bits_prot [1], Q = \ram [84]).
+Adding EN signal on $procdff$1390 ($dff) from module Queue_2 (D = \io_enq_bits_prot [2], Q = \ram [85]).
+Adding EN signal on $procdff$1391 ($dff) from module Queue_2 (D = \io_enq_bits_cache [0], Q = \ram [86]).
+Adding EN signal on $procdff$1392 ($dff) from module Queue_2 (D = \io_enq_bits_cache [1], Q = \ram [87]).
+Adding EN signal on $procdff$1393 ($dff) from module Queue_2 (D = \io_enq_bits_cache [2], Q = \ram [88]).
+Adding EN signal on $procdff$1394 ($dff) from module Queue_2 (D = \io_enq_bits_cache [3], Q = \ram [89]).
+Adding EN signal on $procdff$1395 ($dff) from module Queue_2 (D = \io_enq_bits_lock, Q = \ram [90]).
+Adding EN signal on $procdff$1396 ($dff) from module Queue_2 (D = \io_enq_bits_burst [0], Q = \ram [91]).
+Adding EN signal on $procdff$1397 ($dff) from module Queue_2 (D = \io_enq_bits_burst [1], Q = \ram [92]).
+Adding EN signal on $procdff$1398 ($dff) from module Queue_2 (D = \io_enq_bits_size [0], Q = \ram [93]).
+Adding EN signal on $procdff$1399 ($dff) from module Queue_2 (D = \io_enq_bits_size [1], Q = \ram [94]).
+Adding EN signal on $procdff$1400 ($dff) from module Queue_2 (D = \io_enq_bits_size [2], Q = \ram [95]).
+Adding EN signal on $procdff$1401 ($dff) from module Queue_2 (D = \io_enq_bits_len [0], Q = \ram [96]).
+Adding EN signal on $procdff$1402 ($dff) from module Queue_2 (D = \io_enq_bits_len [1], Q = \ram [97]).
+Adding EN signal on $procdff$1403 ($dff) from module Queue_2 (D = \io_enq_bits_len [2], Q = \ram [98]).
+Adding EN signal on $procdff$1404 ($dff) from module Queue_2 (D = \io_enq_bits_len [3], Q = \ram [99]).
+Adding EN signal on $procdff$1405 ($dff) from module Queue_2 (D = \io_enq_bits_len [4], Q = \ram [100]).
+Adding EN signal on $procdff$1406 ($dff) from module Queue_2 (D = \io_enq_bits_len [5], Q = \ram [101]).
+Adding EN signal on $procdff$1407 ($dff) from module Queue_2 (D = \io_enq_bits_len [6], Q = \ram [102]).
+Adding EN signal on $procdff$1408 ($dff) from module Queue_2 (D = \io_enq_bits_len [7], Q = \ram [103]).
+Adding EN signal on $procdff$1409 ($dff) from module Queue_2 (D = \io_enq_bits_addr [0], Q = \ram [104]).
+Adding EN signal on $procdff$1410 ($dff) from module Queue_2 (D = \io_enq_bits_addr [1], Q = \ram [105]).
+Adding EN signal on $procdff$1411 ($dff) from module Queue_2 (D = \io_enq_bits_addr [2], Q = \ram [106]).
+Adding EN signal on $procdff$1412 ($dff) from module Queue_2 (D = \io_enq_bits_addr [3], Q = \ram [107]).
+Adding EN signal on $procdff$1413 ($dff) from module Queue_2 (D = \io_enq_bits_addr [4], Q = \ram [108]).
+Adding EN signal on $procdff$1414 ($dff) from module Queue_2 (D = \io_enq_bits_addr [5], Q = \ram [109]).
+Adding EN signal on $procdff$1415 ($dff) from module Queue_2 (D = \io_enq_bits_addr [6], Q = \ram [110]).
+Adding EN signal on $procdff$1416 ($dff) from module Queue_2 (D = \io_enq_bits_addr [7], Q = \ram [111]).
+Adding EN signal on $procdff$1417 ($dff) from module Queue_2 (D = \io_enq_bits_addr [8], Q = \ram [112]).
+Adding EN signal on $procdff$1418 ($dff) from module Queue_2 (D = \io_enq_bits_addr [9], Q = \ram [113]).
+Adding EN signal on $procdff$1419 ($dff) from module Queue_2 (D = \io_enq_bits_addr [10], Q = \ram [114]).
+Adding EN signal on $procdff$1420 ($dff) from module Queue_2 (D = \io_enq_bits_addr [11], Q = \ram [115]).
+Adding EN signal on $procdff$1421 ($dff) from module Queue_2 (D = \io_enq_bits_addr [12], Q = \ram [116]).
+Adding EN signal on $procdff$1422 ($dff) from module Queue_2 (D = \io_enq_bits_addr [13], Q = \ram [117]).
+Adding EN signal on $procdff$1423 ($dff) from module Queue_2 (D = \io_enq_bits_addr [14], Q = \ram [118]).
+Adding EN signal on $procdff$1424 ($dff) from module Queue_2 (D = \io_enq_bits_addr [15], Q = \ram [119]).
+Adding EN signal on $procdff$1425 ($dff) from module Queue_2 (D = \io_enq_bits_addr [16], Q = \ram [120]).
+Adding EN signal on $procdff$1426 ($dff) from module Queue_2 (D = \io_enq_bits_addr [17], Q = \ram [121]).
+Adding EN signal on $procdff$1427 ($dff) from module Queue_2 (D = \io_enq_bits_addr [18], Q = \ram [122]).
+Adding EN signal on $procdff$1429 ($dff) from module Queue_2 (D = \io_enq_bits_addr [20], Q = \ram [124]).
+Adding EN signal on $procdff$1442 ($dff) from module Queue_2 (D = \N13, Q = \N20).
+Adding SRST signal on $auto$ff.cc:337:slice$1518 ($dffe) from module Queue_2 (D = \N19, Q = \N20, rval = 1'0).
+Adding EN signal on $procdff$1441 ($dff) from module Queue_2 (D = \N17, Q = \maybe_full).
+Adding SRST signal on $auto$ff.cc:337:slice$1524 ($dffe) from module Queue_2 (D = \N3, Q = \maybe_full, rval = 1'0).
+Adding EN signal on $procdff$1440 ($dff) from module Queue_2 (D = \io_enq_bits_addr [31], Q = \ram [135]).
+Adding EN signal on $procdff$1443 ($dff) from module Queue_2 (D = \N9, Q = \R1).
+Adding SRST signal on $auto$ff.cc:337:slice$1531 ($dffe) from module Queue_2 (D = \T3, Q = \R1, rval = 1'0).
+Adding EN signal on $procdff$1439 ($dff) from module Queue_2 (D = \io_enq_bits_addr [30], Q = \ram [134]).
+Adding EN signal on $procdff$1430 ($dff) from module Queue_2 (D = \io_enq_bits_addr [21], Q = \ram [125]).
+Adding EN signal on $procdff$1438 ($dff) from module Queue_2 (D = \io_enq_bits_addr [29], Q = \ram [133]).
+Adding EN signal on $procdff$1437 ($dff) from module Queue_2 (D = \io_enq_bits_addr [28], Q = \ram [132]).
+Adding EN signal on $procdff$1436 ($dff) from module Queue_2 (D = \io_enq_bits_addr [27], Q = \ram [131]).
+Adding EN signal on $procdff$1435 ($dff) from module Queue_2 (D = \io_enq_bits_addr [26], Q = \ram [130]).
+Adding EN signal on $procdff$1434 ($dff) from module Queue_2 (D = \io_enq_bits_addr [25], Q = \ram [129]).
+Adding EN signal on $procdff$1433 ($dff) from module Queue_2 (D = \io_enq_bits_addr [24], Q = \ram [128]).
+Adding EN signal on $procdff$1432 ($dff) from module Queue_2 (D = \io_enq_bits_addr [23], Q = \ram [127]).
+Adding EN signal on $procdff$1431 ($dff) from module Queue_2 (D = \io_enq_bits_addr [22], Q = \ram [126]).
+Adding EN signal on $procdff$1305 ($dff) from module Queue_2 (D = \io_enq_bits_user, Q = \ram [0]).
+Adding EN signal on $procdff$1306 ($dff) from module Queue_2 (D = \io_enq_bits_id [0], Q = \ram [1]).
+Adding EN signal on $procdff$1307 ($dff) from module Queue_2 (D = \io_enq_bits_id [1], Q = \ram [2]).
+Adding EN signal on $procdff$1308 ($dff) from module Queue_2 (D = \io_enq_bits_id [2], Q = \ram [3]).
+Adding EN signal on $procdff$1309 ($dff) from module Queue_2 (D = \io_enq_bits_id [3], Q = \ram [4]).
+Adding EN signal on $procdff$1310 ($dff) from module Queue_2 (D = \io_enq_bits_id [4], Q = \ram [5]).
+Adding EN signal on $procdff$1311 ($dff) from module Queue_2 (D = \io_enq_bits_id [5], Q = \ram [6]).
+Adding EN signal on $procdff$1312 ($dff) from module Queue_2 (D = \io_enq_bits_region [0], Q = \ram [7]).
+Adding EN signal on $procdff$1313 ($dff) from module Queue_2 (D = \io_enq_bits_region [1], Q = \ram [8]).
+Adding EN signal on $procdff$1314 ($dff) from module Queue_2 (D = \io_enq_bits_region [2], Q = \ram [9]).
+Adding EN signal on $procdff$1315 ($dff) from module Queue_2 (D = \io_enq_bits_region [3], Q = \ram [10]).
+Adding EN signal on $procdff$1316 ($dff) from module Queue_2 (D = \io_enq_bits_qos [0], Q = \ram [11]).
+Adding EN signal on $procdff$1317 ($dff) from module Queue_2 (D = \io_enq_bits_qos [1], Q = \ram [12]).
+Adding EN signal on $procdff$1318 ($dff) from module Queue_2 (D = \io_enq_bits_qos [2], Q = \ram [13]).
+Adding EN signal on $procdff$1319 ($dff) from module Queue_2 (D = \io_enq_bits_qos [3], Q = \ram [14]).
+Adding EN signal on $procdff$1320 ($dff) from module Queue_2 (D = \io_enq_bits_prot [0], Q = \ram [15]).
+Adding EN signal on $procdff$1321 ($dff) from module Queue_2 (D = \io_enq_bits_prot [1], Q = \ram [16]).
+Adding EN signal on $procdff$1322 ($dff) from module Queue_2 (D = \io_enq_bits_prot [2], Q = \ram [17]).
+Adding EN signal on $procdff$1323 ($dff) from module Queue_2 (D = \io_enq_bits_cache [0], Q = \ram [18]).
+Adding EN signal on $procdff$1324 ($dff) from module Queue_2 (D = \io_enq_bits_cache [1], Q = \ram [19]).
+Adding EN signal on $procdff$1325 ($dff) from module Queue_2 (D = \io_enq_bits_cache [2], Q = \ram [20]).
+Adding EN signal on $procdff$1326 ($dff) from module Queue_2 (D = \io_enq_bits_cache [3], Q = \ram [21]).
+Adding EN signal on $procdff$1327 ($dff) from module Queue_2 (D = \io_enq_bits_lock, Q = \ram [22]).
+Adding EN signal on $procdff$1328 ($dff) from module Queue_2 (D = \io_enq_bits_burst [0], Q = \ram [23]).
+Adding EN signal on $procdff$1329 ($dff) from module Queue_2 (D = \io_enq_bits_burst [1], Q = \ram [24]).
+Adding EN signal on $procdff$1330 ($dff) from module Queue_2 (D = \io_enq_bits_size [0], Q = \ram [25]).
+Adding EN signal on $procdff$1331 ($dff) from module Queue_2 (D = \io_enq_bits_size [1], Q = \ram [26]).
+Adding EN signal on $procdff$1332 ($dff) from module Queue_2 (D = \io_enq_bits_size [2], Q = \ram [27]).
+Adding EN signal on $procdff$1333 ($dff) from module Queue_2 (D = \io_enq_bits_len [0], Q = \ram [28]).
+Adding EN signal on $procdff$1334 ($dff) from module Queue_2 (D = \io_enq_bits_len [1], Q = \ram [29]).
+Adding EN signal on $procdff$1335 ($dff) from module Queue_2 (D = \io_enq_bits_len [2], Q = \ram [30]).
+Adding EN signal on $procdff$1336 ($dff) from module Queue_2 (D = \io_enq_bits_len [3], Q = \ram [31]).
+Adding EN signal on $procdff$1337 ($dff) from module Queue_2 (D = \io_enq_bits_len [4], Q = \ram [32]).
+Adding EN signal on $procdff$1338 ($dff) from module Queue_2 (D = \io_enq_bits_len [5], Q = \ram [33]).
+Adding EN signal on $procdff$1339 ($dff) from module Queue_2 (D = \io_enq_bits_len [6], Q = \ram [34]).
+Adding EN signal on $procdff$1340 ($dff) from module Queue_2 (D = \io_enq_bits_len [7], Q = \ram [35]).
+Adding EN signal on $procdff$1341 ($dff) from module Queue_2 (D = \io_enq_bits_addr [0], Q = \ram [36]).
+Adding EN signal on $procdff$1342 ($dff) from module Queue_2 (D = \io_enq_bits_addr [1], Q = \ram [37]).
+Adding EN signal on $procdff$1343 ($dff) from module Queue_2 (D = \io_enq_bits_addr [2], Q = \ram [38]).
+Adding EN signal on $procdff$1344 ($dff) from module Queue_2 (D = \io_enq_bits_addr [3], Q = \ram [39]).
+Adding EN signal on $procdff$1345 ($dff) from module Queue_2 (D = \io_enq_bits_addr [4], Q = \ram [40]).
+Adding EN signal on $procdff$1346 ($dff) from module Queue_2 (D = \io_enq_bits_addr [5], Q = \ram [41]).
+Adding EN signal on $procdff$1347 ($dff) from module Queue_2 (D = \io_enq_bits_addr [6], Q = \ram [42]).
+Adding EN signal on $procdff$1348 ($dff) from module Queue_2 (D = \io_enq_bits_addr [7], Q = \ram [43]).
+Adding EN signal on $procdff$1349 ($dff) from module Queue_2 (D = \io_enq_bits_addr [8], Q = \ram [44]).
+Adding EN signal on $procdff$1350 ($dff) from module Queue_2 (D = \io_enq_bits_addr [9], Q = \ram [45]).
+Adding EN signal on $procdff$1351 ($dff) from module Queue_2 (D = \io_enq_bits_addr [10], Q = \ram [46]).
+Adding EN signal on $procdff$1352 ($dff) from module Queue_2 (D = \io_enq_bits_addr [11], Q = \ram [47]).
+Adding EN signal on $procdff$1353 ($dff) from module Queue_2 (D = \io_enq_bits_addr [12], Q = \ram [48]).
+Adding EN signal on $procdff$1354 ($dff) from module Queue_2 (D = \io_enq_bits_addr [13], Q = \ram [49]).
+Adding EN signal on $procdff$1355 ($dff) from module Queue_2 (D = \io_enq_bits_addr [14], Q = \ram [50]).
+Adding EN signal on $procdff$1356 ($dff) from module Queue_2 (D = \io_enq_bits_addr [15], Q = \ram [51]).
+Adding EN signal on $procdff$1357 ($dff) from module Queue_2 (D = \io_enq_bits_addr [16], Q = \ram [52]).
+Adding EN signal on $procdff$1358 ($dff) from module Queue_2 (D = \io_enq_bits_addr [17], Q = \ram [53]).
+Adding EN signal on $procdff$1359 ($dff) from module Queue_2 (D = \io_enq_bits_addr [18], Q = \ram [54]).
+
+3.9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Queue_2..
+Removed 145 unused cells and 145 unused wires.
+<suppressed ~149 debug messages>
+
+3.9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Queue_2.
+
+3.9.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.9.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Queue_2..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~147 debug messages>
+
+3.9.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Queue_2.
+Performed a total of 0 changes.
+
+3.9.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Queue_2'.
+Computing hashes of 236 cells of `\Queue_2'.
+Finding duplicate cells in `\Queue_2'.
+Removed a total of 0 cells.
+
+3.9.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.9.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Queue_2..
+
+3.9.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Queue_2.
+
+3.9.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.10. Executing WREDUCE pass (reducing word size of cells).
+
+3.11. Executing PEEPOPT pass (run peephole optimizers).
+
+3.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Queue_2..
+
+3.13. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module Queue_2:
+  created 0 $alu and 0 $macc cells.
+
+3.14. Executing SHARE pass (SAT-based resource sharing).
+
+3.15. Executing OPT pass (performing simple optimizations).
+
+3.15.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Queue_2.
+
+3.15.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Queue_2'.
+Computing hashes of 236 cells of `\Queue_2'.
+Finding duplicate cells in `\Queue_2'.
+Removed a total of 0 cells.
+
+3.15.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Queue_2..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~147 debug messages>
+
+3.15.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Queue_2.
+Performed a total of 0 changes.
+
+3.15.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Queue_2'.
+Computing hashes of 236 cells of `\Queue_2'.
+Finding duplicate cells in `\Queue_2'.
+Removed a total of 0 cells.
+
+3.15.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.15.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Queue_2..
+
+3.15.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Queue_2.
+
+3.15.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.16. Executing MEMORY pass.
+
+3.16.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.16.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.16.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.16.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.16.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.16.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Queue_2..
+
+3.16.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.16.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.16.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Queue_2..
+
+3.16.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Queue_2..
+
+3.18. Executing OPT pass (performing simple optimizations).
+
+3.18.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Queue_2.
+<suppressed ~6 debug messages>
+
+3.18.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Queue_2'.
+Computing hashes of 233 cells of `\Queue_2'.
+Finding duplicate cells in `\Queue_2'.
+Removed a total of 0 cells.
+
+3.18.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.18.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Queue_2..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+3.18.5. Finished fast OPT passes.
+
+3.19. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.20. Executing OPT pass (performing simple optimizations).
+
+3.20.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Queue_2.
+
+3.20.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Queue_2'.
+Computing hashes of 233 cells of `\Queue_2'.
+Finding duplicate cells in `\Queue_2'.
+Removed a total of 0 cells.
+
+3.20.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \Queue_2..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~138 debug messages>
+
+3.20.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \Queue_2.
+Performed a total of 0 changes.
+
+3.20.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Queue_2'.
+Computing hashes of 233 cells of `\Queue_2'.
+Finding duplicate cells in `\Queue_2'.
+Removed a total of 0 cells.
+
+3.20.6. Executing OPT_SHARE pass.
+
+3.20.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.20.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Queue_2..
+
+3.20.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Queue_2.
+
+3.20.10. Finished fast OPT passes. (There is nothing left to do.)
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/workspace/OpenROAD-flow-scripts/tools/install/yosys/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $sdffce.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $and.
+No more expansions possible.
+<suppressed ~310 debug messages>
+
+3.22. Executing OPT pass (performing simple optimizations).
+
+3.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Queue_2.
+
+3.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Queue_2'.
+Computing hashes of 234 cells of `\Queue_2'.
+Finding duplicate cells in `\Queue_2'.
+Removed a total of 0 cells.
+
+3.22.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.22.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Queue_2..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+3.22.5. Finished fast OPT passes.
+
+3.23. Executing ABC pass (technology mapping using ABC).
+
+3.23.1. Extracting gate netlist of module `\Queue_2' to `<abc-temp-dir>/input.blif'..
+
+3.23.1.1. Executed ABC.
+Extracted 95 gates and 238 wires to a netlist network with 142 inputs and 83 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+3.23.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:        1
+ABC RESULTS:            ANDNOT cells:        2
+ABC RESULTS:               MUX cells:       68
+ABC RESULTS:              NAND cells:        4
+ABC RESULTS:               NOT cells:        5
+ABC RESULTS:                OR cells:        4
+ABC RESULTS:             ORNOT cells:        1
+ABC RESULTS:               XOR cells:        2
+ABC RESULTS:        internal signals:       13
+ABC RESULTS:           input signals:      142
+ABC RESULTS:          output signals:       83
+Removing temp directory.
+Removing global temp directory.
+
+3.24. Executing OPT pass (performing simple optimizations).
+
+3.24.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module Queue_2.
+
+3.24.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\Queue_2'.
+Computing hashes of 226 cells of `\Queue_2'.
+Finding duplicate cells in `\Queue_2'.
+Removed a total of 0 cells.
+
+3.24.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.24.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Queue_2..
+Removed 0 unused cells and 237 unused wires.
+<suppressed ~10 debug messages>
+
+3.24.5. Finished fast OPT passes.
+
+3.25. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `Queue_2'. Setting top module to Queue_2.
+
+3.25.1. Analyzing design hierarchy..
+Top module:  \Queue_2
+
+3.25.2. Analyzing design hierarchy..
+Top module:  \Queue_2
+Removed 0 unused modules.
+
+3.26. Printing statistics.
+
+=== Queue_2 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       54 wires
+      304 wire bits
+       47 public wires
+      297 public wire bits
+       29 ports
+      144 port bits
+      226 cells
+        2   $_ANDNOT_
+        1   $_AND_
+      136   $_DFFE_PP_
+       68   $_MUX_
+        4   $_NAND_
+        5   $_NOT_
+        1   $_ORNOT_
+        4   $_OR_
+        3   $_SDFFCE_PP0P_
+        2   $_XOR_
+
+3.27. Executing CHECK pass (checking for obvious problems).
+Checking module Queue_2...
+Found and reported 0 problems.
+
+4. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+  cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+  cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+  cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \DFFR_X1 _DFF_PN0_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R));
+    \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    unmapped dff cell: $_DFFSR_NNN_
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    \DFFRS_X1 _DFFSR_PNN_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .RN( R), .SN( S));
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+4.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+<suppressed ~8 debug messages>
+Mapping DFF cells in module `\Queue_2':
+  mapped 139 $_DFF_P_ cells to \DFF_X1 cells.
+
+5. Executing ABC pass (technology mapping using ABC).
+
+5.1. Extracting gate netlist of module `\Queue_2' to `<abc-temp-dir>/input.blif'..
+
+5.1.1. Executed ABC.
+Extracted 229 gates and 442 wires to a netlist network with 212 inputs and 211 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: UC Berkeley, ABC 1.01 (compiled Apr  1 2026 06:23:47)
+ABC: abc 01> empty
+ABC: abc 01> source <abc-temp-dir>/abc.script
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.04 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATE_X8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLH_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DLL_X2".
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "TAPCELL_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X2" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X4" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X8" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X16" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "FILLCELL_X32" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC0_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped cell "LOGIC1_X1" due to dont_use attribute.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFRS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFR_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFFS_X2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "SDFF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
+ABC: Library "NangateOpenCellLibrary" from "/workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (45 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.08 sec
+ABC: Memory =   11.38 MB. Time =     0.08 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "FA_X1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+ABC: 
+ABC: YOSYS_ABC_DONE 
+
+5.1.2. Re-integrating ABC results.
+ABC RESULTS:           AND2_X1 cells:        1
+ABC RESULTS:         AOI211_X1 cells:        2
+ABC RESULTS:          AOI21_X1 cells:        3
+ABC RESULTS:            INV_X1 cells:        5
+ABC RESULTS:           MUX2_X1 cells:      204
+ABC RESULTS:          NAND2_X1 cells:        3
+ABC RESULTS:           NOR2_X1 cells:        2
+ABC RESULTS:          OAI21_X1 cells:        2
+ABC RESULTS:          XNOR2_X1 cells:        1
+ABC RESULTS:        internal signals:       19
+ABC RESULTS:           input signals:      212
+ABC RESULTS:          output signals:      211
+Removing temp directory.
+Removing global temp directory.
+
+6. Executing SETUNDEF pass (replace undef values with defined constants).
+
+7. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \Queue_2..
+Removed 0 unused cells and 449 unused wires.
+<suppressed ~13 debug messages>
+
+9. Executing HILOMAP pass (mapping to constant drivers).
+
+10. Executing Verilog backend.
+
+10.1. Executing BMUXMAP pass.
+
+10.2. Executing DEMUXMAP pass.
+Dumping module `\Queue_2'.
+
+11. Printing statistics.
+
+=== Queue_2 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      458        - wires
+      573        - wire bits
+      170        - public wires
+      285        - public wire bits
+       29        - ports
+      144        - port bits
+      362 1.03E+03 cells
+        1    1.064   AND2_X1
+        2     2.66   AOI211_X1
+        3    3.192   AOI21_X1
+      139  628.558   DFF_X1
+        5     2.66   INV_X1
+      204  379.848   MUX2_X1
+        3    2.394   NAND2_X1
+        2    1.596   NOR2_X1
+        2    2.128   OAI21_X1
+        1    1.596   XNOR2_X1
+
+   Chip area for module '\Queue_2': 1025.696000
+     of which used for sequential elements: 628.558000 (61.28%)
+
+End of script. Logfile hash: d26d743c73, CPU: user 0.27s system 0.04s, MEM: 39.04 MB peak
+Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+Time spent: 46% 2x abc (0 sec), 9% 2x stat (0 sec), ...

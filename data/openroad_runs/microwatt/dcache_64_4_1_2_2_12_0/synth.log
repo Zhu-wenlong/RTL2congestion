@@ -1,0 +1,34 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.63 (git sha1 d3e297fcd, g++ 13.3.0-6ubuntu2~24.04.1 -fPIC -O3) [the-openroad-project/yosys]
+
+-- Executing script file `/workspace/nangate45_gpl_results_all/microwatt/dcache_64_4_1_2_2_12_0/synth.ys' --
+
+1. Executing Liberty frontend: /workspace/OpenROAD-flow-scripts/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib
+Ignoring cell CLKGATETST_X1 with missing function on output IQ.
+Ignoring cell CLKGATETST_X2 with missing function on output IQ.
+Ignoring cell CLKGATETST_X4 with missing function on output IQ.
+Ignoring cell CLKGATETST_X8 with missing function on output IQ.
+Ignoring cell CLKGATE_X1 with missing function on output IQ.
+Ignoring cell CLKGATE_X2 with missing function on output IQ.
+Ignoring cell CLKGATE_X4 with missing function on output IQ.
+Ignoring cell CLKGATE_X8 with missing function on output IQ.
+Imported 127 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/dcache_64_4_1_2_2_12_0.v
+Parsing Verilog input from `/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/dcache_64_4_1_2_2_12_0.v' to AST representation.
+/workspace/congestion_project/dataset/openROAD_low_level_modules_yosys_v1/sky130hd/microwatt/dcache_64_4_1_2_2_12_0.v:2734: Warning: Yosys has only limited support for tri-state logic at the moment.
+Generating RTLIL representation for module `\dcache_64_4_1_2_2_12_0'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \dcache_64_4_1_2_2_12_0
+ERROR: Module `\cache_ram_5_64_1489f923c4dca729178b3e3233458550d8dddf29' referenced in module `\dcache_64_4_1_2_2_12_0' in cell `\rams:1.way' is not part of the design.

@@ -95,9 +95,10 @@ def train_and_evaluate(data_path, seed, device, results_dir):
         for xb, yb in loader:
             xb, yb = xb.to(device), yb.to(device)
             optimizer.zero_grad()
-            criterion(model(xb), yb).backward()
+            loss = criterion(model(xb), yb)
+            loss.backward()
             optimizer.step()
-            total_loss += criterion(model(xb.detach()), yb).item() * len(yb)
+            total_loss += loss.item() * len(yb)
         scheduler.step()
 
         model.eval()
